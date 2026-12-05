@@ -56,6 +56,11 @@ main{flex:1 1 auto;min-width:0}
 aside.nav{flex:0 0 290px;position:sticky;top:14px;max-height:calc(100vh - 28px);display:flex;flex-direction:column;
   background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(60,45,10,.08)}
 .nav-head{background:linear-gradient(135deg,var(--green),var(--green-2));color:#fff;padding:12px 14px}
+.home-link{position:absolute;top:14px;inset-inline-start:16px;z-index:2;font-family:var(--kufi);font-size:.85rem;
+  color:#f1dfae;text-decoration:none;border:1px solid rgba(216,180,90,.6);border-radius:5px;padding:2px 12px;background:rgba(255,255,255,.06)}
+.home-link:hover,.home-link:focus-visible{background:rgba(216,180,90,.22);color:#fff}
+.nav-home{float:left;color:#f1dfae;font-family:var(--kufi);font-size:.8rem;text-decoration:none;line-height:1.9}
+.nav-home:hover{color:#fff;text-decoration:underline}
 .nav-head b{color:#fff;font-family:var(--kufi);font-weight:700;font-size:1rem}
 .nav-search{width:100%;margin-top:8px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;
   border-radius:999px;padding:4px 14px;font:inherit;font-size:.85rem;outline:none}
@@ -216,7 +221,7 @@ td:first-child{font-weight:700;color:var(--green)}
   .vs{grid-template-columns:1fr}.vs .mid{margin:0 auto}
 }
 @media print{
-  aside.nav,.nav-toggle,.totop,#prog{display:none}
+  aside.nav,.nav-toggle,.totop,#prog,.home-link{display:none}
   .layout{display:block;padding:0}
   .tq{display:none}
   section.card{break-inside:avoid-page;box-shadow:none}
@@ -226,7 +231,7 @@ td:first-child{font-weight:700;color:var(--green)}
 </head>
 <body>
 <div id="prog"><i></i></div>
-<header class="cover"><div class="cover-frame">
+<header class="cover"><a class="home-link" href="index.html">→ الصفحة الرئيسية</a><div class="cover-frame">
 <div class="basmala">بسم الله الرحمن الرحيم</div>
 <span class="cover-series">معهد الإمام النووي للتفقه الشافعي — السنة الأولى</span>
 <h1>شَرْحُ مَتْنِ أَبِي شُجَاع</h1>
@@ -240,7 +245,7 @@ td:first-child{font-weight:700;color:var(--green)}
 </div></header>
 <div class="layout">
 <aside class="nav" id="nav">
-  <div class="nav-head"><b>☰ شجرة الموضوعات</b><input class="nav-search" id="navq" placeholder="ابحث في العناوين…"></div>
+  <div class="nav-head"><a class="nav-home" href="index.html">⌂ الرئيسية</a><b>☰ شجرة الموضوعات</b><input class="nav-search" id="navq" placeholder="ابحث في العناوين…"></div>
   <div class="nav-body" id="navb"><div class="nl">المواقيت، وشروط الوجوب، والسنن الرواتب</div>
 <a href="#s1">١. كتابُ الصلاة: تعريفها ومنزلتها</a>
 <a href="#s2">٢. مواقيتُ الصلوات الخمس</a>
