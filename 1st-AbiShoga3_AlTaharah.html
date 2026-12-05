@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كتاب الطهارة — شرح متن أبي شجاع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#faf6ec; --card:#fffdf8; --ink:#1f2a24; --muted:#6a6f68;
+  --green:#0b3d2c; --green-2:#14573f; --green-soft:#e8f1ec;
+  --gold:#b08a2e; --gold-2:#d8b45a; --gold-soft:#fbf3df;
+  --blue:#1d4e78; --blue-soft:#eaf2f9;
+  --red:#8c2b2b; --red-soft:#fbecea;
+  --purple:#5b3b7a; --purple-soft:#f2ecf8;
+  --line:#e6dcc6; --line-2:#d3c49f;
+  --kufi:"Reem Kufi","Amiri",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Amiri,"Scheherazade New","Geeza Pro","Traditional Arabic",serif;
+  font-size:19px;line-height:2}
+a{color:var(--green-2)}
+b,strong{color:var(--green)}
+
+/* progress bar */
+#prog{position:fixed;top:0;inset-inline:0;height:4px;z-index:60;background:transparent}
+#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+
+/* ---------- cover ---------- */
+.cover{background:radial-gradient(900px 420px at 50% 0%,#145a41 0%,var(--green) 62%);color:#f6eedb;
+  padding:46px 18px 54px;text-align:center;position:relative}
+.cover-frame{max-width:860px;margin:0 auto;border:1.5px solid rgba(216,180,90,.55);outline:1px solid rgba(216,180,90,.25);
+  outline-offset:7px;border-radius:6px;padding:34px 22px 30px}
+.basmala{font-size:1.35rem;color:var(--gold-2);margin-bottom:10px}
+.cover-series{display:inline-block;font-family:var(--kufi);font-size:.82rem;border:1px solid rgba(216,180,90,.6);
+  padding:2px 14px;border-radius:4px;color:#f1dfae}
+.cover h1{font-size:3rem;line-height:1.5;margin:14px 0 2px;color:#fff;font-weight:700}
+.cover .matn-name{color:#e9dcb8;font-size:1.05rem}
+.cover .book{display:inline-block;margin:18px 0 6px;background:linear-gradient(180deg,#e2c271,#b48b2f);color:#2b230c;
+  font-family:var(--kufi);font-weight:700;padding:4px 22px;border-radius:5px;font-size:1.05rem}
+.cover .lessons{font-size:1.2rem;color:#fff;margin:6px 0}
+.cover .divider{color:var(--gold-2);letter-spacing:.5em;margin:12px 0}
+.cover .meta{color:#e4d8b8;font-size:.98rem;line-height:1.9}
+.cover .stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.cover .stat{border:1px solid rgba(216,180,90,.45);border-radius:10px;padding:6px 16px;min-width:96px;background:rgba(255,255,255,.04)}
+.cover .stat b{display:block;color:var(--gold-2);font-size:1.45rem;line-height:1.3}
+.cover .stat span{font-size:.8rem;color:#e4d8b8;font-family:var(--kufi)}
+
+/* ---------- layout ---------- */
+.layout{max-width:1260px;margin:0 auto;padding:26px 16px 80px;display:flex;gap:24px;align-items:flex-start}
+main{flex:1 1 auto;min-width:0}
+aside.nav{flex:0 0 290px;position:sticky;top:14px;max-height:calc(100vh - 28px);display:flex;flex-direction:column;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(60,45,10,.08)}
+.nav-head{background:linear-gradient(135deg,var(--green),var(--green-2));color:#fff;padding:12px 14px}
+.nav-head b{color:#fff;font-family:var(--kufi);font-weight:700;font-size:1rem}
+.nav-search{width:100%;margin-top:8px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;
+  border-radius:999px;padding:4px 14px;font:inherit;font-size:.85rem;outline:none}
+.nav-search::placeholder{color:rgba(255,255,255,.8)}
+.nav-body{overflow:auto;padding:8px 10px 14px;font-size:.9rem;line-height:1.75}
+.nav-body .nl{margin:8px 0 2px;font-family:var(--kufi);font-size:.78rem;color:var(--gold)}
+.nav-body a{display:block;text-decoration:none;color:#2c3a33;padding:2px 8px;border-radius:6px}
+.nav-body a.sub{padding-inline-start:20px;font-size:.84rem;color:#56605a}
+.nav-body a:hover{background:var(--green-soft)}
+.nav-body a.on{background:var(--green);color:#fff}
+.nav-body .hide{display:none}
+.nav-toggle{display:none}
+
+/* ---------- TOC ---------- */
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:26px;box-shadow:0 8px 24px rgba(60,45,10,.06)}
+.toc h2{margin:0 0 10px;font-family:var(--kufi);color:var(--green);font-size:1.3rem}
+.toc .tl{font-family:var(--kufi);color:var(--gold);font-size:.88rem;margin:14px 0 4px;border-bottom:1px dashed var(--line-2);padding-bottom:2px}
+.toc a{display:flex;gap:8px;text-decoration:none;color:var(--ink);padding:1px 0}
+.toc a .n{color:var(--gold);min-width:1.8em;font-weight:700}
+.toc a:hover .t{color:var(--green-2);text-decoration:underline}
+
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.legend span{font-family:var(--kufi);font-size:.78rem;padding:2px 12px;border-radius:999px;border:1px solid}
+
+/* ---------- lesson banner ---------- */
+.lesson{margin:44px 0 18px;text-align:center}
+.lesson .lb{display:inline-block;background:var(--green);color:#f3e6c2;font-family:var(--kufi);padding:4px 22px;border-radius:6px;font-size:.95rem}
+.lesson h2{margin:8px 0 0;font-size:1.65rem;color:var(--green)}
+.lesson .ls{color:var(--muted);font-size:.95rem}
+.lesson::after{content:"❖";display:block;color:var(--gold);margin-top:6px}
+
+/* ---------- section cards ---------- */
+section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px 18px;margin:0 0 22px;
+  box-shadow:0 8px 24px rgba(60,45,10,.06);scroll-margin-top:16px}
+section.card>h3{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding-bottom:10px;border-bottom:2px solid var(--gold-soft);
+  font-family:var(--kufi);font-size:1.28rem;color:var(--green);font-weight:700;line-height:1.5}
+.secnum{flex:0 0 auto;width:38px;height:38px;border-radius:9px;background:var(--green);color:var(--gold-2);display:grid;place-items:center;font-size:1rem}
+section.card h4{font-size:1.12rem;color:var(--blue);margin:18px 0 6px;scroll-margin-top:16px}
+section.card h4::before{content:"◆ ";color:var(--gold);font-size:.8em}
+p{margin:.5rem 0}
+ul,ol{margin:.4rem 0;padding-inline-start:1.5rem}
+li{margin:.15rem 0}
+li::marker{color:var(--gold);font-weight:700}
+.muted{color:var(--muted)}
+.q{color:var(--green-2);font-weight:700}
+
+/* ---------- boxes ---------- */
+.box{position:relative;border-radius:10px;padding:20px 18px 10px;margin:22px 0 14px;border:1px solid}
+.box>.bl{position:absolute;top:-13px;inset-inline-start:14px;font-family:var(--kufi);font-size:.78rem;padding:1px 12px;border-radius:5px;color:#fff;line-height:1.9}
+.box p:first-of-type{margin-top:0}
+.matn{background:linear-gradient(135deg,#f4faf6,#eef6f0);border-color:#b9d6c4;border-inline-start:5px solid var(--green-2);font-size:1.12rem}
+.matn>.bl{background:var(--green-2)}
+.matn p{margin:.2rem 0}
+.dalil{background:var(--gold-soft);border-color:#ead9a8;border-inline-start:5px solid var(--gold)}
+.dalil>.bl{background:var(--gold)}
+.ayah{color:#1b5e20;font-weight:700}
+.hadith{color:#6b4a07}
+.src{color:var(--muted);font-size:.85em}
+.faida{background:var(--blue-soft);border-color:#c5d9ec;border-inline-start:5px solid var(--blue)}
+.faida>.bl{background:var(--blue)}
+.dabit{background:var(--purple-soft);border-color:#d8c9ea;border-inline-start:5px solid var(--purple)}
+.dabit>.bl{background:var(--purple)}
+.tanbih{background:var(--red-soft);border-color:#efc9c4;border-inline-start:5px solid var(--red)}
+.tanbih>.bl{background:var(--red)}
+.mithal{background:#f3f4f1;border-color:#d9dcd4;border-inline-start:5px solid #6b7a6e}
+.mithal>.bl{background:#6b7a6e}
+.taarif{background:#fff;border-color:var(--line-2);border-inline-start:5px solid var(--green)}
+.taarif>.bl{background:var(--green)}
+.shir{background:#fffaf0;border-color:#ecd9a6;text-align:center}
+.shir>.bl{background:#8a6a1f}
+.shir .bayt{display:flex;justify-content:center;gap:2.2em;flex-wrap:wrap;font-size:1.12rem;color:#5c4512;font-weight:700}
+.shir .who{font-size:.82rem;color:var(--muted)}
+
+/* ---------- chips / grids / figures ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:2px 14px;font-size:.95rem}
+.chip i{font-style:normal;color:var(--gold);font-weight:700;margin-inline-end:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+.cell{border:1px solid var(--line);border-top:4px solid var(--green-2);border-radius:10px;background:#fff;padding:10px 14px;font-size:.96rem;line-height:1.85}
+.cell>b:first-child{display:block;font-family:var(--kufi);font-size:.98rem;margin-bottom:2px}
+.cell.g{border-top-color:var(--gold)} .cell.r{border-top-color:var(--red)} .cell.b{border-top-color:var(--blue)} .cell.p{border-top-color:var(--purple)}
+.cell .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:.8rem;margin-inline-end:6px}
+
+/* tree diagram */
+.tree{margin:16px 0;text-align:center}
+.tree .root{display:inline-block;background:var(--green);color:#fff;font-family:var(--kufi);padding:6px 22px;border-radius:8px;font-size:1rem}
+.tree .stem{width:2px;height:18px;background:var(--line-2);margin:0 auto}
+.tree .kids{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;border-top:2px solid var(--line-2);padding-top:14px;margin:0 6%}
+.tree .kid{flex:1 1 150px;max-width:260px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:8px 10px;font-size:.92rem;line-height:1.8}
+.tree .kid>b{display:block;font-family:var(--kufi);color:var(--green)}
+
+/* steps */
+.steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:12px 0;justify-content:center}
+.step{flex:1 1 120px;max-width:200px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;font-size:.92rem;line-height:1.7}
+.step b{display:block;color:var(--gold);font-family:var(--kufi)}
+.step-arrow{align-self:center;color:var(--gold);font-size:1.2rem}
+
+/* compare */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;margin:14px 0;align-items:stretch}
+.vs .side{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.95rem}
+.vs .side>b:first-child{display:block;font-family:var(--kufi);text-align:center;margin-bottom:4px}
+.vs .mid{align-self:center;background:var(--gold);color:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-family:var(--kufi);font-size:.85rem}
+
+/* tables */
+.tw{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--line-2);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.8;min-width:460px}
+th{background:var(--green);color:#f6eedb;font-family:var(--kufi);font-weight:500;padding:6px 10px;text-align:center}
+td{border-top:1px solid var(--line);padding:6px 10px;vertical-align:top;background:#fff}
+tr:nth-child(even) td{background:#fdfaf2}
+td:first-child{font-weight:700;color:var(--green)}
+
+/* ---------- quiz ---------- */
+.tq{margin:20px 0 6px;border:1px solid #cfe0d6;border-radius:12px;background:#f7fbf8;overflow:hidden}
+.tq-h{display:flex;align-items:center;gap:10px;padding:8px 14px;cursor:pointer;background:var(--green-soft);user-select:none}
+.tq-h .ic{width:30px;height:30px;border-radius:8px;background:var(--green-2);color:#fff;display:grid;place-items:center;font-size:.95rem}
+.tq-h .tt{flex:1;font-family:var(--kufi);color:var(--green);font-size:.95rem}
+.tq-h .tt small{display:block;color:var(--muted);font-family:Amiri,serif;font-size:.8rem;line-height:1.3}
+.tq-h .ar{color:var(--green-2);transition:transform .2s}
+.tq.open .tq-h .ar{transform:rotate(180deg)}
+.tq-b{display:none;padding:6px 16px 12px}
+.tq.open .tq-b{display:block}
+.tq-q{padding:10px 0;border-bottom:1px dashed var(--line-2)}
+.tq-q:last-of-type{border-bottom:none}
+.tq-qt{font-weight:700;margin-bottom:6px}
+.tq-qt .qn{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;font-size:.8rem;margin-inline-end:6px}
+.tq-o{display:block;width:100%;text-align:start;font:inherit;font-size:.98rem;line-height:1.8;background:#fff;border:1px solid var(--line);border-radius:9px;
+  padding:5px 12px;margin:5px 0;cursor:pointer;color:var(--ink)}
+.tq-o:hover{border-color:var(--green-2)}
+.tq-o .why{display:none;font-size:.88rem;color:#3d4a43;margin-top:2px;border-top:1px dashed var(--line);padding-top:3px}
+.tq-q.done .tq-o{cursor:default}
+.tq-q.done .tq-o .why{display:block}
+.tq-o.ok{background:#e7f5ea;border-color:#5aa36f}
+.tq-o.ok::before{content:"✓ ";color:#2e7d32;font-weight:700}
+.tq-o.bad{background:#fbe9e7;border-color:#d27a6e}
+.tq-o.bad::before{content:"✗ ";color:#c62828;font-weight:700}
+.tq-q.done .tq-o:not(.ok):not(.bad){opacity:.75}
+.tq-f{display:flex;justify-content:space-between;align-items:center;font-family:var(--kufi);font-size:.85rem;color:var(--green);padding-top:6px}
+.tq-f button{font:inherit;background:none;border:1px solid var(--line-2);border-radius:999px;padding:0 12px;cursor:pointer;color:var(--muted)}
+
+/* end */
+.fin{text-align:center;margin:40px 0 10px;color:var(--green);font-size:1.15rem}
+.fin::before{content:"❁ ❁ ❁";display:block;color:var(--gold);letter-spacing:.4em}
+.totop{position:fixed;bottom:18px;inset-inline-start:18px;width:42px;height:42px;border-radius:50%;border:none;background:var(--green);color:var(--gold-2);
+  font-size:1.2rem;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:980px){
+  .layout{display:block}
+  aside.nav{position:fixed;top:0;bottom:0;inset-inline-start:0;width:300px;max-height:none;border-radius:0;z-index:50;transform:translateX(105%);transition:transform .25s}
+  aside.nav.open{transform:none}
+  .nav-toggle{display:block;position:fixed;bottom:18px;inset-inline-end:18px;z-index:55;border:none;background:var(--gold);color:#fff;
+    font-family:var(--kufi);border-radius:999px;padding:8px 16px;box-shadow:0 6px 18px rgba(0,0,0,.2);cursor:pointer}
+}
+@media (max-width:640px){
+  body{font-size:17.5px}
+  .cover h1{font-size:2.1rem}
+  section.card{padding:18px 16px 14px}
+  .vs{grid-template-columns:1fr}.vs .mid{margin:0 auto}
+}
+@media print{
+  aside.nav,.nav-toggle,.totop,#prog{display:none}
+  .layout{display:block;padding:0}
+  .tq{display:none}
+  section.card{break-inside:avoid-page;box-shadow:none}
+  .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div id="prog"><i></i></div>
+<header class="cover"><div class="cover-frame">
+<div class="basmala">بسم الله الرحمن الرحيم</div>
+<span class="cover-series">معهد الإمام النووي للتفقه الشافعي — السنة الأولى</span>
+<h1>شَرْحُ مَتْنِ أَبِي شُجَاع</h1>
+<div class="matn-name">«الغاية والتقريب» في فقه الإمام الشافعي رحمه الله</div>
+<div class="book">كتابُ الطَّهارة</div>
+<div class="divider">◆ ◆ ◆</div>
+<div class="meta">متنُ القاضي أبي شجاع أحمد بن الحسين الأصفهاني رحمه الله<br>المياه · الآنية · السواك · الوضوء · الاستنجاء · الغسل · المسح على الخفين · التيمم · النجاسات · الحيض والنفاس</div>
+<div class="stats"><div class="stat"><b>٤٠</b><span>مبحثًا</span></div>
+<div class="stat"><b>٣٤</b><span>نصًّا من المتن</span></div>
+<div class="stat"><b>٦٩</b><span>سؤالًا تفاعليًّا</span></div></div>
+</div></header>
+<div class="layout">
+<aside class="nav" id="nav">
+  <div class="nav-head"><b>☰ شجرة الموضوعات</b><input class="nav-search" id="navq" placeholder="ابحث في العناوين…"></div>
+  <div class="nav-body" id="navb"><div class="nl">المقدمة، وأنواع المياه، وجلود الميتة</div>
+<a href="#s1">١. خطبةُ المصنِّف وسببُ تأليف المتن</a>
+<a class="sub" href="#h1">أسماءُ المتن وأشهرُ شروحه</a>
+<a href="#s2">٢. مدخلٌ إلى كتاب الطهارة: تعريفها، ومقاصدها، ووسائلها</a>
+<a href="#s3">٣. المياهُ التي يجوز التطهيرُ بها</a>
+<a href="#s4">٤. أقسامُ المياه</a>
+<a class="sub" href="#h2">القسم الأول: الماء الطَّهور (طاهرٌ في نفسه مطهِّرٌ لغيره)</a>
+<a class="sub" href="#h3">القسم الثاني: الطاهر غيرُ المطهِّر</a>
+<a class="sub" href="#h4">القسم الثالث: الماء النجس</a>
+<a class="sub" href="#h5">تقديرُ القلتين</a>
+<a href="#s5">٥. المائعاتُ غيرُ الماء</a>
+<a href="#s6">٦. فصلٌ: جلودُ الميتة والدِّباغ</a>
+<a class="sub" href="#h6">ما لا يطهر بالدباغ</a>
+<a class="sub" href="#h7">عظمُ الميتة وشعرُها</a>
+<div class="nl">الآنية، والسواك، والوضوء</div>
+<a href="#s7">٧. فصلٌ: استعمالُ الآنية</a>
+<a href="#s8">٨. فصلٌ: السِّواك</a>
+<a class="sub" href="#h8">حكمه بعد الزوال للصائم</a>
+<a class="sub" href="#h9">المواضع الثلاثة التي يتأكَّد فيها</a>
+<a class="sub" href="#h10">آدابُ الاستياك</a>
+<a href="#s9">٩. الوضوء: تعريفه، وفضله، وشروطه</a>
+<a class="sub" href="#h11">شروط الوضوء (لم يذكرها المصنف)</a>
+<a href="#s10">١٠. فروضُ الوضوء الستة</a>
+<a class="sub" href="#h12">الفرض الأول: النية — وأحكامها السبعة</a>
+<a class="sub" href="#h13">الفرض الثاني: غسل الوجه</a>
+<a class="sub" href="#h14">الفرض الثالث والرابع والخامس</a>
+<a class="sub" href="#h15">الفرض السادس: الترتيب</a>
+<a href="#s11">١١. سننُ الوضوء العشر</a>
+<div class="nl">الاستنجاء، وآداب قضاء الحاجة، ونواقض الوضوء</div>
+<a href="#s12">١٢. فصلٌ: الاستنجاء</a>
+<a class="sub" href="#h16">مراتب الاستنجاء الثلاث</a>
+<a href="#s13">١٣. آدابُ قضاء الحاجة</a>
+<a class="sub" href="#h17">استقبال القبلة واستدبارها</a>
+<a class="sub" href="#h18">المواضع التي يجتنبها</a>
+<a class="sub" href="#h19">الكلام حال قضاء الحاجة</a>
+<a class="sub" href="#h20">آدابٌ أخرى</a>
+<a href="#s14">١٤. فصلٌ: نواقضُ الوضوء الستة</a>
+<a class="sub" href="#h21">الأول: الخارج من السبيلين</a>
+<a class="sub" href="#h22">الثاني: النوم على غير هيئة المتمكِّن</a>
+<a class="sub" href="#h23">الثالث: زوال العقل بسُكرٍ أو مرض</a>
+<a class="sub" href="#h24">الرابع: لمس الرجل المرأةَ الأجنبية بلا حائل</a>
+<a class="sub" href="#h25">الخامس والسادس: مسُّ فرج الآدمي، ومسُّ حلقة الدبر</a>
+<a href="#s15">١٥. قاعدة: اليقين لا يزول بالشك</a>
+<div class="nl">الغسل</div>
+<a href="#s16">١٦. فصلٌ: موجباتُ الغسل الستة</a>
+<a class="sub" href="#h26">١. التقاء الختانين</a>
+<a class="sub" href="#h27">٢. إنزال المني</a>
+<a class="sub" href="#h28">٣. الموت</a>
+<a class="sub" href="#h29">٤–٦. الحيض والنفاس والولادة</a>
+<a href="#s17">١٧. فرائضُ الغسل</a>
+<a class="sub" href="#h30">١. النية</a>
+<a class="sub" href="#h31">٢. إزالة النجاسة</a>
+<a class="sub" href="#h32">٣. تعميم البدن بالماء</a>
+<a href="#s18">١٨. سننُ الغسل وكيفيته</a>
+<a class="sub" href="#h33">بمَ ينوي الوضوءَ الذي قبل الغسل؟</a>
+<a class="sub" href="#h34">الكيفية الكاملة للغسل</a>
+<a href="#s19">١٩. الأغسالُ المسنونة</a>
+<a class="sub" href="#h35">متى يُستحب الوضوء؟ (لم يذكره المصنف)</a>
+<div class="nl">المسح على الخفين، وشرائط التيمم</div>
+<a href="#s20">٢٠. فصلٌ: المسحُ على الخفين وشروطه</a>
+<a class="sub" href="#h36">الشروط الثلاثة في المتن</a>
+<a class="sub" href="#h37">شروطٌ زائدة على المتن</a>
+<a href="#s21">٢١. مدةُ المسح</a>
+<a href="#s22">٢٢. كيفيةُ المسح ومبطلاته</a>
+<a class="sub" href="#h38">كيفية المسح (لم يذكرها المصنف)</a>
+<a class="sub" href="#h39">مبطلات المسح</a>
+<a href="#s23">٢٣. فصلٌ: التيمم — تعريفه وأسبابه</a>
+<a class="sub" href="#h40">أسباب التيمم (العذر)</a>
+<a href="#s24">٢٤. شرائطُ التيمم الخمسة</a>
+<a class="sub" href="#h41">دخول الوقت</a>
+<a class="sub" href="#h42">طلب الماء</a>
+<a class="sub" href="#h43">تعذُّر الاستعمال والإعواز</a>
+<a class="sub" href="#h44">التراب الطهور — خمسة قيود</a>
+<div class="nl">التيمم: فرائضه وسننه ومبطلاته، وصاحب الجبائر</div>
+<a href="#s25">٢٥. تتمةُ شروط التيمم</a>
+<a class="sub" href="#h45">شروطٌ زائدة على المتن</a>
+<a href="#s26">٢٦. فرائضُ التيمم الأربعة</a>
+<a href="#s27">٢٧. سننُ التيمم ومكروهاته</a>
+<a href="#s28">٢٨. مبطلاتُ التيمم</a>
+<a class="sub" href="#h46">إذا رأى الماء في أثناء الصلاة</a>
+<a href="#s29">٢٩. صاحبُ الجبائر</a>
+<a class="sub" href="#h47">الواجب عليه — ثلاثة أمور</a>
+<a class="sub" href="#h48">متى يتيمم؟</a>
+<a class="sub" href="#h49">هل يعيد الصلاة؟ — الحالات الخمس</a>
+<a href="#s30">٣٠. التيممُ لكل فريضة، والفروق بينه وبين الوضوء</a>
+<a class="sub" href="#h50">أهم الفروق بين الوضوء والتيمم</a>
+<div class="nl">النجاسات وإزالتها</div>
+<a href="#s31">٣١. فصلٌ: ضوابطُ النجاسات</a>
+<a class="sub" href="#h51">الضابط الأول: كل مائعٍ خرج من السبيلين نجسٌ إلا المني</a>
+<a class="sub" href="#h52">الضابط الثاني: جميع الأبوال والأرواث نجسة يجب غسلها</a>
+<a class="sub" href="#h53">بول الصبي: النجاسة المخففة</a>
+<a href="#s32">٣٢. ما يُعفى عنه من النجاسات</a>
+<a href="#s33">٣٣. الحيوانُ والميتة</a>
+<a class="sub" href="#h54">الحيوان الحي</a>
+<a class="sub" href="#h55">الميتة</a>
+<a href="#s34">٣٤. أقسامُ النجاسة وكيفيةُ تطهيرها</a>
+<a class="sub" href="#h56">المغلَّظة</a>
+<a class="sub" href="#h57">المتوسطة: عينية وحكمية</a>
+<a href="#s35">٣٥. الاستحالة: تخلُّل الخمر</a>
+<div class="nl">الحيض والنفاس والاستحاضة، وما يحرم بالحدث</div>
+<a href="#s36">٣٦. فصلٌ: الدماءُ الثلاثة</a>
+<a href="#s37">٣٧. مقاديرُ المُدد</a>
+<a href="#s38">٣٨. أحكامُ المستحاضة</a>
+<a href="#s39">٣٩. ما يحرم بالحيض والنفاس، والجنابة، والحدث</a>
+<a class="sub" href="#h58">تفصيل المحرَّمات</a>
+<a href="#s40">٤٠. بطاقةُ مراجعة كتاب الطهارة</a></div>
+</aside>
+<main>
+<div class="toc" id="toc"><h2>❖ فهرسُ المحتويات</h2><div class="tl">المقدمة، وأنواع المياه، وجلود الميتة</div>
+<a href="#s1"><span class="n">١</span><span class="t">خطبةُ المصنِّف وسببُ تأليف المتن</span></a>
+<a href="#s2"><span class="n">٢</span><span class="t">مدخلٌ إلى كتاب الطهارة: تعريفها، ومقاصدها، ووسائلها</span></a>
+<a href="#s3"><span class="n">٣</span><span class="t">المياهُ التي يجوز التطهيرُ بها</span></a>
+<a href="#s4"><span class="n">٤</span><span class="t">أقسامُ المياه</span></a>
+<a href="#s5"><span class="n">٥</span><span class="t">المائعاتُ غيرُ الماء</span></a>
+<a href="#s6"><span class="n">٦</span><span class="t">فصلٌ: جلودُ الميتة والدِّباغ</span></a>
+<div class="tl">الآنية، والسواك، والوضوء</div>
+<a href="#s7"><span class="n">٧</span><span class="t">فصلٌ: استعمالُ الآنية</span></a>
+<a href="#s8"><span class="n">٨</span><span class="t">فصلٌ: السِّواك</span></a>
+<a href="#s9"><span class="n">٩</span><span class="t">الوضوء: تعريفه، وفضله، وشروطه</span></a>
+<a href="#s10"><span class="n">١٠</span><span class="t">فروضُ الوضوء الستة</span></a>
+<a href="#s11"><span class="n">١١</span><span class="t">سننُ الوضوء العشر</span></a>
+<div class="tl">الاستنجاء، وآداب قضاء الحاجة، ونواقض الوضوء</div>
+<a href="#s12"><span class="n">١٢</span><span class="t">فصلٌ: الاستنجاء</span></a>
+<a href="#s13"><span class="n">١٣</span><span class="t">آدابُ قضاء الحاجة</span></a>
+<a href="#s14"><span class="n">١٤</span><span class="t">فصلٌ: نواقضُ الوضوء الستة</span></a>
+<a href="#s15"><span class="n">١٥</span><span class="t">قاعدة: اليقين لا يزول بالشك</span></a>
+<div class="tl">الغسل</div>
+<a href="#s16"><span class="n">١٦</span><span class="t">فصلٌ: موجباتُ الغسل الستة</span></a>
+<a href="#s17"><span class="n">١٧</span><span class="t">فرائضُ الغسل</span></a>
+<a href="#s18"><span class="n">١٨</span><span class="t">سننُ الغسل وكيفيته</span></a>
+<a href="#s19"><span class="n">١٩</span><span class="t">الأغسالُ المسنونة</span></a>
+<div class="tl">المسح على الخفين، وشرائط التيمم</div>
+<a href="#s20"><span class="n">٢٠</span><span class="t">فصلٌ: المسحُ على الخفين وشروطه</span></a>
+<a href="#s21"><span class="n">٢١</span><span class="t">مدةُ المسح</span></a>
+<a href="#s22"><span class="n">٢٢</span><span class="t">كيفيةُ المسح ومبطلاته</span></a>
+<a href="#s23"><span class="n">٢٣</span><span class="t">فصلٌ: التيمم — تعريفه وأسبابه</span></a>
+<a href="#s24"><span class="n">٢٤</span><span class="t">شرائطُ التيمم الخمسة</span></a>
+<div class="tl">التيمم: فرائضه وسننه ومبطلاته، وصاحب الجبائر</div>
+<a href="#s25"><span class="n">٢٥</span><span class="t">تتمةُ شروط التيمم</span></a>
+<a href="#s26"><span class="n">٢٦</span><span class="t">فرائضُ التيمم الأربعة</span></a>
+<a href="#s27"><span class="n">٢٧</span><span class="t">سننُ التيمم ومكروهاته</span></a>
+<a href="#s28"><span class="n">٢٨</span><span class="t">مبطلاتُ التيمم</span></a>
+<a href="#s29"><span class="n">٢٩</span><span class="t">صاحبُ الجبائر</span></a>
+<a href="#s30"><span class="n">٣٠</span><span class="t">التيممُ لكل فريضة، والفروق بينه وبين الوضوء</span></a>
+<div class="tl">النجاسات وإزالتها</div>
+<a href="#s31"><span class="n">٣١</span><span class="t">فصلٌ: ضوابطُ النجاسات</span></a>
+<a href="#s32"><span class="n">٣٢</span><span class="t">ما يُعفى عنه من النجاسات</span></a>
+<a href="#s33"><span class="n">٣٣</span><span class="t">الحيوانُ والميتة</span></a>
+<a href="#s34"><span class="n">٣٤</span><span class="t">أقسامُ النجاسة وكيفيةُ تطهيرها</span></a>
+<a href="#s35"><span class="n">٣٥</span><span class="t">الاستحالة: تخلُّل الخمر</span></a>
+<div class="tl">الحيض والنفاس والاستحاضة، وما يحرم بالحدث</div>
+<a href="#s36"><span class="n">٣٦</span><span class="t">فصلٌ: الدماءُ الثلاثة</span></a>
+<a href="#s37"><span class="n">٣٧</span><span class="t">مقاديرُ المُدد</span></a>
+<a href="#s38"><span class="n">٣٨</span><span class="t">أحكامُ المستحاضة</span></a>
+<a href="#s39"><span class="n">٣٩</span><span class="t">ما يحرم بالحيض والنفاس، والجنابة، والحدث</span></a>
+<a href="#s40"><span class="n">٤٠</span><span class="t">بطاقةُ مراجعة كتاب الطهارة</span></a></div>
+<div class="legend">
+  <span style="color:var(--green-2);border-color:var(--green-2)">نصُّ المتن</span>
+  <span style="color:var(--gold);border-color:var(--gold)">الدليل</span>
+  <span style="color:var(--green);border-color:var(--green)">تعريف</span>
+  <span style="color:var(--purple);border-color:var(--purple)">ضابط</span>
+  <span style="color:var(--blue);border-color:var(--blue)">فائدة</span>
+  <span style="color:var(--red);border-color:var(--red)">تنبيه</span>
+  <span style="color:#6b7a6e;border-color:#6b7a6e">مثال</span>
+  <span style="color:#8a6a1f;border-color:#8a6a1f">من الزُّبَد</span>
+  <span style="color:var(--green-2);border-color:#cfe0d6">✎ اختبر فهمك</span>
+</div>
+<div class="lesson" id="d1"><h2>المقدمة، وأنواع المياه، وجلود الميتة</h2><div class="ls">خطبة المصنف · تعريف الطهارة · مقاصدها ووسائلها · أقسام المياه · القلتان · الدباغ</div></div>
+<section class="card" id="s1"><h3><span class="secnum">١</span>خطبةُ المصنِّف وسببُ تأليف المتن</h3>
+<div class="box matn"><span class="bl">نصُّ المتن — خطبة المصنف</span>
+<p>«سألني بعضُ الأصدقاء — حفظهم الله تعالى — أن أعملَ مختصرًا في الفقه على مذهب الإمام الشافعي — رحمة الله تعالى عليه ورضوانه — في غاية الاختصار ونهاية الإيجاز؛ ليَقرُبَ على المتعلِّم درسُه، ويسهُلَ على المبتدئ حفظُه، وأن أُكثِرَ من التقسيمات وحصرِ الخصال، فأجبتُه إلى ذلك طالبًا للثواب، راغبًا إلى الله تعالى في التوفيق للصواب، إنه على ما يشاء قدير، وبعباده لطيفٌ خبير».</p>
+</div>
+<p>افتتح القاضي العلامة <b>أبو شجاع أحمد بن الحسين الأصفهاني</b> رحمه الله مختصره بمقدمةٍ بيَّن فيها أربعة أمور:</p>
+<div class="grid">
+<div class="cell"><b>١. سبب التأليف</b>سؤالُ بعض الأصدقاء، ودعا لهم بالحفظ؛ لأنهم كانوا سببًا في هذا التأليف المبارك الذي اعتنى به أهل العلم شرحًا وتدريسًا.</div>
+<div class="cell g"><b>٢. موضوعه</b>الفقه على مذهب الإمام <b>الشافعي محمد بن إدريس</b>، المتوفى سنة <b>٢٠٤هـ</b> رحمه الله ورضي عنه.</div>
+<div class="cell b"><b>٣. غرضه</b>أن يَقرُب درسُه ويسهُل حفظُه؛ فهو موجَّهٌ للطالب <b>المبتدئ</b>.</div>
+<div class="cell p"><b>٤. ميزته</b>الإكثار من <b>التقسيمات وحصر الخصال</b>: أقسام المياه، فروض الوضوء، موجبات الغسل، أركان الصلاة…</div>
+</div>
+<h4 id="h1">أسماءُ المتن وأشهرُ شروحه</h4>
+<div class="tw"><table><tr><th>اسم المتن</th><th>منشؤه</th><th>ما بُني عليه من الشروح والنظم</th></tr>
+<tr><td>غاية الاختصار</td><td>من قوله: «في غاية الاختصار»</td><td>«كفاية الأخيار في حل غاية الاختصار» — تقي الدين الحصني</td></tr>
+<tr><td>متن أبي شجاع</td><td>نسبةً إلى مؤلِّفه</td><td>«الإقناع في حل ألفاظ أبي شجاع» — الخطيب الشربيني، من أحسن شروحه</td></tr>
+<tr><td>الغاية والتقريب</td><td>اسمٌ اشتهر به</td><td>«فتح القريب المجيب» — ابن قاسم الغزي، وعليه حواشٍ كثيرة · «نهاية التدريب» نظم العمريطي · «تحفة اللبيب» لابن دقيق العيد</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">تنبيهٌ منهجي</span>
+<p>ما دام المتن موجَّهًا للمبتدئين فحقُّه أن يُعرَض لهم كما أراده مصنِّفه؛ فحشرُ مسائل كثيرة فيه قد يضرُّ الطالب المبتدئ، ومن أراد الزيادة فلينتقل إلى متنٍ أعلى.</p>
+</div>
+</section>
+<section class="card" id="s2"><h3><span class="secnum">٢</span>مدخلٌ إلى كتاب الطهارة: تعريفها، ومقاصدها، ووسائلها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«كتابُ الطهارة».</p>
+</div>
+<p>بدأ الفقهاء بالطهارة لأنها شرطُ أعظم العبادات البدنية بعد الإيمان، وهي الصلاة.</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال النبي ﷺ: <span class="hadith">«لا يقبلُ اللهُ صلاةً بغير طُهور»</span> <span class="src">[رواه مسلم]</span>.</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الطهارة لغةً:</b> النظافة.<br>
+<b>واصطلاحًا:</b> فعلُ ما تُستباح به الصلاةُ ونحوُها، أو يحصُل به ثوابٌ مجرَّد.
+</div>
+<p>فقولهم «ما تُستباح به الصلاة» يشمل الوضوء والغسل والتيمم وإزالة النجاسة، و«ونحوها» يدخل الطواف ومسَّ المصحف، و«أو يحصل به ثوابٌ مجرد» يدخل الطهارات المسنونة كتجديد الوضوء والأغسال المسنونة.</p>
+<div class="vs">
+<div class="side"><b style="color:var(--green)">مقاصد الطهارة (٤)</b><span class="chip"><i>١</i>الوضوء</span> <span class="chip"><i>٢</i>الغسل</span> <span class="chip"><i>٣</i>التيمم</span> <span class="chip"><i>٤</i>إزالة النجاسة</span></div>
+<div class="mid">و</div>
+<div class="side"><b style="color:var(--gold)">وسائل الطهارة (٤)</b><span class="chip"><i>١</i>الماء</span> <span class="chip"><i>٢</i>التراب</span> <span class="chip"><i>٣</i>حجر الاستنجاء</span> <span class="chip"><i>٤</i>الدابغ</span></div>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>الشمسُ والريحُ ليستا من وسائل الطهارة في مذهب الإمام الشافعي؛ فلو جفَّت النجاسة بالشمس أو الريح لم يطهر المحلُّ حتى يُغسَل.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٢ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيٌّ مما يلي ليس من وسائل الطهارة عند الشافعية؟</div><button type="button" class="tq-o" data-ok="0">التراب<span class="why">التراب وسيلةٌ للتيمم ولتتريب نجاسة الكلب.</span></button><button type="button" class="tq-o" data-ok="1">الشمس والريح<span class="why">صحيح؛ الوسائل أربع فقط: الماء، والتراب، وحجر الاستنجاء، والدابغ.</span></button><button type="button" class="tq-o" data-ok="0">حجر الاستنجاء<span class="why">هو من الوسائل الأربع.</span></button><button type="button" class="tq-o" data-ok="0">الدابغ<span class="why">به تطهر جلود الميتة، فهو من الوسائل.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>أي العبارات أدقُّ في تعريف الطهارة اصطلاحًا؟</div><button type="button" class="tq-o" data-ok="0">النظافة من الأوساخ<span class="why">هذا معناها اللغوي.</span></button><button type="button" class="tq-o" data-ok="1">فعلُ ما تُستباح به الصلاة ونحوها، أو يحصل به ثوابٌ مجرد<span class="why">هو التعريف المذكور في الشرح، ويشمل الواجب والمسنون.</span></button><button type="button" class="tq-o" data-ok="0">رفع الحدث فقط<span class="why">يُخرِج إزالة النجس والطهارات المسنونة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s3"><h3><span class="secnum">٣</span>المياهُ التي يجوز التطهيرُ بها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«المياهُ التي يجوز بها التطهيرُ سبعُ مياه: ماءُ السماء، وماءُ البحر، وماءُ النهر، وماءُ البئر، وماءُ العين، وماءُ الثلج، وماءُ البَرَد».</p>
+</div>
+<p>افتتح المصنف الطهارة بالمياه لأن الماء <b>أهمُّ وسائلها</b>. والمراد بـ«يجوز» هنا: يصحُّ ويُشرَع.</p>
+<div class="tree"><div class="root">المياه السبعة</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>نازلٌ من السماء</b>ماء السماء (المطر) · ماء الثلج · ماء البَرَد</div>
+<div class="kid"><b>نابعٌ من الأرض</b>ماء البحر · ماء النهر · ماء البئر · ماء العين</div>
+</div></div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>كلُّ ماءٍ نزل من السماء أو نبع من الأرض، وبقي على أصل خِلقته؛ فهو طاهرٌ مطهِّر، يصحُّ به الوضوء والغسل وإزالة النجاسة.</p>
+</div>
+</section>
+<section class="card" id="s4"><h3><span class="secnum">٤</span>أقسامُ المياه</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ثم المياه على أربعة أقسام: طاهرٌ مطهِّرٌ غيرُ مكروه، وهو الماء المطلق. وطاهرٌ مطهِّرٌ مكروه، وهو الماء المشمَّس. وطاهرٌ غيرُ مطهِّر، وهو الماء المستعمل، والمتغيِّر بما خالطه من الطاهرات. وماءٌ نجس، وهو الذي حلَّت فيه نجاسة وهو دون القلتين، أو كان قلتين فتغيَّر. والقلتان خمسمائة رطلٍ بغدادي تقريبًا في الأصح».</p>
+</div>
+<p>جعلها المصنف أربعة، ويمكن ضمُّ الأول والثاني فتصير <b>ثلاثة</b> كما قال غيره من الشافعية: طهور، وطاهر، ونجس.</p>
+<div class="tree"><div class="root">أقسام المياه</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>١. طاهرٌ مطهِّر (الطَّهور)</b>غير مكروه: المطلق<br>مكروه: المشمَّس<br>محرَّم: المغصوب <span class="muted">(زيادة)</span></div>
+<div class="kid"><b>٢. طاهرٌ غيرُ مطهِّر</b>المستعمل<br>المتغيِّر بطاهرٍ مخالط</div>
+<div class="kid"><b>٣. نجس</b>قليلٌ لاقته نجاسة<br>كثيرٌ تغيَّر بالنجاسة</div>
+</div></div>
+<h4 id="h2">القسم الأول: الماء الطَّهور (طاهرٌ في نفسه مطهِّرٌ لغيره)</h4>
+<ul>
+<li><b>الماء المطلق:</b> الباقي على أصل خلقته، يقع عليه اسم «الماء» بلا قيد لازم — طهورٌ غير مكروه.</li>
+<li><b>الماء المشمَّس:</b> طهورٌ لكنه <b>مكروهٌ كراهةً شرعيةً في البدن</b>.</li>
+<li><b>الماء المغصوب أو المسروق:</b> طهورٌ يصحُّ التطهُّر به، لكن <b>يحرُم</b> استعماله — ولم يذكره المصنف.</li>
+</ul>
+<div class="grid">
+<div class="cell g"><b>شروط كراهة المشمَّس</b><span class="n">١</span>في بلدٍ حار<br><span class="n">٢</span>في زمن الحرِّ الشديد<br><span class="n">٣</span>في إناءٍ منطبع (معدن) غير الذهب والفضة<br><span class="n">٤</span>أن يُستعمل في البدن وهو حارّ</div>
+<div class="cell b"><b>لماذا كُره ولم يحرُم؟</b>لأنه يُورث البرص، لكن ترتُّب المرض عليه <b>نادر</b>؛ فلم يقولوا بالتحريم.</div>
+</div>
+<div class="box faida"><span class="bl">فائدة معاصرة</span>
+<p>ذكر الشيخ من عنده أنه يمكن أن يُقال بكراهة استعمال الماء الموضوع في <b>الأكياس والقوارير البلاستيكية</b> غير المخصَّصة لحفظه إذا عُرِّضت للشمس؛ قياسًا على المشمَّس، إن ثبت طبًّا ضررُها وكان ترتُّب المرض نادرًا، فإن غلب الضررُ فقد يُمنع شرعًا.</p>
+</div>
+<h4 id="h3">القسم الثاني: الطاهر غيرُ المطهِّر</h4>
+<p>وهو نوعان:</p>
+<div class="grid">
+<div class="cell"><b>(أ) الماء المستعمل</b>ما استُعمل في <b>فرض طهارة</b> وهو <b>دون القلتين</b> و<b>انفصل عن العضو</b>.</div>
+<div class="cell g"><b>(ب) المتغيِّر بطاهر</b>ما تغيَّر <b>تغيُّرًا فاحشًا</b> بـ<b>مخالطٍ طاهر</b> <b>يستغني الماء عنه</b>، حتى لم يُطلق عليه اسم الماء بلا قيد.</div>
+</div>
+<div class="box dabit"><span class="bl">ضابطُ المستعمَل — ثلاثة قيود</span>
+<b>١. في فرض طهارة:</b> كالغسلة الأولى في وضوءٍ واجب، أو غسل الجنابة. فيَخرج نفلُ الطهارة كتجديد الوضوء وغسل الجمعة؛ فماؤه يبقى طهورًا.<br>
+<b>٢. دون القلتين:</b> فلو جُمع المستعمل فبلغ قلتين فأكثر عاد طهورًا.<br>
+<b>٣. انفصاله عن العضو:</b> فما دام الماء متردِّدًا على العضو لا يُحكم باستعماله.
+</div>
+<div class="box dabit"><span class="bl">ضابطُ المتغيِّر بطاهر — ثلاثة قيود</span>
+<b>١. تغيُّرٌ فاحش</b> يسلبه اسم الماء؛ أما اليسير فلا يسلب الطهورية.<br>
+<b>٢. بمخالط</b> (ما لا يمكن فصله كالحبر والصابون)، لا بمجاور (ما يتميَّز للعين ويمكن فصله كعود الطِّيب) — فالتغيُّر بالمجاور لا يضر وإن ظهرت رائحته.<br>
+<b>٣. بطاهرٍ يستغني الماءُ عنه:</b> فلا يضرُّ التغيُّر بما في مقرِّه أو ممرِّه كالطين والطُّحلب. أما التغيُّر بنجسٍ فحكمه النجاسة كما يأتي.
+</div>
+<h4 id="h4">القسم الثالث: الماء النجس</h4>
+<div class="vs">
+<div class="side"><b style="color:var(--red)">القليل (دون القلتين)</b>ينجُس <b>بمجرَّد ملاقاة</b> نجاسةٍ غير معفوٍّ عنها، <b>تغيَّر أو لم يتغيَّر</b>.</div>
+<div class="mid">≠</div>
+<div class="side"><b style="color:var(--green)">الكثير (قلتان فأكثر)</b>لا ينجُس إلا إذا <b>تغيَّر أحدُ أوصافه الثلاثة</b>: الطعم أو اللون أو الريح — ولا يُشترط اجتماعها.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«إذا بلغ الماءُ قلتين لم يحمل الخبث»</span>، وفي رواية: <span class="hadith">«لم ينجُس»</span> <span class="src">[رواه أبو داود وغيره]</span>. فدلَّ مفهومه على أن ما دون القلتين يحمل الخبث.</p>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>قيد «غير معفوٍّ عنها» يُخرج ميتة ما لا نفسَ له سائلة كالذباب والنمل والنحل؛ فهي نجسة في معتمد المذهب، لكنها يُعفى عنها في الماء فلا تنجِّس القليل.</p>
+</div>
+<h4 id="h5">تقديرُ القلتين</h4>
+<div class="grid">
+<div class="cell g"><b>بالوزن</b>خمسمائة رطلٍ بغدادي تقريبًا.</div>
+<div class="cell"><b>بالمساحة</b>ذراعٌ وربعٌ طولًا وعرضًا وعمقًا (الذراع ≈ ٤٨ سم ⇐ ذراعٌ وربع ≈ ٦٠ سم).</div>
+<div class="cell b"><b>باللترات</b>قدَّرها الشيخ بنحو <b>٢١٧ لترًا</b> ورآه الأضبط، ومنهم من قال ٢٠٠ لتر، ومنهم ١٩٣ لترًا.</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>قوله «تقريبًا في الأصح» معناه أن التقدير <b>تقريبي لا تحديدي</b>؛ فلا يضرُّ نقصُ لترٍ أو لترين.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>توضأ رجلٌ وضوءَ تجديدٍ من إناءٍ صغير، فما حكم الماء المتساقط منه؟</div><button type="button" class="tq-o" data-ok="0">طاهرٌ غير مطهِّر؛ لأنه مستعمل<span class="why">الاستعمال إنما يكون في فرض الطهارة.</span></button><button type="button" class="tq-o" data-ok="1">طهورٌ؛ لأنه استُعمل في طهارةٍ مستحبة<span class="why">صحيح؛ وضوء التجديد نفل، فلا يصير الماء به مستعملًا.</span></button><button type="button" class="tq-o" data-ok="0">نجس<span class="why">لا وجه لنجاسته.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>وُضع عودُ طيبٍ في ماءٍ فتغيَّرت رائحته كثيرًا. ما حكمه؟</div><button type="button" class="tq-o" data-ok="1">طهورٌ؛ لأن التغيُّر بمجاور<span class="why">صحيح؛ العود يتميَّز ويمكن فصله، فهو مجاور لا يسلب الطهورية.</span></button><button type="button" class="tq-o" data-ok="0">طاهرٌ غير مطهِّر؛ للتغيُّر الفاحش<span class="why">إنما يسلب الطهوريةَ التغيُّرُ بالمخالط.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">ليس من صور الكراهة المذكورة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ماءٌ قدرُه ٢٥٠ لترًا وقعت فيه قطرة بول ولم يتغيَّر شيء من أوصافه:</div><button type="button" class="tq-o" data-ok="0">نجس؛ لأنه لاقى نجاسة<span class="why">هذا حكم القليل لا الكثير.</span></button><button type="button" class="tq-o" data-ok="1">طهور؛ لأنه بلغ القلتين ولم يتغيَّر<span class="why">صحيح؛ الكثير لا ينجس إلا بالتغيُّر.</span></button><button type="button" class="tq-o" data-ok="0">طاهرٌ غير مطهِّر<span class="why">لا يكون كذلك بملاقاة النجس.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>لماذا قال الشافعية بكراهة المشمَّس لا بتحريمه؟</div><button type="button" class="tq-o" data-ok="0">لأنه لا ضرر فيه أصلًا<span class="why">بل علَّته أنه يورث البرص.</span></button><button type="button" class="tq-o" data-ok="1">لندرة ترتُّب البرص على استعماله<span class="why">صحيح؛ فلما كان المرض نادرًا لم يقولوا بالتحريم.</span></button><button type="button" class="tq-o" data-ok="0">لأنه يتغيَّر بطاهر<span class="why">لا علاقة لذلك بالحكم.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s5"><h3><span class="secnum">٥</span>المائعاتُ غيرُ الماء</h3>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>المائعات غيرُ الماء — كاللبن والزيت والعصير — لها <b>حكمُ الماء القليل</b> وإن كثرت؛ فتنجُس بمجرد ملاقاة النجاسة ولو لم تتغيَّر، ولو بلغت قلالًا كثيرة.</p>
+</div>
+<p><b>العلة:</b> أن هذه المائعات لا يشقُّ حفظُها من النجاسة وإن كثرت، بخلاف الماء.</p>
+</section>
+<section class="card" id="s6"><h3><span class="secnum">٦</span>فصلٌ: جلودُ الميتة والدِّباغ</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وجلودُ الميتة تطهُر بالدباغ، إلا جلدَ الكلب والخنزير وما تولَّد منهما أو من أحدهما. وعظمُ الميتة وشعرُها نجِس إلا الآدمي».</p>
+</div>
+<h4>مناسبة هذا الفصل لما قبله — من جهتين</h4>
+<ol>
+<li>أن <b>الدابغ</b> من وسائل الطهارة، فلما تكلَّم على الماء — أهمِّ الوسائل — ثنَّى بالدابغ.</li>
+<li>أن الماء يحتاج إلى إناء، وكانت الآنية غالبًا تُصنع من الجلود؛ فاحتجنا لمعرفة متى تطهر.</li>
+</ol>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الميتة:</b> ما زالت حياتُه بغير ذكاةٍ شرعية — كذبيحة الوثني، والمخنوقة، والساقطة من علو، وما لا تُحلُّه الذكاة كالحمار الأهلي ولو ذُبح.
+</div>
+<div class="box taarif"><span class="bl">تعريف الدباغ</span>
+<b>الدباغ:</b> نزعُ فضول الجلد (من شحمٍ وبقايا لحمٍ ودم) بمادةٍ حِرِّيفة، سواء أكانت طاهرةً كقشور الرمان، أم نجسةً كذرق الطيور، ويصحُّ بالمنظِّفات المعاصرة.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«إذا دُبغ الإهابُ فقد طهُر»</span> <span class="src">[رواه مسلم]</span> — وهو عامٌّ في جميع الجلود.</p>
+</div>
+<div class="steps">
+<div class="step"><b>قبل الدبغ</b>الجلد نجس كسائر أجزاء الميتة</div><span class="step-arrow">⟵</span>
+<div class="step"><b>الدبغ</b>بمادة حرِّيفة تُزيل الفضول</div><span class="step-arrow">⟵</span>
+<div class="step"><b>بعده</b>يطهر ظاهره وباطنه، ويطهر الشعر القليل تبعًا</div><span class="step-arrow">⟵</span>
+<div class="step"><b>ثم</b>يجب غسله (لأنه صار كثوبٍ متنجس)</div>
+</div>
+<h4 id="h6">ما لا يطهر بالدباغ</h4>
+<div class="chips"><span class="chip"><i>١</i>جلد الكلب</span><span class="chip"><i>٢</i>جلد الخنزير</span><span class="chip"><i>٣</i>ما تولَّد منهما أو من أحدهما مع غيره</span></div>
+<p><b>العلة:</b> أنهما <b>نجسان في حال الحياة</b>، والدباغ إنما يطهِّر جلدًا <b>نجُس بالموت</b>؛ فهو يعيده إلى ما كان عليه.</p>
+<h4 id="h7">عظمُ الميتة وشعرُها</h4>
+<p>الميتة نجسةٌ <b>بجميع أجزائها</b>: لحمًا وشحمًا ودمًا وعظمًا وشعرًا وجلدًا، إلا الجلد إذا دُبغ.</p>
+<div class="box dabit"><span class="bl">ضابطٌ عام</span>
+<p>جميعُ الميتات نجسة إلا ثلاثًا: <b>ميتة الآدمي، والسمك، والجراد</b>.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما الذي يطهِّره الدباغ؟</div><button type="button" class="tq-o" data-ok="0">كل جلدٍ بلا استثناء<span class="why">يُستثنى الكلب والخنزير وفرعهما.</span></button><button type="button" class="tq-o" data-ok="1">جلدَ الميتة الذي نجُس بالموت<span class="why">صحيح؛ لحديث «إذا دُبغ الإهاب فقد طهر».</span></button><button type="button" class="tq-o" data-ok="0">عظمَ الميتة وشعرَها<span class="why">هما نجسان، والدباغ خاصٌّ بالجلد (ويطهر قليلُ الشعر تبعًا).</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>دُبغ جلدٌ بذرق الطيور، فما حكمه؟</div><button type="button" class="tq-o" data-ok="0">لا يصح الدبغ؛ لأن المادة نجسة<span class="why">يصح الدبغ بالحرِّيف ولو كان نجسًا.</span></button><button type="button" class="tq-o" data-ok="1">يطهر بالدبغ، ثم يجب غسله<span class="why">صحيح؛ ويجب غسله بعد الدبغ مطلقًا.</span></button><button type="button" class="tq-o" data-ok="0">يطهر ولا يحتاج إلى غسل<span class="why">بل يجب غسله.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أيُّ الميتات الآتية طاهرة؟</div><button type="button" class="tq-o" data-ok="0">ميتة الشاة<span class="why">نجسة.</span></button><button type="button" class="tq-o" data-ok="1">ميتة الجراد<span class="why">صحيح؛ الطاهر من الميتات: الآدمي والسمك والجراد.</span></button><button type="button" class="tq-o" data-ok="0">ميتة الذباب<span class="why">نجسة في المعتمد، لكن يُعفى عنها في الماء.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d2"><h2>الآنية، والسواك، والوضوء</h2><div class="ls">ما يحل ويحرم من الأواني · أحكام السواك · شروط الوضوء · أحكام النية السبعة · فروض الوضوء · سننه</div></div>
+<section class="card" id="s7"><h3><span class="secnum">٧</span>فصلٌ: استعمالُ الآنية</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ولا يجوز استعمالُ أواني الذهب والفضة، ويجوز استعمالُ غيرهما من الأواني».</p>
+</div>
+<p>لما كان الماء يحتاج إلى إناءٍ يُحمل فيه، ناسب ذكرُ ما يحل وما يحرم من الآنية. وبدأ المصنف بالمحرَّم لأنه <b>المستثنى</b>، والأصل جواز استعمال الأواني.</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«لا تشربوا في آنية الذهب والفضة، ولا تأكلوا في صِحافها»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+<div class="grid">
+<div class="cell r"><b>المحرَّم</b>أواني الذهب والفضة: استعمالًا في أكلٍ أو شربٍ أو غيرهما، و<b>اتخاذًا واقتناءً</b> — للرجال والنساء سواء.</div>
+<div class="cell"><b>المباح</b>كلُّ إناءٍ طاهرٍ غيرهما: خشب، زجاج، بلاستيك، طين… <b>ولو كان نفيسًا</b> بمادته كالياقوت والجواهر، أو بإتقان صنعته.</div>
+<div class="cell g"><b>المكروه</b>أواني المشركين — كتابيين أو غيرهم، تحرَّزوا من النجاسة أو لا — مكروهة لكنها جائزة؛ لأن الأصل الطهارة.</div>
+</div>
+<div class="box dabit"><span class="bl">قاعدة فقهية</span>
+<p>«ما حرُم استعمالُه حرُم اتخاذُه».</p>
+</div>
+<div class="box faida"><span class="bl">من التشجير</span>
+<p>المضبَّب بالفضة: تحرم <b>الضبَّة الكبيرة للزينة</b>، وتجوز الصغيرة للحاجة <span class="muted">(وفيها تفصيلٌ يُدرس في المطوَّلات)</span>.</p>
+</div>
+</section>
+<section class="card" id="s8"><h3><span class="secnum">٨</span>فصلٌ: السِّواك</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والسواكُ مستحبٌّ في كل حال، إلا بعد الزوال للصائم. وهو في ثلاثة مواضع أشدُّ استحبابًا: عند تغيُّر الفم من أَزْمٍ وغيره، وعند القيام من النوم، وعند القيام إلى الصلاة».</p>
+</div>
+<p>قدَّم المصنف السواك على الوضوء <b>إشارةً إلى أنه أول سنن الوضوء</b>، وتبعه جماعة من الشافعية.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والسُّننُ: السِّواكُ ثم بَسمِلا</span><span>واغسِلْ يديكَ قبلَ أن تُدخِلا</span></div><div class="who">الزُّبَد — ابن رسلان</div></div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<p>السواك يُطلق على معنيين: <b>الفعل</b> (الاستياك) — وهو المحكوم عليه بالاستحباب في المتن — و<b>الآلة</b> التي يُستاك بها، وهي <b>كلُّ خشنٍ طاهر</b>: عود أراك، أو فرشاة أسنان، ونحوها. وأولاه الأراك.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«السواكُ مَطهرةٌ للفم، مَرضاةٌ للرب»</span> <span class="src">[رواه البخاري معلقًا]</span>.</p>
+</div>
+<h4 id="h8">حكمه بعد الزوال للصائم</h4>
+<p>يُكره للصائم بعد الزوال، فرضًا كان صومُه أو نفلًا.</p>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>صائمٌ نام بعد العصر فاستيقظ وقد تغيَّر فمُه بالنوم: هل يُستحب له السواك لوجود المقتضي؟<br></p>
+<b>ظاهر كلام المصنف</b> — وهو ما اعتمده <b>العلامة ابن حجر</b> — أنه مكروهٌ مطلقًا: وُجد المقتضي أو لم يوجد. وللعلامة الرملي تفصيلٌ ليس هذا محلَّه.
+</div>
+<h4 id="h9">المواضع الثلاثة التي يتأكَّد فيها</h4>
+<p>«أشدُّ استحبابًا» أي: الشارع يطلبه فيها أكثر، والثواب عليه أعظم.</p>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>عند تغيُّر الفم</b>رائحةً أو لونَ أسنان، من <b>أَزْم</b> (بسكون الزاي: السكوت الطويل) أو غيره.</div>
+<div class="cell"><b><span class="n">٢</span>عند القيام من النوم</b>ليلًا ونهارًا؛ لحديث: «كان ﷺ إذا قام من الليل يَشُوصُ فاه بالسواك».</div>
+<div class="cell"><b><span class="n">٣</span>عند القيام إلى الصلاة</b>فرضًا أو نفلًا؛ لحديث: «لولا أن أشقَّ على أمتي لأمرتهم بالسواك عند كل صلاة».</div>
+</div>
+<p><b>ومواضع أخرى لم يذكرها المصنف:</b> عند الوضوء — «لأمرتهم بالسواك مع كل وضوء» — وعند قراءة القرآن قبل التعوُّذ.</p>
+<h4 id="h10">آدابُ الاستياك</h4>
+<ol>
+<li>أن ينوي به السنة.</li>
+<li>أن يستاك بيده اليمنى.</li>
+<li>أن يبدأ بالجانب الأيمن من فمه.</li>
+<li>أن يُمرَّه على ظاهر الأسنان وباطنها عرضًا، وعلى كراسي الأضراس طولًا وعرضًا.</li>
+<li>أن يُمرَّه على لسانه طولًا.</li>
+<li>أن ينظِّفه؛ لحديث عائشة رضي الله عنها: «فأخذتُ السواك فقضَمتُه فطيَّبتُه، ثم دفعتُه إلى النبي ﷺ».</li>
+</ol>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>يُسَنُّ لا بعدَ زوالِ الصائمِ</span><span>وأكَّدوه لانتباهِ النائمِ</span></div><div class="bayt"><span>ولِتغيُّرِ الفمِ وللصلاهْ</span><span>وسُنَّ باليُمنى، الأراكُ أولاهْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيُّ الآنية يحرُم استعمالها؟</div><button type="button" class="tq-o" data-ok="0">إناءٌ من الياقوت<span class="why">يجوز ولو كان نفيسًا؛ فالتحريم خاصٌّ بالذهب والفضة.</span></button><button type="button" class="tq-o" data-ok="1">إناءٌ من فضة للشرب<span class="why">صحيح؛ للحديث المتفق عليه، ويحرم اتخاذه أيضًا.</span></button><button type="button" class="tq-o" data-ok="0">إناءٌ مما يستعمله المشركون<span class="why">مكروه لا محرَّم.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما المراد بـ«الأَزْم» في قول المصنف «عند تغيُّر الفم من أزم»؟</div><button type="button" class="tq-o" data-ok="0">الأكل الكثير<span class="why">ليس هذا معناه.</span></button><button type="button" class="tq-o" data-ok="1">السكوت الطويل<span class="why">صحيح؛ وهو بسكون الزاي.</span></button><button type="button" class="tq-o" data-ok="0">النوم<span class="why">النوم موضعٌ مستقل ذكره المصنف بعده.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صائم نفلٍ أراد السواك بعد الظهر، فما حكمه على المعتمد عند ابن حجر؟</div><button type="button" class="tq-o" data-ok="1">مكروه<span class="why">صحيح؛ يُكره للصائم بعد الزوال فرضًا كان أو نفلًا، ولو وُجد المقتضي.</span></button><button type="button" class="tq-o" data-ok="0">مستحب<span class="why">لا يُستحب بعد الزوال للصائم.</span></button><button type="button" class="tq-o" data-ok="0">حرام<span class="why">لم يقل أحدٌ من الشافعية بالتحريم.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s9"><h3><span class="secnum">٩</span>الوضوء: تعريفه، وفضله، وشروطه</h3>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الوضوء لغةً:</b> اسمٌ لغسل بعض الأعضاء. <b>وشرعًا:</b> غسلُ الأعضاء الأربعة بنيةٍ مخصوصة مع الترتيب.
+</div>
+<div class="box faida"><span class="bl">فائدة لغوية</span>
+<b>الوُضوء</b> بضم الواو: الفعل. و<b>الوَضوء</b> بفتحها: الماء الذي يُتوضأ به؛ تقول: «أحضِر لي وَضوءًا».
+</div>
+<ul>
+<li>فُرض الوضوء مع الصلاة ليلة الإسراء والمعراج، وليس من خصائص هذه الأمة؛ وإنما خصيصتُها <b>الغُرَّة والتحجيل</b>: «إن أمتي يُدعَون يوم القيامة غُرًّا محجَّلين من آثار الوضوء».</li>
+<li>من فوائده: التحصين من الشيطان، والحفظ من المعاصي، وأنه علامة الإيمان: «لا يحافظ على الوضوء إلا مؤمن».</li>
+<li>بالوضوء تحصل طهارة الظاهر، وبالصلاة طهارة الباطن؛ فيجتمع للعبد الطهارتان.</li>
+</ul>
+<h4 id="h11">شروط الوضوء (لم يذكرها المصنف)</h4>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>الإسلام</b>فلا يصح من كافر؛ لأنه غير متأهِّل للعبادة.</div>
+<div class="cell"><b><span class="n">٢</span>التمييز</b>فلا يصح من مجنون ولا صبيٍّ غير مميِّز.</div>
+<div class="cell"><b><span class="n">٣</span>الماء الطهور</b>كما تقدم في أقسام المياه.</div>
+<div class="cell"><b><span class="n">٤</span>عدم المانع</b><b>الحسي:</b> ما يمنع وصول الماء إلى البشرة كالوسخ تحت الأظفار وبعض الأصباغ.<br><b>الشرعي:</b> كالحيض والنفاس.</div>
+<div class="cell g"><b><span class="n">٥</span>دخول الوقت</b>خاصٌّ بـ<b>دائم الحدث</b> كالمستحاضة وصاحب السلس.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>له شروطٌ خمسةٌ: طَهورُ ما</span><span>وكونُه مميِّزًا ومُسلِما</span></div><div class="bayt"><span>وعدمُ المانعِ من وصولِ</span><span>ماءٍ إلى بَشَرةِ المغسولِ</span></div><div class="bayt"><span>ويدخلُ الوقتُ لدائمِ الحدثْ</span><span>وعدَّ منها الرافعيْ رفعَ الخَبَثْ</span></div><div class="who">الزُّبَد</div></div>
+</section>
+<section class="card" id="s10"><h3><span class="secnum">١٠</span>فروضُ الوضوء الستة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وفروض الوضوء ستة أشياء: النيةُ عند غسل الوجه، وغسلُ الوجه، وغسلُ اليدين إلى المرفقين، ومسحُ بعض الرأس، وغسلُ الرجلين إلى الكعبين، والترتيبُ على ما ذكرناه».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الفرض:</b> ما أمر به الشارع أمرًا جازمًا، وهو مرادفٌ للواجب عند جماهير الأصوليين، خلافًا لأبي حنيفة الذي فرَّق بينهما.
+</div>
+<div class="steps">
+<div class="step"><b>١</b>النية عند غسل الوجه</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>غسل الوجه</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>غسل اليدين مع المرفقين</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>مسح بعض الرأس</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b>غسل الرجلين مع الكعبين</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٦</b>الترتيب</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ﴾</span> <span class="src">[المائدة: ٦]</span> — للأعضاء الأربعة.<br>
+<p>وللنية: <span class="hadith">«إنما الأعمال بالنيات، وإنما لكل امرئٍ ما نوى»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+<h4 id="h12">الفرض الأول: النية — وأحكامها السبعة</h4>
+<p>ينوي المتوضئ: رفعَ الحدث، أو الطهارةَ للصلاة، أو فرضَ الوضوء، أو الوضوءَ، أو استباحةَ ما يفتقر إلى وضوء — وكلُّها صحيحة، ويقرنها <b>بأول غسل الوجه</b>.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>سبعُ سؤالاتٍ أتتْ في نيَّةٍ</span><span>تُلفى لمن حاولها بلا وَسَنْ</span></div><div class="bayt"><span>حقيقةٌ، حكمٌ، محلٌّ، وزمنْ</span><span>كيفيةٌ، شرطٌ، ومقصودٌ حسنْ</span></div><div class="who">ناظمٌ في أحكام النية</div></div>
+<div class="tw"><table><tr><th>الحكم</th><th>بيانه</th></tr>
+<tr><td>١. حقيقتها</td><td>قصدُ الشيء مقترنًا بفعله؛ فإن تأخَّر الفعل سُمِّي <b>عزمًا</b> لا نية.</td></tr>
+<tr><td>٢. حكمها</td><td>الوجوب غالبًا؛ ومن غير الغالب: إزالة النجاسة، فالنية فيها مستحبة.</td></tr>
+<tr><td>٣. محلها</td><td>القلب، ويُستحب التلفظ بها ليساعد اللسانُ القلب.</td></tr>
+<tr><td>٤. زمنها</td><td>أولُ العبادة غالبًا، وقد تتقدَّم كما في الصوم (وقيل: هو عزمٌ قام مقام النية).</td></tr>
+<tr><td>٥. كيفيتها</td><td>تختلف باختلاف الأبواب: في الوضوء ينوي رفع الحدث، وفي التيمم لا يصح ذلك بل ينوي استباحة الصلاة.</td></tr>
+<tr><td>٦. شروطها (٤)</td><td>الإسلام · التمييز · العلم بالمنوي · عدم المنافي.</td></tr>
+<tr><td>٧. مقصودها</td><td>تمييزُ العبادات عن العادات (غسل الجنابة عن غسل التبرُّد)، وتمييزُ رتب العبادات بعضها عن بعض.</td></tr>
+</table></div>
+<h4 id="h13">الفرض الثاني: غسل الوجه</h4>
+<div class="vs">
+<div class="side"><b>حدُّه طولًا</b>من منابت شعر الرأس غالبًا إلى منتهى الذقن.</div>
+<div class="mid">×</div>
+<div class="side"><b>حدُّه عرضًا</b>ما بين الأذنين.</div>
+</div>
+<p>ويجب غسل ما عليه من شعرٍ <b>خفيفٍ وكثيف</b>: الشارب، والعنفقة، والحاجب، والأهداب.</p>
+<ul>
+<li><b>الخفيف:</b> ما تُرى البشرة من خلاله في مجلس التخاطب عرفًا. <b>والكثيف:</b> ما لا تُرى.</li>
+<li><b>يُستثنى:</b> اللحية والعارض الكثيفان من الرجل؛ فيجب غسل ظاهرهما دون باطنهما.</li>
+</ul>
+<h4 id="h14">الفرض الثالث والرابع والخامس</h4>
+<div class="grid">
+<div class="cell"><b>غسل اليدين إلى المرفقين</b>أي <b>مع</b> المرفقين، وما عليهما من شعرٍ ونحوه، ولو قُطع بعض اليد وجب غسل ما بقي.</div>
+<div class="cell g"><b>مسح بعض الرأس</b>شيءٌ من بشرته، أو بعضُ شعرةٍ <b>في حدِّ الرأس</b>؛ فلا يكفي مسحُ ما خرج عن حدِّه لو مُدَّ.</div>
+<div class="cell b"><b>غسل الرجلين إلى الكعبين</b>والكعبان: العظمان الناتئان عند مفصل الساق والقدم، فيجب غسلهما مع القدم.</div>
+</div>
+<h4 id="h15">الفرض السادس: الترتيب</h4>
+<p>أن يضع كلَّ عضوٍ في مرتبته؛ فلو تركه <b>عمدًا أو سهوًا</b> لم يصح وضوؤه.</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>ذكرُ الممسوح بين المغسولات في الآية، ولا يُفعل ذلك عند العرب إلا لفائدة وهي الترتيب، ولم يُنقل عنه ﷺ أنه توضأ إلا مرتِّبًا، وقال: <span class="hadith">«ابدؤوا بما بدأ الله به»</span>.</p>
+</div>
+<div class="box dabit"><span class="bl">يسقط الترتيب في حالتين</span>
+<b>١.</b> إذا <b>انغمس المحدث</b> في ماءٍ — ولو قليلًا — ناويًا الوضوء، ولو خرج فورًا.<br>
+<b>٢.</b> إذا كان عليه <b>حدثٌ أكبر</b> فاغتسل ناويًا رفعه؛ فيرتفع الأصغر تبعًا ولو لم ينوِه.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما الفرق بين النية والعزم؟</div><button type="button" class="tq-o" data-ok="1">النية قصدٌ مقترنٌ بالفعل، والعزم قصدٌ تأخَّر عنه الفعل<span class="why">صحيح؛ هذه حقيقة النية.</span></button><button type="button" class="tq-o" data-ok="0">لا فرق بينهما<span class="why">بينهما فرقٌ في الاقتران بالفعل.</span></button><button type="button" class="tq-o" data-ok="0">العزم في القلب والنية باللسان<span class="why">كلاهما في القلب.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>رجلٌ كثيف اللحية: ما الواجب في غسلها؟</div><button type="button" class="tq-o" data-ok="0">غسل ظاهرها وباطنها<span class="why">هذا في الخفيفة.</span></button><button type="button" class="tq-o" data-ok="1">غسل ظاهرها فقط، ويُسن تخليل باطنها<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا يجب غسلها<span class="why">بل يجب غسل الظاهر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>غسل رجلٌ رجليه قبل وجهه ناسيًا، ثم أتمَّ وضوءه:</div><button type="button" class="tq-o" data-ok="0">يصح؛ لأنه ناسٍ<span class="why">الترتيب لا يسقط بالنسيان.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ لأن الترتيب فرضٌ لا يسقط بالسهو<span class="why">صحيح؛ ويسقط فقط بالانغماس أو الاندراج في الغسل.</span></button><button type="button" class="tq-o" data-ok="0">يصح مع الكراهة<span class="why">لا، بل لا يصح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>في أي عبادة تكون النية مستحبة لا واجبة؟</div><button type="button" class="tq-o" data-ok="0">الوضوء<span class="why">النية فيه فرض.</span></button><button type="button" class="tq-o" data-ok="0">التيمم<span class="why">النية فيه فرض.</span></button><button type="button" class="tq-o" data-ok="1">إزالة النجاسة<span class="why">صحيح؛ وهي من غير الغالب في حكم النية.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s11"><h3><span class="secnum">١١</span>سننُ الوضوء العشر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وسننه عشرة أشياء: التسمية، وغسل الكفين قبل إدخالهما الإناء، والمضمضة، والاستنشاق، ومسحُ جميع الرأس، ومسح الأذنين ظاهرهما وباطنهما بماءٍ جديد، وتخليل اللحية الكثَّة، وتخليل أصابع اليدين والرجلين، وتقديم اليمنى على اليسرى، والطهارة ثلاثًا ثلاثًا، والموالاة».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>السنة</b> — وترادف المستحب والتطوع والمندوب —: ما أمر به الشارع أمرًا غير جازم. <b>حكمها:</b> يُثاب فاعلها ولا يُعاقب تاركها. وأوصلها بعضهم إلى نحو خمسين سنة، اقتصر المصنف على أهمها.
+</div>
+<div class="tw"><table><tr><th>السنة</th><th>أبرز أحكامها</th></tr>
+<tr><td>التسمية</td><td>تُقرن بغسل الكفين وبالنية المستحبة (فتجتمع سنةٌ قلبية وقولية وفعلية). إن نسيها أتى بها أثناء الوضوء، لا بعد فراغه. وأقلُّها «بسم الله»، وأكملها البسملة كاملة.</td></tr>
+<tr><td>غسل الكفين</td><td>خارجَ الإناء قبل إدخالهما؛ لحديث عثمان رضي الله عنه: «فأفرغ على يديه من إنائه فغسلهما ثلاث مرات».</td></tr>
+<tr><td>المضمضة والاستنشاق</td><td>المضمضة: إيصال الماء إلى الفم وإدارتُه ثم مجُّه. والاستنشاق: إيصاله إلى الأنف وجذبه إلى الخياشيم ثم نثرُه. والأفضل ثلاثُ غرفات لكلٍّ منهما معًا، وتُسن المبالغة إلا للصائم فتُكره.</td></tr>
+<tr><td>مسح جميع الرأس</td><td>يبدأ بمقدَّمه ويذهب إلى قفاه ثم يردُّهما؛ اتباعًا للسنة، وخروجًا من خلاف مالكٍ وأحمد. ومن عليه عمامة مسح الناصية ثم كمَّل على العمامة.</td></tr>
+<tr><td>مسح الأذنين</td><td>ظاهرهما وباطنهما بماءٍ جديد غير ماء الرأس.</td></tr>
+<tr><td>تخليل اللحية الكثَّة</td><td>باطنُها؛ أما الخفيفة فيجب غسلها.</td></tr>
+<tr><td>تخليل الأصابع</td><td>«وخلِّل بين الأصابع» — اليدان بالتشبيك، والرجلان بخنصر اليسرى من أسفل: من خنصر اليمنى إلى خنصر اليسرى. ويجب إن لم يصل الماء إلا به.</td></tr>
+<tr><td>تقديم اليمنى</td><td>فيما لا يُغسل دفعةً (اليدين والرجلين)؛ أما الوجه والأذنان فمرةً واحدة. «كان ﷺ يعجبه التيمُّن في تنعُّله وترجُّله وطُهوره وفي شأنه كله».</td></tr>
+<tr><td>التثليث</td><td>في المغسول والممسوح والتخليل والدلك والسواك والأذكار، إلا مسح الخف، وكذا الجبيرة على ما اعتمده ابن حجر.</td></tr>
+<tr><td>الموالاة</td><td>غسلُ العضو قبل جفاف ما قبله.</td></tr>
+</table></div>
+<div class="box dabit"><span class="bl">الموالاة ثلاث مراتب</span>
+<b>سنة</b> في الأصل · <b>واجبة وشرطٌ لصحة الوضوء</b> في حق دائم الحدث · <b>واجبة لا شرط</b> فيمن ضاق عليه وقت الصلاة.
+</div>
+<div class="box faida"><span class="bl">الذكر بعد الوضوء</span>
+<p>«أشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمدًا عبده ورسوله، اللهم اجعلني من التوابين واجعلني من المتطهرين، سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت، أستغفرك وأتوب إليك»، واستحب جماعةٌ الصلاة على النبي ﷺ.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>نسي التسمية في أول الوضوء وتذكَّرها عند غسل رجليه:</div><button type="button" class="tq-o" data-ok="1">يأتي بها حينئذٍ<span class="why">صحيح؛ يأتي بها في أثنائه، لا بعد فراغه.</span></button><button type="button" class="tq-o" data-ok="0">فاتت ولا يأتي بها<span class="why">إنما تفوت بالفراغ من الوضوء.</span></button><button type="button" class="tq-o" data-ok="0">يعيد الوضوء<span class="why">لا تبطل الطهارة بترك سنة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>متى تكون الموالاة شرطًا في صحة الوضوء؟</div><button type="button" class="tq-o" data-ok="0">دائمًا<span class="why">هي سنةٌ في الأصل.</span></button><button type="button" class="tq-o" data-ok="1">في حق دائم الحدث<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">فيمن ضاق عليه الوقت<span class="why">هي واجبة في حقه لكنها ليست شرطًا لصحة وضوئه.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ما الذي يُستثنى من سنة التثليث؟</div><button type="button" class="tq-o" data-ok="0">مسح الرأس<span class="why">يُسن تثليثه.</span></button><button type="button" class="tq-o" data-ok="1">مسح الخف<span class="why">صحيح؛ لا تكرار فيه.</span></button><button type="button" class="tq-o" data-ok="0">السواك<span class="why">يُسن تثليثه.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d3"><h2>الاستنجاء، وآداب قضاء الحاجة، ونواقض الوضوء</h2><div class="ls">مراتب الاستنجاء · شروط الحجر · آداب الخلاء · النواقض الستة وشروطها · اليقين لا يزول بالشك</div></div>
+<section class="card" id="s12"><h3><span class="secnum">١٢</span>فصلٌ: الاستنجاء</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والاستنجاءُ واجبٌ من البول والغائط، والأفضل أن يستنجي بالأحجار ثم يُتبعها بالماء، ويجوز أن يقتصر على الماء، أو على ثلاثة أحجارٍ يُنقي بهنَّ المحل، فإذا أراد الاقتصار على أحدهما فالماء أفضل».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الاستنجاء لغةً:</b> القطع. <b>وشرعًا:</b> إزالة الخارج النجس الملوِّث من الفرج عن الفرج بماءٍ أو حجر.
+</div>
+<p><b>حكمه:</b> واجبٌ من كل خارجٍ نجسٍ ملوِّث. وقول المصنف «من البول والغائط» على سبيل <b>التمثيل لا الحصر</b>.</p>
+<h4 id="h16">مراتب الاستنجاء الثلاث</h4>
+<div class="steps">
+<div class="step"><b>الأولى (الأفضل)</b>الجمع: الحجر أولًا ثم الماء</div><span class="step-arrow">⟵</span>
+<div class="step"><b>الثانية</b>الاقتصار على الماء</div><span class="step-arrow">⟵</span>
+<div class="step"><b>الثالثة</b>الاقتصار على الحجر</div>
+</div>
+<ul>
+<li>لا يُشترط لفضيلة الجمع أن يكون الحجر طاهرًا، ولا أن يكون عددُه ثلاثًا؛ يكفي حجرٌ واحد.</li>
+<li>الماء وحده أفضل من الحجر وحده؛ لأن الماء يُزيل <b>العين والأثر</b>، والحجر يُزيل العين فقط.</li>
+<li>قوله «ثلاثة أحجار»: المقصود <b>ثلاث مسحات</b>، فيكفي حجرٌ له ثلاثة أطراف.</li>
+</ul>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ولو بأطرافٍ ثلاثةٍ حصلْ</span><span>بكلِّ مسحةٍ لسائرِ المحلْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box dabit"><span class="bl">ضابط الحجر الشرعي</span>
+<p>كلُّ <b>جامدٍ، طاهرٍ، قالعٍ، غيرِ محترم</b> فهو حجرٌ شرعيٌّ يصح الاستنجاء به.</p>
+</div>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>طاهر</b>فلا يصح بنجسٍ ولا متنجِّس.</div>
+<div class="cell"><b><span class="n">٢</span>جامد</b>فلا يصح برطبٍ أو ما عليه رطوبة — كالمناديل المبلَّلة.</div>
+<div class="cell"><b><span class="n">٣</span>قالع</b>فلا يصح بالرِّخو الذي لا يقلع النجاسة.</div>
+<div class="cell"><b><span class="n">٤</span>غير محترم</b>فلا يصح بكتب العلم ولا بطعام الآدمي.</div>
+</div>
+<div class="box tanbih"><span class="bl">شروط إجزاء الحجر في الخارج (من التشجير)</span>
+<p>ألَّا يجفَّ النجس، ولا ينتقل عن محله، ولا يطرأ عليه أجنبيٌّ، ولا يجاوز الصفحة (في الغائط) والحشفة (في البول) — فإن اختلَّ شيءٌ منها تعيَّن الماء.</p>
+</div>
+</section>
+<section class="card" id="s13"><h3><span class="secnum">١٣</span>آدابُ قضاء الحاجة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويجتنب استقبالَ القبلة واستدبارها في الصحراء، ويجتنب البولَ والغائطَ في الماء الراكد، وتحت الشجرة المثمرة، وفي الطريق، والظل، والثُّقب، ولا يتكلم على البول، ولا يستقبل الشمسَ والقمر ولا يستدبرهما».</p>
+</div>
+<h4 id="h17">استقبال القبلة واستدبارها</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«إذا أتيتم الغائط فلا تستقبلوا القبلة بغائطٍ ولا بول، ولا تستدبروها»</span> <span class="src">[متفق عليه — من حديث أبي أيوب الأنصاري]</span>.
+</div>
+<div class="tw"><table><tr><th>الحال</th><th>الحكم</th></tr>
+<tr><td>لا ساتر بينه وبين القبلة</td><td><b>يحرم</b> الاستقبال والاستدبار</td></tr>
+<tr><td>بينهما ساتر</td><td>يُستحب الاجتناب (خلاف الأَولى)</td></tr>
+<tr><td>في مكانٍ معدٍّ لقضاء الحاجة</td><td>لا حرمة ولا كراهة</td></tr>
+</table></div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>الساتر المعتبر: ارتفاعه <b>ثلثا ذراعٍ</b> فأكثر، ويقرب منه قاضي الحاجة <b>ثلاثة أذرع</b> فأقل.</p>
+</div>
+<h4 id="h18">المواضع التي يجتنبها</h4>
+<div class="grid">
+<div class="cell"><b>الماء الراكد</b>يُكره فيه قليلًا كان أو كثيرًا، ويُكره في الجاري القليل، ويُكره في الماء ليلًا مطلقًا.</div>
+<div class="cell"><b>تحت الشجرة المثمرة</b>ولو في غير وقت الثمرة.</div>
+<div class="cell"><b>الطريق والظل</b>«اتقوا اللاعنَين: الذي يتخلَّى في طريق الناس أو ظلِّهم». والمراد الطريقُ المسلوك. ويُلحق بالظل: موضعُ الشمس في الشتاء، وكلُّ مجتمعٍ للناس كالحدائق والمنتزهات.</div>
+<div class="cell"><b>الثُّقب (الجُحر)</b>للنهي عنه، ولأنه قد يكون فيه حيوانٌ يؤذيه أو يتأذى.</div>
+</div>
+<h4 id="h19">الكلام حال قضاء الحاجة</h4>
+<ul>
+<li><b>حال خروج الخارج:</b> يُكره الكلام مطلقًا — ذكرًا كان أو غيره — إلا لضرورة؛ لأن النبي ﷺ لم يردَّ على من سلَّم عليه وهو يبول.</li>
+<li><b>في الخلاء من غير خروج:</b> يُكره الذِّكر فقط، أما الكلام العادي فلا كراهة.</li>
+</ul>
+<div class="box tanbih"><span class="bl">المصنف على خلاف المعتمد</span>
+<p>قال المصنف: «ولا يستقبل الشمس والقمر ولا يستدبرهما»، و<b>المعتمد في المذهب</b>: كراهة <b>الاستقبال</b> فقط دون الاستدبار.</p>
+</div>
+<h4 id="h20">آدابٌ أخرى</h4>
+<ul>
+<li>يقول عند الدخول: «بسم الله، اللهم إني أعوذ بك من الخُبُث والخبائث» — أي ذكران الشياطين وإناثهم.</li>
+<li>وعند الخروج: «غفرانك، الحمد لله الذي أذهب عني الأذى وعافاني».</li>
+<li>يقدِّم اليسرى دخولًا واليمنى خروجًا — عكسَ المسجد.</li>
+<li>يُكره البول قائمًا إلا لعذر، ويُكره عند القبر، ويحرم عليه.</li>
+</ul>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>استنجى رجلٌ بمنديلٍ مبلَّل وحده ثم صلى. ما حكم استنجائه؟</div><button type="button" class="tq-o" data-ok="0">صحيح؛ لأنه أزال العين<span class="why">الحجر يُشترط فيه الجمود.</span></button><button type="button" class="tq-o" data-ok="1">لا يُجزئ؛ لأن الرطب لا يصح الاستنجاء به<span class="why">صحيح؛ من شروط الحجر الشرعي أن يكون جامدًا.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">بل لا يجزئ أصلًا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>قضى حاجته في دورة مياه مستقبلًا القبلة:</div><button type="button" class="tq-o" data-ok="0">حرام<span class="why">الحرمة في الصحراء بلا ساتر.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">لا كراهة في المكان المعدِّ لذلك.</span></button><button type="button" class="tq-o" data-ok="1">لا حرمة ولا كراهة<span class="why">صحيح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ما المعتمد في استقبال الشمس والقمر واستدبارهما؟</div><button type="button" class="tq-o" data-ok="0">يُكرهان جميعًا كما قال المصنف<span class="why">هذا ظاهر المتن، لكنه خلاف المعتمد.</span></button><button type="button" class="tq-o" data-ok="1">يُكره الاستقبال فقط<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا يُكره شيءٌ منهما<span class="why">الاستقبال مكروه.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s14"><h3><span class="secnum">١٤</span>فصلٌ: نواقضُ الوضوء الستة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والذي ينقض الوضوءَ ستةُ أشياء: ما خرج من السبيلين، والنومُ على غير هيئة المتمكِّن، وزوالُ العقل بسُكرٍ أو مرض، ولمسُ الرجلِ المرأةَ الأجنبيةَ من غير حائل، ومسُّ فرج الآدمي بباطن الكف، ومسُّ حلقة دبره على الجديد».</p>
+</div>
+<p>النواقض — ويسميها الفقهاء <b>أسباب الحدث</b> — <b>محصورةٌ</b> فيما ذكره المصنف، فلا يُقاس عليها غيرها.</p>
+<div class="chips"><span class="chip"><i>١</i>الخارج من السبيلين</span><span class="chip"><i>٢</i>النوم غير الممكَّن</span><span class="chip"><i>٣</i>زوال العقل</span><span class="chip"><i>٤</i>لمس الأجنبية</span><span class="chip"><i>٥</i>مسُّ الفرج</span><span class="chip"><i>٦</i>مسُّ حلقة الدبر</span></div>
+<h4 id="h21">الأول: الخارج من السبيلين</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«لا يقبل الله صلاةَ أحدكم إذا أحدث حتى يتوضأ»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+<p>كلُّ ما خرج من القبل أو الدبر — <b>جامدًا أو مائعًا، معتادًا أو نادرًا، طاهرًا أو نجسًا</b> — ينقض. وخرج بقيد «السبيلين» القيءُ ودمُ الحجامة والرعاف فلا تنقض.</p>
+<div class="box tanbih"><span class="bl">استثناء: المني</span>
+<p>خروج المني <b>لا ينقض الوضوء</b> (كأن خرج بفكرٍ أو نظر)؛ لأنه أوجب <b>أعظم الأمرين</b> (الغسل) بخصوص كونه منيًّا، فلا يوجب <b>أدناهما</b> (الوضوء) بعموم كونه خارجًا.</p>
+</div>
+<h4 id="h22">الثاني: النوم على غير هيئة المتمكِّن</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«العينُ وِكاءُ السَّه، فمن نام فليتوضأ»</span> <span class="src">[رواه أبو داود]</span>. وعن أنس: <span class="hadith">«كان أصحاب النبي ﷺ ينتظرون العشاء حتى تخفق رؤوسهم، ثم يصلُّون ولا يتوضؤون»</span>.</p>
+</div>
+<div class="vs">
+<div class="side"><b style="color:var(--red)">ينقض</b>نومُ غير المتمكِّن: كالمضطجع، أو القاعد المتجافي عن الأرض.</div>
+<div class="mid">≠</div>
+<div class="side"><b style="color:var(--green)">لا ينقض</b>نومُ القاعد <b>الممكِّن مقعدته</b> من مقرِّه بلا تجافٍ — والوضوء له أفضل خروجًا من الخلاف. ولا ينقض <b>النعاس</b>، وعلامته: سماعُ كلام الحاضرين وإن لم يفهمه.</div>
+</div>
+<h4 id="h23">الثالث: زوال العقل بسُكرٍ أو مرض</h4>
+<ul>
+<li><b>السُّكر:</b> خبَلٌ في العقل مع طربٍ واختلالٍ في الكلام.</li>
+<li><b>المرض</b> هنا: ما يُزيل الشعور كالإغماء والجنون.</li>
+<li><b>دليله:</b> القياس الأَولوي على النوم؛ فإذا نقض النومُ فزوال العقل أولى.</li>
+</ul>
+<h4 id="h24">الرابع: لمس الرجل المرأةَ الأجنبية بلا حائل</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿أَوْ لَامَسْتُمُ النِّسَاءَ﴾</span> <span class="src">[المائدة: ٦]</span>، وفسَّر ابن عمر رضي الله عنهما الملامسة باللمس باليد — يُذكر <b>استئناسًا لا استدلالًا</b>؛ لأن قول الصحابي ليس حجةً على الجديد.
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ثم الصحابيْ قولُه عن مذهبِهْ</span><span>على الجديدِ فهْوَ لا يُحتجُّ بهْ</span></div><div class="bayt"><span>وفي القديمِ حُجَّةٌ لِما وَرَدْ</span><span>في حقِّهم، وضعَّفوه فليُرَدْ</span></div><div class="who">نظم الورقات — العمريطي</div></div>
+<div class="box dabit"><span class="bl">شروط النقض باللمس — خمسة</span>
+<b>١. اختلاف الجنس:</b> فلا نقض بين ذكرين أو أنثيين ولو بشهوة (والكلام هنا في النقض لا في الحِلِّ والحرمة).<br>
+<b>٢. التقاء البشرتين:</b> فلا نقض بلمس الشعر والسن والظفر، ويُلحق بالبشرة اللسانُ ولحمُ الأسنان.<br>
+<b>٣. أن يكونا أجنبيين:</b> فلا نقض بلمس المحارم.<br>
+<b>٤. عدم الحائل:</b> ولو رقيقًا، على ظاهر إطلاقهم.<br>
+<b>٥. بلوغ كلٍّ منهما حدَّ الشهوة</b> عند ذوي الطباع السليمة.
+</div>
+<div class="grid">
+<div class="cell g"><b>المحرَّمات بالنسب (٧)</b>الأم · البنت · الأخت · العمة · الخالة · بنت الأخ · بنت الأخت</div>
+<div class="cell b"><b>بالرضاع (٧)</b>نظيراتهنَّ من الرضاعة</div>
+<div class="cell p"><b>بالمصاهرة (٤)</b>أم الزوجة · بنت الزوجة · زوجة الأب · زوجة الابن</div>
+</div>
+<p class="muted">فمجموع المحارم <b>ثماني عشرة</b>، لمسُهنَّ لا ينقض. وينتقض باللمس وضوءُ <b>اللامس والملموس</b> كليهما.</p>
+<h4 id="h25">الخامس والسادس: مسُّ فرج الآدمي، ومسُّ حلقة الدبر</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«من مسَّ ذكرَه فليتوضأ»</span> <span class="src">[رواه أصحاب السنن]</span>.</p>
+</div>
+<ul>
+<li>مسُّ فرج نفسه أو غيره، صغيرٍ أو كبير، ذكرٍ أو أنثى — قُبُلًا أو حلقةَ دُبُر.</li>
+<li>بشرط أن يكون <b>بباطن الكف وبطون الأصابع</b>؛ فلا نقض بظاهر الكف وحرفه ورؤوس الأصابع وما بينها، ولا من وراء حائل.</li>
+<li>قيد «الآدمي» يُخرج فرج البهيمة فلا نقض بمسِّه.</li>
+</ul>
+<div class="vs">
+<div class="side"><b>اللمس (الرابع)</b>ينتقض وضوء <b>اللامس والملموس</b></div>
+<div class="mid">≠</div>
+<div class="side"><b>المسُّ (الخامس)</b>ينتقض وضوء <b>الماسِّ فقط</b> دون الممسوس</div>
+</div>
+<div class="box taarif"><span class="bl">الجديد والقديم</span>
+<b>الجديد:</b> ما قاله الشافعي تصنيفًا أو إفتاءً بمصر. <b>والقديم:</b> ما قاله قبل دخولها.
+</div>
+</section>
+<section class="card" id="s15"><h3><span class="secnum">١٥</span>قاعدة: اليقين لا يزول بالشك</h3>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>من تيقَّن الطهارة وشكَّ في الحدث فهو <b>متطهِّر</b>؛ لأن الأصل بقاء ما كان.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>فبالمقاصدِ الأمورُ، والضررْ</span><span>يُزالُ، والتحكيمُ للعادةِ قَرْ</span></div><div class="bayt"><span>مشقةٌ تجلبُ تيسيرًا، ولا</span><span>يزولُ بالشكِّ يقينٌ قد علا</span></div><div class="who">نظم القواعد الخمس الكبرى</div></div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>• شكَّ: هل نام أو نعَس؟ ⟵ متطهِّر.<br></p>
+<p>• نام متمكِّنًا وشكَّ: هل زالت مقعدته قبل الاستيقاظ أو بعده؟ ⟵ متطهِّر.<br></p>
+<p>• شكَّ: هل لمس شعر الأجنبية أو بشرتها؟ ⟵ متطهِّر.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٥ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>تقيَّأ رجلٌ وهو متوضئ:</div><button type="button" class="tq-o" data-ok="0">انتقض وضوؤه لأنه خارجٌ نجس<span class="why">النقض خاصٌّ بالخارج من السبيلين.</span></button><button type="button" class="tq-o" data-ok="1">لم ينتقض<span class="why">صحيح؛ القيء ودم الحجامة لا ينقضان عند الشافعية.</span></button><button type="button" class="tq-o" data-ok="0">انتقض إن كان كثيرًا<span class="why">لا فرق بين القليل والكثير.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>لمس رجلٌ يد زوجته بلا حائل:</div><button type="button" class="tq-o" data-ok="1">انتقض وضوؤهما جميعًا<span class="why">صحيح؛ الزوجة أجنبية (ليست محرمًا)، والنقض باللمس يعمُّ اللامس والملموس.</span></button><button type="button" class="tq-o" data-ok="0">لا ينقض لأنها زوجته<span class="why">الزوجة ليست من المحارم.</span></button><button type="button" class="tq-o" data-ok="0">ينتقض وضوء الرجل فقط<span class="why">هذا حكم مسِّ الفرج لا اللمس.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>مسَّ فرجَ صغيرٍ برؤوس أصابعه:</div><button type="button" class="tq-o" data-ok="0">انتقض وضوؤه<span class="why">النقض بباطن الكف وبطون الأصابع فقط.</span></button><button type="button" class="tq-o" data-ok="1">لم ينتقض<span class="why">صحيح؛ رؤوس الأصابع ليست من باطن الكف.</span></button><button type="button" class="tq-o" data-ok="0">انتقض وضوء الصغير<span class="why">الممسوس لا ينتقض وضوؤه أصلًا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>خرج من رجلٍ مذيٌ وهو متوضئ:</div><button type="button" class="tq-o" data-ok="1">ينتقض وضوؤه<span class="why">صحيح؛ خارجٌ من السبيل، ولا يوجب الغسل.</span></button><button type="button" class="tq-o" data-ok="0">يجب عليه الغسل<span class="why">الغسل يجب بالمني لا بالمذي.</span></button><button type="button" class="tq-o" data-ok="0">لا شيء عليه<span class="why">بل ينقض.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٥</span>نام قاعدًا ممكِّنًا مقعدته من الأرض:</div><button type="button" class="tq-o" data-ok="0">انتقض وضوؤه<span class="why">هذا نوم المتمكِّن فلا ينقض.</span></button><button type="button" class="tq-o" data-ok="1">لم ينتقض، والوضوء أفضل خروجًا من الخلاف<span class="why">صحيح؛ لحديث أنس.</span></button><button type="button" class="tq-o" data-ok="0">انتقض إن طال نومه<span class="why">العبرة بالتمكين لا بالطول.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d4"><h2>الغسل</h2><div class="ls">موجباته الستة · صفات المني والفرق بينه وبين المذي والودي · فرائضه · سننه وكيفيته · الأغسال المسنونة</div></div>
+<section class="card" id="s16"><h3><span class="secnum">١٦</span>فصلٌ: موجباتُ الغسل الستة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والذي يوجب الغسلَ ستةُ أشياء: ثلاثةٌ يشترك فيها الرجال والنساء، وهي: التقاء الختانين، وإنزال المني، والموت. وثلاثةٌ تختصُّ بها النساء، وهي: الحيض، والنفاس، والولادة».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الغسل لغةً:</b> سيلان الماء على الشيء. <b>وشرعًا:</b> سيلان الماء على جميع البدن بنيةٍ مخصوصة. وهو أحد مقاصد الطهارة الأربعة.
+</div>
+<div class="tree"><div class="root">موجبات الغسل (٦)</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>مشتركة (٣)</b>١. التقاء الختانين<br>٢. إنزال المني<br>٣. الموت</div>
+<div class="kid"><b>خاصة بالنساء (٣)</b>٤. الحيض<br>٥. النفاس<br>٦. الولادة</div>
+</div></div>
+<h4 id="h26">١. التقاء الختانين</h4>
+<p>المراد: <b>تغييب الحشفة</b> — أو قدرها من مقطوعها — في فرجٍ، ولو دُبُرًا أو فرجَ بهيمة، <b>وإن لم يُنزل</b>. (والكلام هنا عما يوجب الغسل لا عن الحِلِّ والحرمة.)</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«إذا جلس بين شُعَبها الأربع ثم جَهَدها فقد وجب عليه الغسل»</span>، وفي رواية: <span class="hadith">«وإن لم يُنزل»</span> <span class="src">[متفق عليه، والزيادة لمسلم]</span>.
+</div>
+<h4 id="h27">٢. إنزال المني</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>سُئل ﷺ: هل على المرأة غسلٌ إذا احتلمت؟ قال: <span class="hadith">«نعم، إذا هي رأت الماء»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+<p>فالعبرة بـ<b>الخروج</b>؛ فمن أحسَّ بانتقال المني ولم يخرج فلا غسل عليه.</p>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>التدفُّق</b><span class="ayah">﴿خُلِقَ مِن مَّاءٍ دَافِقٍ﴾</span> [الطارق: ٦]</div>
+<div class="cell"><b><span class="n">٢</span>اللذة</b>يخرج بشهوةٍ قوية يعقبها فتور.</div>
+<div class="cell"><b><span class="n">٣</span>الرائحة</b>رطبًا: كرائحة العجين أو طلع النخل. وجافًّا: كرائحة بياض البيض.</div>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>تكفي <b>صفةٌ واحدة</b> من الثلاث للحكم بأنه مني، فإن انتفت كلُّها فليس بمني.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ويُعرفُ المنيُّ باللذَّةِ حينْ</span><span>خروجِه، وريحِ طلعٍ أو عجينْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tw"><table><tr><th></th><th>المني</th><th>المذي</th><th>الودي</th></tr>
+<tr><td>وصفه</td><td>أبيض ثخين، يتدفَّق بشهوةٍ قوية</td><td>أبيض رقيق، يخرج عند شهوةٍ ضعيفة</td><td>أبيض كدِر ثخين، يخرج عقب البول</td></tr>
+<tr><td>حكمه</td><td><b>طاهر</b></td><td>نجس</td><td>نجس</td></tr>
+<tr><td>ما يوجبه</td><td>الغسل</td><td>الوضوء وغسل ما أصابه</td><td>الوضوء وغسل ما أصابه</td></tr>
+</table></div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>شكَّ: أهو منيٌّ أم مذي؟ ينظر في العلامات، فإن لم يتبيَّن <b>تخيَّر</b>: إن شاء جعله منيًّا فاغتسل، وإن شاء جعله مذيًا فغسل ما أصابه وتوضأ.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ومن يشكَّ هل منيٌّ ظهرا</span><span>أو هو مذيٌ؟ بين ذين خُيِّرا</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h28">٣. الموت</h4>
+<p>يجب على الأحياء <b>وجوبًا كفائيًّا</b> تغسيلُ المسلم غير الشهيد.</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ في ابنته: <span class="hadith">«اغسلنها ثلاثًا أو خمسًا»</span>، وفي المُحرِم الذي وقصته ناقته: <span class="hadith">«اغسلوه بماءٍ وسِدر، وكفِّنوه في ثوبيه…»</span> <span class="src">[متفق عليهما]</span>.</p>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<b>الشهيد</b> — وهو من قُتل في معركة الكفار بسببها — <b>يحرم تغسيله</b> والصلاة عليه. و<b>الكافر</b> لا يجب غسله.
+</div>
+<h4 id="h29">٤–٦. الحيض والنفاس والولادة</h4>
+<ul>
+<li><b>الحيض:</b> دم جِبِلَّةٍ يخرج من فرج المرأة على سبيل الصحة. يجب الغسل <b>بانقطاعه مع إرادة الصلاة ونحوها</b>. <span class="ayah">﴿فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ﴾</span> [البقرة: ٢٢٢].</li>
+<li><b>النفاس:</b> الدم الخارج عقب الولادة، ويجب الغسل بانقطاعه بالإجماع.</li>
+<li><b>الولادة:</b> ولو علقةً أو مضغة، ولو بلا دم (ولادة جافة)؛ لأن الولد منيٌّ منعقد، ولأنها مظنة النفاس.</li>
+</ul>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيُّ ما يلي يوجب الغسل؟</div><button type="button" class="tq-o" data-ok="0">خروج المذي<span class="why">يوجب الوضوء فقط.</span></button><button type="button" class="tq-o" data-ok="1">تغييب الحشفة في الفرج ولو بلا إنزال<span class="why">صحيح؛ لحديث «وإن لم ينزل».</span></button><button type="button" class="tq-o" data-ok="0">الإحساس بانتقال المني دون خروجه<span class="why">العبرة بالخروج.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما حكم المني عند الشافعية؟</div><button type="button" class="tq-o" data-ok="1">طاهر<span class="why">صحيح، وإن أوجب الغسل.</span></button><button type="button" class="tq-o" data-ok="0">نجس كالمذي<span class="why">المذي نجس، أما المني فطاهر.</span></button><button type="button" class="tq-o" data-ok="0">نجس يُعفى عنه<span class="why">بل طاهر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ولدت امرأةٌ ولادةً جافة بلا دم:</div><button type="button" class="tq-o" data-ok="0">لا غسل عليها لعدم الدم<span class="why">الولادة موجبٌ مستقل.</span></button><button type="button" class="tq-o" data-ok="1">يجب عليها الغسل<span class="why">صحيح؛ لأن الولد منيٌّ منعقد.</span></button><button type="button" class="tq-o" data-ok="0">يُستحب لها الغسل فقط<span class="why">بل يجب.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s17"><h3><span class="secnum">١٧</span>فرائضُ الغسل</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وفرائض الغسل ثلاثة أشياء: النية، وإزالة النجاسة إن كانت على بدنه، وإيصال الماء إلى جميع الشعر والبشرة».</p>
+</div>
+<div class="box tanbih"><span class="bl">تحقيق</span>
+<p>فرائض الغسل في الحقيقة <b>اثنتان</b>: النية وتعميم البدن. أما إزالة النجاسة فهي <b>شرطٌ</b> لصحته لا جزءٌ من ماهيَّته.</p>
+</div>
+<h4 id="h30">١. النية</h4>
+<ul>
+<li>ينوي: رفعَ الجنابة، أو رفعَ الحدث الأكبر، أو فرضَ الغسل، أو الغسلَ الواجب، أو استباحة الصلاة.</li>
+<li><b>لا تكفي نيةُ «الغسل» مجرَّدة</b>؛ لأن الغسل يكون عبادةً ويكون عادة — بخلاف الوضوء، فتكفي فيه نية الوضوء؛ لأنه لا يكون إلا عبادة.</li>
+<li>تُقرن <b>بأول مغسول</b>؛ فما غُسل قبلها تجب إعادته.</li>
+<li>من اغتسل مرارًا ناسيًا جنابته أو جاهلًا بها أعاد الغسل بالنية المعتبرة.</li>
+<li>النية فرضٌ في كل غسل إلا <b>غسل الميت</b> فهي فيه مندوبة؛ لأن المقصود نظافته.</li>
+</ul>
+<h4 id="h31">٢. إزالة النجاسة</h4>
+<div class="vs">
+<div class="side"><b>نجاسةٌ عينية لا تزول بغسلة</b>يجب تقديم إزالتها أولًا، ولا تكفي غسلةٌ واحدة عنها وعن الحدث.</div>
+<div class="mid">≠</div>
+<div class="side"><b>نجاسةٌ حكمية، أو عينية تزول بغسلة</b>تكفي غسلةٌ واحدة عنهما.</div>
+</div>
+<div class="box faida"><span class="bl">من التشجير</span>
+<p>اشترط <b>الرافعي</b> تقديم إزالة النجاسة، واكتفى <b>النووي</b> بغسلةٍ واحدة عن الحدث والنجاسة الحكمية.</p>
+</div>
+<h4 id="h32">٣. تعميم البدن بالماء</h4>
+<ul>
+<li>جميع البشرة والشعر — <b>حتى باطن الشعر الكثيف</b> (بخلاف الوضوء)، وما تحت قُلفة الأقلف.</li>
+<li>تنقض المرأة ضفائرها إن لم يصل الماء إلى أصول الشعر إلا بالنقض.</li>
+<li><b>لا يجب</b> غسل باطن الفم والأنف في الجنابة، لكن يجب غسل ما فيهما من <b>نجاسة</b>؛ لأن أمرها أغلظ.</li>
+</ul>
+</section>
+<section class="card" id="s18"><h3><span class="secnum">١٨</span>سننُ الغسل وكيفيته</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وسننه خمسة أشياء: التسمية، والوضوء قبله، وإمرار اليد على الجسد، والموالاة، وتقديم اليمنى على اليسرى».</p>
+</div>
+<div class="grid">
+<div class="cell"><b>التسمية</b>كما في الوضوء.</div>
+<div class="cell"><b>الوضوء قبله</b>وهو الأفضل، وتحصل السنة لو أخَّره أو توضأ في أثنائه.</div>
+<div class="cell"><b>الدَّلك</b>إمرار اليد على الجسد — وهو واجبٌ عند المالكية — مع تعهُّد المعاطف: الإبط وطبقات البطن ونحوها.</div>
+<div class="cell"><b>الموالاة والتيامن</b>يقدِّم شقَّه الأيمن على الأيسر.</div>
+</div>
+<p><b>وزاد في الشرح:</b> المضمضة والاستنشاق (سنتان مستقلتان عن اللتين في الوضوء)، والتثليث، وألا ينقص ماء الغسل عن صاع.</p>
+<h4 id="h33">بمَ ينوي الوضوءَ الذي قبل الغسل؟</h4>
+<div class="vs">
+<div class="side"><b>تجرَّدت جنابته عن الأصغر</b>كمن فكَّر أو نظر فأنزل ⟵ ينوي <b>سنة الغسل</b>.</div>
+<div class="mid">≠</div>
+<div class="side"><b>اجتمع عليه الحدثان</b>كمن لمس زوجته فأنزل ⟵ ينوي <b>رفع الحدث الأصغر</b>.</div>
+</div>
+<p class="muted">وقال بعضهم كالعلامة باعشن في «بشرى الكريم»: ينوي رفع الأصغر في الصورتين، والأول عليه كثيرون.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وسُنَّةَ الغُسلِ نوى لأكبرا</span><span>جُرِّدَ عن ضدٍّ، وإلا الأصغرا</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h34">الكيفية الكاملة للغسل</h4>
+<div class="steps">
+<div class="step"><b>١</b>التسمية وغسل الكفين</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>غسل الفرج وما حوله</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>المضمضة والاستنشاق</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>وضوءٌ كامل</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b>تعهُّد المعاطف وتخليل أصول الشعر</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٦</b>الإفاضة على الرأس ثم الشق الأيمن ثم الأيسر — ثلاثًا مع الموالاة</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>حديث عائشة رضي الله عنها: <span class="hadith">«كان رسول الله ﷺ إذا اغتسل من الجنابة يبدأ فيغسل يديه، ثم يُفرغ بيمينه على شماله فيغسل فرجه، ثم يتوضأ وضوءه للصلاة، ثم يأخذ الماء فيُدخل أصابعه في أصول الشعر، حتى إذا رأى أن قد استبرأ حفن على رأسه ثلاث حفنات، ثم أفاض على سائر جسده، ثم غسل رجليه»</span> <span class="src">[متفق عليه، واللفظ لمسلم]</span>.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>نوى جنبٌ «الغسل» فقط دون تعيين:</div><button type="button" class="tq-o" data-ok="0">يصح كما تصح نية «الوضوء»<span class="why">الوضوء لا يكون إلا عبادة، بخلاف الغسل.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ لأن الغسل قد يكون عادة<span class="why">صحيح؛ فلا بد من نيةٍ معتبرة كرفع الجنابة.</span></button><button type="button" class="tq-o" data-ok="0">يصح مع الكراهة<span class="why">بل لا يصح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>هل يجب غسل باطن الفم في غسل الجنابة؟</div><button type="button" class="tq-o" data-ok="0">نعم مطلقًا<span class="why">لا يجب؛ وإنما يُسن.</span></button><button type="button" class="tq-o" data-ok="1">لا، إلا إن كان فيه نجاسة<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">نعم إن كان صائمًا<span class="why">لا علاقة للصوم بذلك.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أنزل بالنظر فقط دون لمس، ثم أراد الوضوء قبل الغسل. بمَ ينوي عند كثيرٍ من الفقهاء؟</div><button type="button" class="tq-o" data-ok="1">سنة الغسل<span class="why">صحيح؛ لأن جنابته تجرَّدت عن الحدث الأصغر (خروج المني لا ينقض الوضوء).</span></button><button type="button" class="tq-o" data-ok="0">رفع الحدث الأصغر<span class="why">هذا إذا اجتمع عليه الحدثان.</span></button><button type="button" class="tq-o" data-ok="0">لا يُشرع له الوضوء<span class="why">بل هو سنة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s19"><h3><span class="secnum">١٩</span>الأغسالُ المسنونة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والاغتسالات المسنونة سبعة عشر غسلًا: غسل الجمعة، والعيدين، والاستسقاء، والخسوف، والكسوف، والغسل من غسل الميت، والكافر إذا أسلم، والمجنون والمغمى عليه إذا أفاقا، والغسل عند الإحرام، ولدخول مكة، وللوقوف بعرفة، وللمبيت بمزدلفة، ولرمي الجمار الثلاث، وللطواف، وللسعي، ولدخول مدينة رسول الله ﷺ».</p>
+</div>
+<div class="tw"><table><tr><th>الغسل</th><th>وقته / ضابطه</th></tr>
+<tr><td>الجمعة</td><td>سنةٌ مؤكدة يُكره تركها: «من أتى الجمعة فليغتسل»، وصرفه عن الوجوب: «من توضأ يوم الجمعة فبها ونعمت، ومن اغتسل فالغسل أفضل». يبدأ من <b>الفجر الصادق</b> وينتهي <b>باليأس</b> من فعلها، ويُسن لكل من أراد حضورها ولو امرأة.</td></tr>
+<tr><td>العيدان</td><td>لكل أحد، حضر الصلاة أو لا. من <b>منتصف الليل</b> إلى <b>غروب شمس</b> يوم العيد.</td></tr>
+<tr><td>الاستسقاء</td><td>يدخل باجتماع معظم الناس، ويخرج بالفراغ من الصلاة.</td></tr>
+<tr><td>الكسوف والخسوف</td><td>يدخل بابتداء التغيُّر، ويخرج بالانجلاء التام. (والخسوف للقمر والكسوف للشمس على الأشهر.)</td></tr>
+<tr><td>من غسل الميت</td><td>مسلمًا كان الميت أو كافرًا، والغاسل طاهرًا أو حائضًا.</td></tr>
+<tr><td>الكافر إذا أسلم</td><td>لأمره ﷺ ثُمامةَ بن أُثال بالغسل. ويجب إن أجنب أو حاضت في حال الكفر.</td></tr>
+<tr><td>المجنون والمغمى عليه إذا أفاقا</td><td>لأنه مظنة الإنزال، فإن تحقَّق الإنزال وجب.</td></tr>
+<tr><td>أغسال الحج</td><td>للإحرام — ولو لحائضٍ ونفساء — ولدخول مكة، وللوقوف بعرفة، ولرمي الجمار في أيام التشريق (يدخل بالزوال).</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">مواضع جرى فيها المتن على خلاف المعتمد</span>
+<b>• المبيت بمزدلفة:</b> ضعيف، والمعتمد: الغسل للوقوف بالمشعر الحرام بعد صبح يوم النحر.<br>
+<b>• الطواف:</b> المعتمد عدم استحبابه؛ لأنه لا يلزم فيه اجتماع الناس في وقت واحد.<br>
+<b>• السعي ودخول المدينة:</b> في بعض نسخ المتن، والمعتمد عدم استحبابهما (واستحب النووي الثاني في بعض كتبه).<br>
+<b>• رمي جمرة العقبة يوم النحر:</b> لا يُسن له؛ اكتفاءً بغسل العيد.
+</div>
+<p><b>ويُسن الغسل أيضًا:</b> بعد الحجامة، وللاعتكاف.</p>
+<h4 id="h35">متى يُستحب الوضوء؟ (لم يذكره المصنف)</h4>
+<div class="grid">
+<div class="cell"><b>لورود السنة به</b>كالوضوء للنوم، وعند الغضب.</div>
+<div class="cell g"><b>خروجًا من الخلاف</b>كمن نام ممكِّنًا، ومن الحجامة.</div>
+<div class="cell b"><b>لتعظيم المعظَّم شرعًا</b>كقراءة القرآن، وحضور درس العلم الشرعي، والجلوس في المسجد.</div>
+<div class="cell r"><b>تكفيرًا للمعاصي</b>كمن وقعت منه غيبةٌ أو كذبٌ أو شتم.</div>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>متى يبدأ وقت غسل الجمعة؟</div><button type="button" class="tq-o" data-ok="0">من منتصف الليل<span class="why">هذا وقت غسل العيد.</span></button><button type="button" class="tq-o" data-ok="1">من الفجر الصادق يوم الجمعة<span class="why">صحيح، وينتهي باليأس من فعلها.</span></button><button type="button" class="tq-o" data-ok="0">من الزوال<span class="why">يبدأ قبل ذلك.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما المعتمد في الغسل للطواف؟</div><button type="button" class="tq-o" data-ok="0">سنةٌ مؤكدة<span class="why">ذكره المصنف، لكنه خلاف المعتمد.</span></button><button type="button" class="tq-o" data-ok="1">لا يُستحب<span class="why">صحيح؛ لأنه لا يلزم فيه الاجتماع.</span></button><button type="button" class="tq-o" data-ok="0">واجب<span class="why">لم يقل به أحد في المذهب.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>كافرٌ أجنب في كفره ثم أسلم:</div><button type="button" class="tq-o" data-ok="0">يُستحب له الغسل فقط<span class="why">الاستحباب إذا لم يجنب.</span></button><button type="button" class="tq-o" data-ok="1">يجب عليه الغسل<span class="why">صحيح؛ للجنابة.</span></button><button type="button" class="tq-o" data-ok="0">لا شيء عليه لأن الإسلام يجبُّ ما قبله<span class="why">الجنابة صفةٌ قائمة به فيجب رفعها.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d5"><h2>المسح على الخفين، وشرائط التيمم</h2><div class="ls">شروط المسح · مدته · كيفيته · مبطلاته · تعريف التيمم · أسبابه · شروطه الخمسة</div></div>
+<section class="card" id="s20"><h3><span class="secnum">٢٠</span>فصلٌ: المسحُ على الخفين وشروطه</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والمسحُ على الخفين جائزٌ بثلاثة شرائط: أن يبتدئ لُبسَهما بعد كمال الطهارة، وأن يكونا ساترَين لمحلِّ غسل الفرض من القدمين، وأن يكونا مما يمكن تتابُعُ المشي عليهما».</p>
+</div>
+<ul>
+<li>رخصةٌ ثابتة بأحاديث <b>متواترة</b> رواها أكثر من سبعين صحابيًّا، ومن خصائص هذه الأمة.</li>
+<li>ذكره بعد الغسل إشارةً إلى أنه <b>لا مدخل له في الغسل ولا في إزالة النجاسة</b>؛ فهو خاصٌّ بالوضوء.</li>
+<li>«جائز» أي من حيث الأصل، وإلا فـ<b>غسل القدمين أفضل</b>؛ لأنه الأصل.</li>
+<li>التثنية «الخفين» تفيد أنه لا يصح مسحُ خفٍّ وغسلُ القدم الأخرى، إلا لمن له رجلٌ واحدة.</li>
+</ul>
+<h4 id="h36">الشروط الثلاثة في المتن</h4>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>اللبس بعد كمال الطهارة</b>فلو غسل رجلًا فأدخلها الخف ثم الأخرى لم يصح؛ ولو تبيَّنت لمعةٌ لم يصبها الماء لم يصح.<br><span class="hadith">«دعهما فإني أدخلتُهما طاهرتين»</span> <span class="src">[حديث المغيرة — متفق عليه]</span></div>
+<div class="cell g"><b><span class="n">٢</span>ستر محلِّ الفرض</b>القدمين مع الكعبين، <b>من الأسفل والجوانب لا من الأعلى</b>. فلا يصح على المخرَّق ولا النعال. ويُشترط <b>منعُ نفوذ الماء</b> من غير الخرز؛ فلا يصح على الجوارب الرقيقة المعروفة اليوم ولا على القماش.</div>
+<div class="cell b"><b><span class="n">٣</span>إمكان تتابع المشي</b>لتردُّد المسافر في حوائجه؛ فلا يصح على خفٍّ رقيقٍ يتخرَّق بالمشي عن قرب.</div>
+</div>
+<h4 id="h37">شروطٌ زائدة على المتن</h4>
+<ul>
+<li><b>طهارة الخف:</b> فلا يصح على نجس العين (كجلد ميتةٍ لم يُدبغ) ولا على متنجِّسٍ بما لا يُعفى عنه. وإن كانت عليه نجاسةٌ معفوٌّ عنها: إن مسح موضعها لم يصح، وإلا أجزأ.</li>
+<li><b>ألا تنحلَّ العُرى</b> (جمع عروة: مدخل الزر)؛ لأنه بانحلالها يخرج عن كونه خفًّا.</li>
+</ul>
+</section>
+<section class="card" id="s21"><h3><span class="secnum">٢١</span>مدةُ المسح</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويمسح المقيمُ يومًا وليلة، والمسافرُ ثلاثةَ أيامٍ بلياليهن. وابتداءُ المدة من حين يُحدِث بعد لبس الخفين. فإن مسح في الحضر ثم سافر، أو مسح في السفر ثم أقام، أتمَّ مسحَ مقيم».</p>
+</div>
+<div class="vs">
+<div class="side"><b style="color:var(--green)">المقيم (ومسافر السفر القصير أو سفر المعصية)</b>يومٌ وليلة ≈ ٢٤ ساعة</div>
+<div class="mid">⇄</div>
+<div class="side"><b style="color:var(--gold)">المسافر سفرًا طويلًا مباحًا</b>ثلاثة أيامٍ بلياليهن ≈ ٧٢ ساعة</div>
+</div>
+<ul>
+<li><b>الطويل:</b> مسيرة يومين (مسافة القصر). <b>والمباح:</b> يُخرج سفر المعصية؛ فالعاصي بسفره لا يمسح إلا يومًا وليلة؛ لأن <b>الرخص لا تُناط بالمعاصي</b>.</li>
+<li><b>ابتداء المدة:</b> من <b>انتهاء الحدث</b> بعد اللبس — على المعتمد —؛ لأن وقت جواز المسح يدخل به.</li>
+<li><b>مسح مقيمًا ثم سافر</b> ⟵ يُتمُّ مسح مقيم. <b>ومسح مسافرًا ثم أقام:</b> إن أقام قبل تمام يومٍ وليلة أتمَّهما، وإن أقام بعدهما انتهت المدة فورًا — <b>تغليبًا للحضر</b>.</li>
+</ul>
+<div class="box dabit"><span class="bl">الرخص لا تُناط بالشك</span>
+<p>• شكَّ: هل انقضت المدة؟ ⟵ يغسل رجليه.<br></p>
+<p>• شكَّ: هل ابتدأ المسح حضرًا أو سفرًا؟ ⟵ يجعله حضرًا.<br></p>
+<p>• شكَّ: هل سفره طويل أو قصير؟ ⟵ يجعله قصيرًا فيمسح يومًا وليلة.</p>
+</div>
+<div class="box faida"><span class="bl">رخص السفر الطويل الأربع</span>
+<p>يختصُّ بها المسافر سفرًا طويلًا: <b>المسح ثلاثًا، وقصر الرباعية، والجمع، والفطر في رمضان</b>. أما بقية الرخص فيشترك فيها القصير والطويل.</p>
+</div>
+</section>
+<section class="card" id="s22"><h3><span class="secnum">٢٢</span>كيفيةُ المسح ومبطلاته</h3>
+<h4 id="h38">كيفية المسح (لم يذكرها المصنف)</h4>
+<div class="vs">
+<div class="side"><b>المُجزئ</b>مسحُ <b>بعضِ ظاهرِ أعلى</b> الخف — فلا يُشترط الاستيعاب، ولا يكفي باطنه ولا أسفله ولا عقبه ولا جوانبه.</div>
+<div class="mid">⟵</div>
+<div class="side"><b>المستحب</b>مسح أعلاه وأسفله وعقبه خطوطًا: يضع اليسرى تحت العقب واليمنى على ظهر الأصابع، ويُمرُّ اليمنى إلى الساق واليسرى إلى أطراف الأصابع من أسفل، مفرِّجًا بين أصابعه.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والفرضُ مسحُ بعضِ عُلْوٍ، ونُدِبْ</span><span>للخُفِّ مسحُ السُّفلِ منه والعَقِبْ</span></div><div class="bayt"><span>وعدمُ استيعابِه، ويُكرَهْ</span><span>الغُسلُ للخُفِّ، ومسحٌ كرَّرَهْ</span></div><div class="who">الزُّبَد</div></div>
+<p>فيُكره <b>غسل الخف</b> لأنه يُفسده، و<b>تكرار مسحه</b> باتفاق. واختلفوا في تثليث مسح الجبيرة والعمامة: لا يُسن عند ابن حجر، ويُسن عند الرملي.</p>
+<h4 id="h39">مبطلات المسح</h4>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويبطل المسح بثلاثة أشياء: بخلعهما، وانقضاء المدة، وما يوجب الغسل».</p>
+</div>
+<div class="grid">
+<div class="cell r"><b><span class="n">١</span>خلعُهما أو انخلاعُهما</b>أو خلعُ أحدهما.</div>
+<div class="cell r"><b><span class="n">٢</span>انقضاءُ المدة</b>يومٌ وليلة، أو ثلاثةٌ بلياليهن.</div>
+<div class="cell r"><b><span class="n">٣</span>ما يوجب الغسل</b>كجنابةٍ أو حيضٍ أو نفاس؛ فيجب النزع. لحديث صفوان بن عسال: <span class="hadith">«…ثلاثة أيامٍ ولياليهن إلا من جنابة، ولكن من غائطٍ وبولٍ ونوم»</span>.</div>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>إذا خلع أو انقضت المدة وهو <b>على طهارة مسح</b> ⟵ يغسل <b>قدميه فقط</b>. وإن كان <b>محدثًا</b> ⟵ يتوضأ.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>مُبطِلُه: خلعٌ، ومدةُ الكمالِ</span><span>فقدميكَ اغسِلْ، وموجِبُ اغتسالِ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>لبس رجلٌ جوربين قطنيين رقيقين على طهارة، ثم أراد المسح عليهما:</div><button type="button" class="tq-o" data-ok="0">يصح؛ لأنه لبسهما على طهارة<span class="why">لم يستوفِ بقية الشروط.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ لأنهما لا يمنعان نفوذ الماء ولا يمكن تتابع المشي فيهما<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يصح للمسافر فقط<span class="why">الشروط واحدة للمقيم والمسافر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>لبس الخف بعد الفجر، وأحدث الظهر، ومسح العصر. متى تبدأ المدة للمقيم؟</div><button type="button" class="tq-o" data-ok="0">من الفجر حين لبس<span class="why">المدة لا تبدأ باللبس.</span></button><button type="button" class="tq-o" data-ok="1">من انتهاء حدثه وقت الظهر<span class="why">صحيح؛ تبدأ من انتهاء الحدث بعد اللبس.</span></button><button type="button" class="tq-o" data-ok="0">من العصر حين مسح<span class="why">هذا قولٌ غير المعتمد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>مسح مسافرٌ يومًا ونصفًا ثم وصل بلده وهو على طهارة مسح:</div><button type="button" class="tq-o" data-ok="0">يُكمل ثلاثة أيام<span class="why">انقطع سبب الرخصة.</span></button><button type="button" class="tq-o" data-ok="0">يُكمل يومًا وليلة من وقت وصوله<span class="why">لا، بل تُحسب المدة كلها.</span></button><button type="button" class="tq-o" data-ok="1">انتهت مدته، فيغسل قدميه<span class="why">صحيح؛ لأنه أقام بعد مضيِّ يومٍ وليلة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>ما القدر المجزئ في مسح الخف؟</div><button type="button" class="tq-o" data-ok="1">بعضُ ظاهرِ أعلاه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">أسفله فقط<span class="why">لا يجزئ الاقتصار على الأسفل.</span></button><button type="button" class="tq-o" data-ok="0">استيعابُ جميعه<span class="why">الاستيعاب ليس بواجب، بل يُسن عدمه.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s23"><h3><span class="secnum">٢٣</span>فصلٌ: التيمم — تعريفه وأسبابه</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وشرائط التيمم خمسة أشياء: وجودُ العذر بسفرٍ أو مرض، ودخولُ وقت الصلاة، وطلبُ الماء، وتعذُّرُ استعماله وإعوازُه بعد الطلب، والترابُ الطاهر الذي له غبار؛ فإن خالطه جصٌّ أو رملٌ لم يُجزئ».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>التيمم لغةً:</b> القصد. <b>وشرعًا:</b> إيصال التراب إلى الوجه واليدين بشرائط مخصوصة. وهو المقصد الثالث من مقاصد الطهارة، و<b>رخصةٌ</b> في الغالب.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ: <span class="hadith">«وجُعلت لنا الأرض كلُّها مسجدًا، وجُعلت تربتها لنا طهورًا»</span> <span class="src">[رواه مسلم]</span> — فالتيمم من خصائص هذه الأمة.</p>
+</div>
+<h4 id="h40">أسباب التيمم (العذر)</h4>
+<p>العذر هو <b>العجز عن استعمال الماء</b>، ذكر المصنف سببين، وأوصلها بعضهم إلى سبعة، وشيخ الإسلام زكريا إلى واحدٍ وعشرين، وكلها ترجع إلى ثلاثة:</p>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>السفر</b>وهو مظنة فقد الماء، والعبرة بفقده حسًّا أو شرعًا.</div>
+<div class="cell g"><b><span class="n">٢</span>المرض</b>الذي يُخاف معه من الماء: على نفسٍ أو عضو، أو طولُ المرض أو زيادتُه، أو <b>شينٌ فاحش في عضوٍ ظاهر</b> — يُعرف بالتجربة أو بخبر عدلٍ كطبيبٍ موثوق، ذكرًا كان أو أنثى.</div>
+<div class="cell b"><b><span class="n">٣</span>الحاجة إليه لعطش</b>نفسه أو حيوانٍ محترم (معصومٍ يحرم قتله).</div>
+</div>
+<div class="box tanbih"><span class="bl">غير المحترم ستة</span>
+<p>تارك الصلاة · الزاني المحصن · المرتد · الكافر الحربي · الكلب العقور · الخنزير.</p>
+</div>
+</section>
+<section class="card" id="s24"><h3><span class="secnum">٢٤</span>شرائطُ التيمم الخمسة</h3>
+<div class="steps">
+<div class="step"><b>١</b>وجود العذر</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>دخول الوقت</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>طلب الماء</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>تعذُّر استعماله وإعوازه</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b>التراب الطاهر ذو الغبار</div>
+</div>
+<h4 id="h41">دخول الوقت</h4>
+<p>لأن التيمم <b>طهارة ضرورة</b>، ولا ضرورة قبل الوقت؛ فلا يتيمم لفرضٍ ولا نفلٍ مؤقَّت إلا بعد دخول وقته.</p>
+<h4 id="h42">طلب الماء</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا﴾</span> <span class="src">[المائدة: ٦]</span> — ولا يُقال لمن لم يطلب: لم يجد. ويطلبه بنفسه أو بمأذونه.
+</div>
+<div class="tw"><table><tr><th>حال المسافر</th><th>ما يجب عليه</th></tr>
+<tr><td>تيقَّن وجود الماء</td><td>يطلبه في <b>حدِّ القُرب</b> (قدَّره بعض المعاصرين بنحو ٢٫٥ كم، وعلى تقرير النووي نحو ٤٫٥ كم)</td></tr>
+<tr><td>توهَّمه أو شكَّ أو ظنَّه</td><td>يطلبه في <b>حدِّ الغَوث</b>: ما لو استغاث برفقته لأغاثوه ≈ ١٥٠ مترًا</td></tr>
+<tr><td>تيقَّن عدمه</td><td>لا يجب الطلب</td></tr>
+</table></div>
+<h4 id="h43">تعذُّر الاستعمال والإعواز</h4>
+<p>أن يعجز عن استعماله (كالمريض)، أو يحتاج إليه لعطش نفسه أو حيوانٍ محترم.</p>
+<h4 id="h44">التراب الطهور — خمسة قيود</h4>
+<div class="grid">
+<div class="cell"><b>تراب</b>فلا يصح بالدقيق والرماد ونحوهما.</div>
+<div class="cell"><b>طاهر</b><span class="ayah">﴿فَتَيَمَّمُوا صَعِيدًا طَيِّبًا﴾</span>؛ فلا يصح بتراب مقبرةٍ نُبشت.</div>
+<div class="cell"><b>خالص</b>فإن خالطه جصٌّ أو رملٌ أو دقيقٌ لم يُجزئ.</div>
+<div class="cell"><b>غير مستعمل</b>وهو ما التصق بالعضو أو تناثر منه حال التيمم.</div>
+<div class="cell"><b>له غبار</b>فلا يصح بالتراب المُندَّى الذي لا غبار له.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ولو غبارَ الرملِ، لا مستعمَلا</span><span>ملتصقًا بالعضوِ أو منفصلا</span></div><div class="who">الزُّبَد</div></div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>يصح بغبار الرمل إذا كان له غبار؛ فالممنوع هو <b>الرمل المخالط</b> للتراب، لا غبار الرمل نفسه.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>تيمم رجلٌ لصلاة الظهر قبل الزوال بدقائق:</div><button type="button" class="tq-o" data-ok="0">يصح إن كان فاقدًا للماء<span class="why">التيمم لا يصح قبل الوقت.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ لأن التيمم طهارة ضرورة ولا ضرورة قبل الوقت<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يصح مع الكراهة<span class="why">بل لا يصح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>مسافرٌ ظنَّ وجود الماء قريبًا منه، فأين يجب عليه طلبه؟</div><button type="button" class="tq-o" data-ok="0">في حدِّ القرب<span class="why">هذا عند اليقين.</span></button><button type="button" class="tq-o" data-ok="1">في حدِّ الغوث (نحو ١٥٠ مترًا)<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا يجب عليه الطلب<span class="why">لا يسقط الطلب إلا بتيقُّن العدم.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أيٌّ من هؤلاء حيوانٌ غير محترم لا يُترك التيمم لأجل عطشه؟</div><button type="button" class="tq-o" data-ok="1">الكلب العقور<span class="why">صحيح؛ وهو من الستة غير المحترمين.</span></button><button type="button" class="tq-o" data-ok="0">الهرة<span class="why">محترمة.</span></button><button type="button" class="tq-o" data-ok="0">كلب الصيد<span class="why">محترم.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d6"><h2>التيمم: فرائضه وسننه ومبطلاته، وصاحب الجبائر</h2><div class="ls">التراب المخالط · الضربتان · الفرائض الأربعة · السنن · المبطلات · رؤية الماء في الصلاة · الجبيرة وحالات الإعادة · الفروق بين الوضوء والتيمم</div></div>
+<section class="card" id="s25"><h3><span class="secnum">٢٥</span>تتمةُ شروط التيمم</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«…فإن خالطه جصٌّ أو رملٌ لم يُجزئ».</p>
+</div>
+<div class="vs">
+<div class="side"><b>الجصُّ (والدقيق ونحوهما)</b>مادةٌ بيضاء يُبنى بها؛ إذا خالطت التراب <b>لم يصح</b> التيمم به ولو كانت قليلة — لفوات قيد «الخالص».</div>
+<div class="mid">≠</div>
+<div class="side"><b>الرمل</b><b>المعتمد:</b> يصح التيمم بالتراب المخالط للرمل إذا كان الرمل مما له غبار.</div>
+</div>
+<div class="box tanbih"><span class="bl">المصنف على خلاف المعتمد</span>
+<p>قوله «أو رمل» مما جرى فيه المصنف على غير المعتمد.</p>
+</div>
+<h4 id="h45">شروطٌ زائدة على المتن</h4>
+<ul>
+<li><b>أن يكون بضربتين:</b> لما صح عن ابن عمر رضي الله عنهما: <span class="hadith">«التيمم ضربتان: ضربةٌ للوجه، وضربةٌ لليدين إلى المرفقين»</span> — ذكره النووي في «المجموع».</li>
+<li><b>إزالة النجاسة قبله:</b> لأن التيمم <b>مبيحٌ</b> للصلاة، ولا إباحة مع وجود النجاسة — بخلاف الوضوء.</li>
+</ul>
+</section>
+<section class="card" id="s26"><h3><span class="secnum">٢٦</span>فرائضُ التيمم الأربعة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وفرائضه أربعة أشياء: النية، ومسح الوجه، ومسح اليدين مع المرفقين، والترتيب».</p>
+</div>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>النية</b>ينوي <b>استباحة</b> ما يفتقر إلى التيمم كالصلاة والطواف — <b>لا رفع الحدث</b>؛ لأن التيمم لا يرفعه. ولاستباحة الفرض ينوي «استباحة فرض الصلاة»؛ فلو نوى «الصلاة» مطلقًا استباح النفل فقط.</div>
+<div class="cell g"><b><span class="n">٢</span>مسح جميع الوجه</b>ولا يجب إيصال التراب إلى باطن الشعر ولو خفيفًا — بخلاف الوضوء.</div>
+<div class="cell b"><b><span class="n">٣</span>مسح اليدين مع المرفقين</b>بالضربة الثانية، ويجب نزع الخاتم فيها ولا يكفي تحريكه.</div>
+<div class="cell p"><b><span class="n">٤</span>الترتيب</b>بين المسحتين — ولو كان التيمم عن جنابة؛ لأنه طهارةٌ في عضوين مخصوصين فأشبه الوضوء.</div>
+</div>
+<div class="vs">
+<div class="side"><b>زمن النية عند ابن حجر</b>تُقرن بوضع اليد على التراب (النقل)، و<b>تُستدام</b> إلى مسح شيءٍ من الوجه.</div>
+<div class="mid">⇄</div>
+<div class="side"><b>عند الرملي</b>يكفي وجودها عند النقل وعند مسح الوجه، وإن عزبت بينهما.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ونزعُ خاتمٍ لأولى تُضرَبُ</span><span>أما لثاني ضربةٍ فيجبُ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>نزع الخاتم: <b>مستحبٌّ</b> في الضربة الأولى، <b>واجبٌ</b> في الثانية.</p>
+</div>
+</section>
+<section class="card" id="s27"><h3><span class="secnum">٢٧</span>سننُ التيمم ومكروهاته</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وسننه ثلاثة أشياء: التسمية، وتقديم اليمنى على اليسرى، والموالاة».</p>
+</div>
+<ul>
+<li><b>التسمية:</b> كما في الوضوء؛ أكملها البسملة، وأصلها «بسم الله». ومن نسيها أتى بها في أثنائه لا بعده.</li>
+<li><b>تقديم اليمنى</b> على اليسرى، و<b>أعلى الوجه</b> على أسفله.</li>
+<li><b>الموالاة</b> كما في الوضوء.</li>
+</ul>
+<div class="grid">
+<div class="cell"><b>سننٌ زائدة</b>تخفيف الغبار · تفريق الأصابع في الضربتين · استقبال القبلة · الدعاء بعده.</div>
+<div class="cell r"><b>مكروهاته</b>تكرار المسح · تكثير التراب.</div>
+</div>
+</section>
+<section class="card" id="s28"><h3><span class="secnum">٢٨</span>مبطلاتُ التيمم</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والذي يُبطل التيمم ثلاثة أشياء: كلُّ ما أبطل الوضوء، ورؤيةُ الماء في غير وقت الصلاة، والردة».</p>
+</div>
+<div class="box faida"><span class="bl">اصطلاح</span>
+<p>يعبِّر الشافعية في التيمم بـ<b>المبطلات</b>، وفي الوضوء بـ<b>النواقض</b>.</p>
+</div>
+<div class="grid">
+<div class="cell r"><b><span class="n">١</span>كلُّ ما أبطل الوضوء</b>فكل ناقضٍ للوضوء مبطلٌ للتيمم.</div>
+<div class="cell r"><b><span class="n">٢</span>رؤية الماء (أو توهُّمه)</b>قبل الصلاة — لمن تيمم <b>لفقد الماء</b>. أما من تيمم <b>للعجز</b> كالمريض فوجود الماء وعدمه سواء.</div>
+<div class="cell r"><b><span class="n">٣</span>الردة</b>وهي قطع الإسلام باعتقادٍ أو قولٍ أو فعل، ممن يصح طلاقه (البالغ العاقل المختار). وهي تُبطل التيمم <b>لا الوضوء</b>.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وردَّةٌ تُبطِلُ لا التوضِّي</span><span>جدِّدْ تيمُّمًا لكلِّ فرضِ</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h46">إذا رأى الماء في أثناء الصلاة</h4>
+<div class="tw"><table><tr><th>موضع الصلاة</th><th>الحكم</th></tr>
+<tr><td>موضعٌ يغلب فيه وجود الماء (كالحضر)</td><td><b>تبطل صلاته</b>؛ لأنها مما لا يسقط فرضها بالتيمم، فيجب قضاؤها أصلًا</td></tr>
+<tr><td>موضعٌ يغلب فيه فقده أو يستوي الأمران (كالسفر)</td><td><b>لا تبطل</b>، والأفضل أن يقطعها ليتوضأ ويصليها بطهارة مائية</td></tr>
+</table></div>
+<p class="muted">والمعتبر <b>موضع الصلاة</b> لا موضع التيمم على ما قرره الشيخ، وقال بعض الشافعية: موضع التيمم. ومن رأى الماء <b>بعد الصلاة</b> في موضعٍ يغلب فيه الفقد أو يستوي فلا إعادة عليه.</p>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>تيمم ونوى «رفع الحدث»:</div><button type="button" class="tq-o" data-ok="0">يصح كالوضوء<span class="why">التيمم لا يرفع الحدث.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ لأنه ينوي الاستباحة<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يصح للجنب فقط<span class="why">لا يصح في الحالين.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>تيمم مسافرٌ في صحراء لفقد الماء، فرأى الماء وهو في الصلاة:</div><button type="button" class="tq-o" data-ok="0">بطلت صلاته<span class="why">هذا في موضعٍ يغلب فيه وجود الماء.</span></button><button type="button" class="tq-o" data-ok="1">لا تبطل، والأفضل قطعها والوضوء<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يجب عليه إتمامها ثم الإعادة<span class="why">لا إعادة عليه.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ارتدَّ متيمم — والعياذ بالله — ثم أسلم:</div><button type="button" class="tq-o" data-ok="1">بطل تيممه<span class="why">صحيح؛ الردة تبطل التيمم.</span></button><button type="button" class="tq-o" data-ok="0">لا يبطل؛ كالوضوء<span class="why">الوضوء لا يبطل بالردة، أما التيمم فيبطل.</span></button><button type="button" class="tq-o" data-ok="0">يبطل إن طالت الردة<span class="why">يبطل بمجردها.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>ما حكم نزع الخاتم في الضربة الثانية؟</div><button type="button" class="tq-o" data-ok="0">مستحب<span class="why">هذا في الأولى.</span></button><button type="button" class="tq-o" data-ok="1">واجب<span class="why">صحيح؛ ليصل التراب إلى ما تحته.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">لا وجه لذلك.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s29"><h3><span class="secnum">٢٩</span>صاحبُ الجبائر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصاحب الجبائر يمسح عليها ويتيمم ويصلي، ولا إعادة عليه إن كان وضعها على طهر».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الجبيرة:</b> كلُّ ساترٍ يوضع على الجرح أو الكسر — خشبًا أو غيره — ويدخل فيها المراهم والكريمات التي توضع على الجراح.
+</div>
+<h4 id="h47">الواجب عليه — ثلاثة أمور</h4>
+<div class="steps">
+<div class="step"><b>١</b>غسل الصحيح بالماء</div><span class="step-arrow">+</span>
+<div class="step"><b>٢</b>مسح جميع الجبيرة بالماء (إن زادت على موضع العلة)</div><span class="step-arrow">+</span>
+<div class="step"><b>٣</b>التيمم عن الجريح</div>
+</div>
+<p>فإن كان الساتر <b>بقدر العلة فقط</b> (كالمرهم) غسل الصحيح وتيمم عن الجريح، بلا مسح.</p>
+<h4 id="h48">متى يتيمم؟</h4>
+<div class="vs">
+<div class="side"><b>المحدث حدثًا أصغر</b>يتيمم <b>عند غسل العضو العليل</b>، لا قبل الوضوء ولا بعده. <span class="muted">مثاله: الجبيرة على اليسرى ⟵ يغسل وجهه، ثم يمناه، ثم يغسل صحيح اليسرى ويمسح الجبيرة ويتيمم، ثم يمسح رأسه ويغسل رجليه.</span></div>
+<div class="mid">≠</div>
+<div class="side"><b>الجنب</b>يتخيَّر: يقدِّم التيمم ثم يغتسل، أو العكس؛ إذ لا ترتيب في الغسل.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وليتيمَّمْ مُحدِثٌ إذْ غَسَلا</span><span>عليلَه، ثم الوضوءَ كمَّلا</span></div><div class="bayt"><span>وجُنُبًا خيِّرْه أن يُقدِّما</span><span>الغُسلَ أو يُقدِّمَ التيمُّما</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h49">هل يعيد الصلاة؟ — الحالات الخمس</h4>
+<div class="tw"><table><tr><th>الحالة</th><th>الإعادة</th></tr>
+<tr><td>١. الجبيرة على عضو التيمم (الوجه أو اليدين)</td><td><b>تجب</b> مطلقًا</td></tr>
+<tr><td>٢. على غيره، وأخذت من الصحيح <b>أكثر من قدر الاستمساك</b></td><td><b>تجب</b> مطلقًا</td></tr>
+<tr><td>٣. على غيره، وأخذت <b>قدر الاستمساك فقط</b>، ووُضعت <b>على حدث</b></td><td><b>تجب</b></td></tr>
+<tr><td>٤. على غيره، وأخذت قدر الاستمساك فقط، ووُضعت <b>على طهر</b></td><td><b>لا تجب</b> — وهي مراد المتن</td></tr>
+<tr><td>٥. على غيره، و<b>لم تأخذ من الصحيح شيئًا</b></td><td><b>لا تجب</b> مطلقًا، على طهرٍ أو حدث</td></tr>
+</table></div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>اختار <b>المزني</b> أنه لا إعادة على المتيمم ولا على صاحب الجبيرة مطلقًا، واختاره <b>النووي</b>، وتبعه <b>المحلي</b> في «كنز الراغبين» و<b>البلقيني</b>.</p>
+</div>
+</section>
+<section class="card" id="s30"><h3><span class="secnum">٣٠</span>التيممُ لكل فريضة، والفروق بينه وبين الوضوء</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويتيمم لكل فريضة، ويصلي بتيممٍ واحدٍ ما شاء من النوافل».</p>
+</div>
+<ul>
+<li>يجب تيممٌ لكل <b>فرضٍ عيني</b>، أداءً أو قضاءً، حتى في الجمع: يتيمم للظهر ثم للعصر.</li>
+<li>يجوز الجمع بين فرضٍ عينيٍّ و<b>صلاة جنازة</b> بتيممٍ واحد؛ لأنها فرض كفاية.</li>
+<li>ويصلي به ما شاء من النوافل.</li>
+</ul>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>عن ابن عمر رضي الله عنهما: <span class="hadith">«يتيمم لكل صلاةٍ وإن لم يُحدث»</span> <span class="src">[أخرجه البيهقي بإسناد صحيح]</span>.</p>
+</div>
+<h4 id="h50">أهم الفروق بين الوضوء والتيمم</h4>
+<p class="muted">أوصلها السيوطي في «الأشباه والنظائر» إلى نحو عشرين فرقًا، أهمُّها:</p>
+<div class="tw"><table><tr><th>الوضوء</th><th>التيمم</th></tr>
+<tr><td>طهارةٌ أصلية</td><td>طهارةٌ بديلة عند العجز</td></tr>
+<tr><td>ليس من خصائص الأمة: «هذا وضوئي ووضوء الأنبياء قبلي»</td><td>من خصائص هذه الأمة</td></tr>
+<tr><td>يرفع الحدث</td><td>لا يرفعه، وإنما يُبيح</td></tr>
+<tr><td>يصح قبل الوقت</td><td>لا يصح إلا بعد دخول الوقت</td></tr>
+<tr><td>أعضاؤه أربعة</td><td>عضوان: الوجه واليدان</td></tr>
+<tr><td>لا يبطل بالردة</td><td>يبطل بالردة</td></tr>
+<tr><td>يُصلَّى به فرائض كثيرة (صلى ﷺ يوم الفتح خمس صلواتٍ بوضوءٍ واحد)</td><td>فرضٌ عينيٌّ واحد لكل تيمم</td></tr>
+<tr><td>لا تُشترط إزالة النجاسة قبله</td><td>تُشترط إزالتها قبله</td></tr>
+</table></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أراد متيممٌ أن يجمع الظهر والعصر جمع تقديم:</div><button type="button" class="tq-o" data-ok="0">يكفيه تيممٌ واحد للجمع<span class="why">لكل فرضٍ عينيٍّ تيمم.</span></button><button type="button" class="tq-o" data-ok="1">يتيمم للظهر، ثم للعصر<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا يجوز للمتيمم الجمع<span class="why">يجوز، مع إعادة التيمم.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>صلى بتيممٍ واحد الظهر ثم صلاة جنازة:</div><button type="button" class="tq-o" data-ok="1">صحيح؛ لأن الجنازة فرض كفاية<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا يصح؛ لأنهما فرضان<span class="why">المنع خاصٌّ بالفرضين العينيين.</span></button><button type="button" class="tq-o" data-ok="0">يصح الظهر وتبطل الجنازة<span class="why">بل كلاهما صحيح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>جبيرةٌ على الساق أخذت من الصحيح قدر الاستمساك فقط، ووُضعت على طهر:</div><button type="button" class="tq-o" data-ok="0">تجب الإعادة<span class="why">هذا لو وُضعت على حدث.</span></button><button type="button" class="tq-o" data-ok="1">لا تجب الإعادة<span class="why">صحيح؛ وهي صورة المتن.</span></button><button type="button" class="tq-o" data-ok="0">تجب إن كان جنبًا<span class="why">لا فرق.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>جبيرةٌ على الوجه:</div><button type="button" class="tq-o" data-ok="1">تجب الإعادة مطلقًا<span class="why">صحيح؛ لأنها على عضو التيمم.</span></button><button type="button" class="tq-o" data-ok="0">لا تجب إن وُضعت على طهر<span class="why">هذا التفصيل في غير عضو التيمم.</span></button><button type="button" class="tq-o" data-ok="0">لا تجب مطلقًا<span class="why">هذا اختيار المزني والنووي، لا المعتمد.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d7"><h2>النجاسات وإزالتها</h2><div class="ls">ضوابط النجاسات · بول الصبي · المعفوات · الحيوان والميتة · أقسام النجاسة الثلاثة · الاستحالة</div></div>
+<section class="card" id="s31"><h3><span class="secnum">٣١</span>فصلٌ: ضوابطُ النجاسات</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وكلُّ مائعٍ خرج من السبيلين نجسٌ إلا المني. وغسلُ جميع الأبوال والأرواث واجبٌ، إلا بولَ الصبي الذي لم يأكل الطعام، فإنه يطهر برشِّ الماء عليه».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>النجاسة لغةً:</b> كلُّ مستقذَر. <b>وشرعًا:</b> مستقذَرٌ يمنع صحة الصلاة حيث لا مرخِّص. وأكثر الشافعية يسلكون في النجاسات مسلك <b>العدِّ</b> لا الحدّ.
+</div>
+<h4 id="h51">الضابط الأول: كل مائعٍ خرج من السبيلين نجسٌ إلا المني</h4>
+<div class="grid">
+<div class="cell"><b>قيد «مائع»</b>الجامد الخارج فيه تفصيل: قد يكون نجسًا كالحصاة المنعقدة من البول، وقد يكون <b>متنجِّسًا</b> كحبٍّ متصلبٍ لم تُحِله المعدة (يطهر بالغسل).</div>
+<div class="cell g"><b>قيد «من السبيلين»</b>الخارج من غيرهما فيه تفصيل: قد يكون نجسًا كالدم والقيء، وقد يكون طاهرًا كالدمع والريق والعرق.</div>
+<div class="cell b"><b>«إلا المني»</b>طاهرٌ من جميع الحيوانات إلا من الكلب والخنزير وفرعهما.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قالت عائشة رضي الله عنها: <span class="hadith">«كنتُ أفرُك المنيَّ من ثوب رسول الله ﷺ، ثم يذهب فيصلي فيه»</span> <span class="src">[رواه مسلم]</span>؛ ولو كان نجسًا لم يكفِ فركُه. وهو مذهب الشافعية والحنابلة.</p>
+</div>
+<h4 id="h52">الضابط الثاني: جميع الأبوال والأرواث نجسة يجب غسلها</h4>
+<p>من مأكول اللحم وغير مأكوله.</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>• أُتي ﷺ بحجرين وروثة، فأخذ الحجرين وردَّ الروثة وقال: <span class="hadith">«هذا رِكس»</span> — والرِّكس: النجس <span class="src">[البخاري]</span>.<br></p>
+<p>• ومرَّ ﷺ بقبرين فقال: <span class="hadith">«إنهما ليُعذَّبان… أما أحدهما فكان لا يستنزه من بوله»</span> <span class="src">[متفق عليه]</span>؛ فإذا كان بول الآدمي نجسًا فغيره أولى.<br></p>
+<p>• وأمرُه ﷺ عليًّا بغسل فرجه من المذي.</p>
+</div>
+<h4 id="h53">بول الصبي: النجاسة المخففة</h4>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>الاستثناء في المتن من <b>وجوب الغسل</b> لا من النجاسة؛ فبول الصبي نجسٌ، لكنه مخفَّف يكفي فيه الرش.</p>
+</div>
+<div class="box dabit"><span class="bl">شروط الاكتفاء بالرش — أربعة</span>
+<b>١. بولٌ:</b> فغائطه ودمه وقيؤه يجب غسلها.<br>
+<b>٢. صبيٌّ:</b> لا صبية؛ لحديث: <span class="hadith">«يُغسل من بول الجارية، ويُرشُّ من بول الغلام»</span> <span class="src">[أبو داود]</span>.<br>
+<b>٣. لم يأكل الطعام للتغذِّي:</b> بأن اقتصر على اللبن — لبن أمه أو غيرها أو لبن حيوان.<br>
+<b>٤. لم يجاوز الحولين</b> (سنتين قمريتين تحديدًا) — وهو قيدٌ لم يذكره المصنف؛ فلو جاوزهما بيومٍ وجب الغسل.
+</div>
+<p><b>كيفية الرش:</b> أن يعمَّ الماءُ المحلَّ <b>من غير اشتراط السيلان</b> (لأن السيلان غسل)، بعد زوال عين النجاسة وأوصافها، كأن يجفَّ الثوب.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وبولُ طفلٍ غيرَ درِّ الماءِ أكلْ</span><span>يكفيه رشٌّ إن يُصِبْ كلَّ المحلْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيُّ ما يلي طاهر؟</div><button type="button" class="tq-o" data-ok="0">المذي<span class="why">نجس، ولذلك أُمر عليٌّ بغسل فرجه منه.</span></button><button type="button" class="tq-o" data-ok="1">مني الآدمي<span class="why">صحيح؛ لحديث الفرك.</span></button><button type="button" class="tq-o" data-ok="0">بول مأكول اللحم<span class="why">الأبوال كلها نجسة عند الشافعية.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>بالت طفلةٌ رضيعة عمرها سنة على ثوب:</div><button type="button" class="tq-o" data-ok="0">يكفي الرش<span class="why">الرش خاصٌّ بالصبي الذكر.</span></button><button type="button" class="tq-o" data-ok="1">يجب الغسل<span class="why">صحيح؛ «يُغسل من بول الجارية».</span></button><button type="button" class="tq-o" data-ok="0">لا شيء فيه<span class="why">بل نجسٌ يجب غسله.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صبيٌّ عمره سنة يأكل الطعام للتغذي مع اللبن، فبال على ثوب:</div><button type="button" class="tq-o" data-ok="0">يكفي الرش لأنه دون الحولين<span class="why">يُشترط أيضًا ألا يأكل الطعام للتغذي.</span></button><button type="button" class="tq-o" data-ok="1">يجب الغسل<span class="why">صحيح؛ لفوات شرط الاقتصار على اللبن.</span></button><button type="button" class="tq-o" data-ok="0">يُعفى عنه<span class="why">ليس من المعفوات.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s32"><h3><span class="secnum">٣٢</span>ما يُعفى عنه من النجاسات</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ولا يُعفى عن شيءٍ من النجاسات إلا اليسيرَ من الدم والقيح، وما لا نفسَ له سائلةٌ إذا وقع في الإناء ومات فيه، فإنه لا ينجِّسه».</p>
+</div>
+<p>الأصل: <b>لا يُعفى عن شيء</b> من النجاسات، ويُستثنى:</p>
+<div class="grid">
+<div class="cell"><b>١. يسير الدم والقيح</b>من أجنبي: دم آدميٍّ آخر، أو حيوان، أو دمِ نفسه إذا انفصل ثم عاد. بشرط ألا يكون من <b>مغلَّظ</b> (كلبٍ أو خنزير)، وألا <b>يختلط بغيره</b>. أما كثيره فلا يُعفى عنه إلا من الإنسان نفسه بشروطٍ في المطوَّلات.</div>
+<div class="cell g"><b>٢. ميتة ما لا نفس له سائلة</b>أي ما لا دمَ له يسيل عند شقِّ عضوه — كالذباب والنمل والنحل — إذا وقع في المائع <b>بنفسه</b> و<b>لم يغيِّره</b>.</div>
+</div>
+<div class="box dabit"><span class="bl">الضابط الجامع للمعفوات</span>
+<p>كلُّ ما يشقُّ الاحتراز عنه فهو محلُّ عفوٍ بثلاثة شروط: <b>ألا يكون من مغلَّظ، وألا يكون بفعله، وألا يغيِّر</b>.</p>
+</div>
+</section>
+<section class="card" id="s33"><h3><span class="secnum">٣٣</span>الحيوانُ والميتة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والحيوانُ كلُّه طاهرٌ إلا الكلبَ والخنزيرَ وما تولَّد منهما أو من أحدهما. والميتةُ كلُّها نجسةٌ إلا السمكَ والجرادَ والآدمي».</p>
+</div>
+<h4 id="h54">الحيوان الحي</h4>
+<p>الأصل في الحيوان <b>الطهارة</b>؛ لأن الله خلقه لمنافع العباد، ولا يكمل الانتفاع إلا بطهارته — إلا ما نصَّ الشرع على نجاسته:</p>
+<div class="box dalil"><span class="bl">الدليل</span>
+<b>الكلب:</b> <span class="hadith">«إذا ولغ الكلب في إناء أحدكم فليغسله سبعًا»</span> <span class="src">[متفق عليه]</span> — والأمر بالغسل دليل النجاسة، ولو كان معلَّمًا.<br>
+<b>الخنزير:</b> <span class="ayah">﴿أَوْ لَحْمَ خِنزِيرٍ فَإِنَّهُ رِجْسٌ﴾</span> <span class="src">[الأنعام: ١٤٥]</span>.
+</div>
+<h4 id="h55">الميتة</h4>
+<p>نجسةٌ <b>بجميع أجزائها</b>: لحمًا وعظمًا وشعرًا؛ لعموم <span class="ayah">﴿حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ﴾</span> — حتى ميتة ما لا نفس له سائلة. ويُستثنى ثلاث:</p>
+<div class="grid">
+<div class="cell b"><b>السمك</b>وهو كلُّ ما لا يعيش إلا في البحر، وإن لم يكن على صورة السمك المعهودة.</div>
+<div class="cell b"><b>الجراد</b><span class="hadith">«أُحلَّت لنا ميتتان ودمان: فأما الميتتان فالحوت والجراد، وأما الدمان فالكبد والطحال»</span>.</div>
+<div class="cell b"><b>الآدمي</b>مسلمًا أو كافرًا: <span class="ayah">﴿وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ﴾</span>، و<span class="hadith">«إن المؤمن لا ينجس»</span>.</div>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>قوله تعالى: <span class="ayah">﴿إِنَّمَا الْمُشْرِكُونَ نَجَسٌ﴾</span> المراد به <b>نجاسة الاعتقاد</b> — نجاسةٌ معنوية لا حسية.</p>
+</div>
+<div class="box faida"><span class="bl">ضوابط مستحسنة</span>
+<b>• البيض:</b> طاهرٌ من جميع الحيوانات ولو من غير مأكول — ولا يلزم من الطهارة حِلُّ الأكل؛ فحلُّه معلَّقٌ بعدم الضرر.<br>
+<b>• اللبن:</b> طاهرٌ من مأكول اللحم، نجسٌ من غيره، إلا لبن الآدمية فطاهر.<br>
+<b>• الجزء المنفصل من الحي</b> كميتته، إلا شعر المأكول وصوفه ووبره فطاهر.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما المراد بـ«ما لا نفس له سائلة»؟</div><button type="button" class="tq-o" data-ok="1">ما لا دمَ له يسيل عند شقِّ عضوه<span class="why">صحيح؛ كالذباب والنمل.</span></button><button type="button" class="tq-o" data-ok="0">ما لا روح فيه<span class="why">كل حيوانٍ فيه روح.</span></button><button type="button" class="tq-o" data-ok="0">ما يعيش في الماء<span class="why">هذا وصف السمك.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>وقعت ذبابة في كوب لبن بنفسها وماتت ولم تغيِّره:</div><button type="button" class="tq-o" data-ok="0">تنجَّس اللبن لأن المائعات كالماء القليل<span class="why">هذا الأصل، لكن هذه من المعفوات.</span></button><button type="button" class="tq-o" data-ok="1">لا ينجس؛ يُعفى عنها<span class="why">صحيح؛ لأنها وقعت بنفسها ولم تغيِّر.</span></button><button type="button" class="tq-o" data-ok="0">ينجس إن كان قليلًا<span class="why">لا فرق هنا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أيُّ الميتات الآتية طاهرة؟</div><button type="button" class="tq-o" data-ok="0">ميتة النمل<span class="why">نجسة لكن يُعفى عنها بشروطها.</span></button><button type="button" class="tq-o" data-ok="1">ميتة الحوت<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">شعر الميتة<span class="why">نجس.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s34"><h3><span class="secnum">٣٤</span>أقسامُ النجاسة وكيفيةُ تطهيرها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويُغسل الإناء من ولوغ الكلب والخنزير سبعَ مرات، إحداهنَّ بالتراب الطاهر. ويُغسل من سائر النجاسات مرةً تأتي عليه، والثلاثُ أفضل».</p>
+</div>
+<div class="tree"><div class="root">أقسام النجاسة (٣)</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>مغلَّظة</b>الكلب والخنزير وفرعهما<br>⟵ سبعُ غسلاتٍ إحداهن بالتراب</div>
+<div class="kid"><b>مخفَّفة</b>بول الصبي الذي لم يطعم ولم يبلغ الحولين<br>⟵ الرش</div>
+<div class="kid"><b>متوسِّطة</b>سائر النجاسات<br>⟵ غسلةٌ تُزيل العين، والثلاث أفضل</div>
+</div></div>
+<h4 id="h56">المغلَّظة</h4>
+<ul>
+<li>كلُّ جامدٍ أصابه شيءٌ من بدن الكلب — لعابه أو دمه أو بوله أو غيرها — <b>مع رطوبة</b>: يُغسل سبعًا إحداهن بالتراب.</li>
+<li>المراد بـ«التراب الطاهر» هنا: <b>الطهور</b>، والأفضل مزجُه بالماء ثم وضعُه على المحل.</li>
+<li><b>لا يقوم مقام التراب</b> صابونٌ ولا غيره.</li>
+<li>الغسلات المزيلة لعين النجاسة تُحسب <b>واحدة</b>.</li>
+<li>المائع إذا تنجَّس بمغلَّظ <b>تعذَّر تطهيره</b>.</li>
+</ul>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>أصاب ثوبًا دمُ كلب، فغسله أربع مرات حتى زالت العين ⟵ تُحسب الأربع غسلةً واحدة، ثم يغسل ستًّا أخرى إحداهن بالتراب.</p>
+</div>
+<h4 id="h57">المتوسطة: عينية وحكمية</h4>
+<div class="vs">
+<div class="side"><b>العينية</b>ما يُدرَك بالحسِّ: لونًا أو ريحًا أو طعمًا. يجب إزالة العين والأوصاف ولو تعدَّدت الغسلات، فإن عسُر زوال <b>اللون أو الريح</b> بعد الغسل ثلاثًا مع الحتِّ والقرص عُفي عنه، أما <b>الطعم</b> فيضر.</div>
+<div class="mid">≠</div>
+<div class="side"><b>الحكمية</b>ما لا يُدرَك بالحس، كبولٍ جفَّ ولم يبقَ له أثر. يكفي جريُ الماء عليه مرة.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>دليل أفضلية التثليث: <span class="hadith">«إذا استيقظ أحدكم من نومه فلا يغمس يده في الإناء حتى يغسلها ثلاثًا؛ فإنه لا يدري أين باتت يده»</span> — فإذا استُحب التثليث في النجاسة المتوهَّمة، ففي المتيقَّنة أولى.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ولغ كلبٌ في إناء، فغسله صاحبه سبعًا بالماء والصابون دون تراب:</div><button type="button" class="tq-o" data-ok="0">طهر؛ لأن الصابون أبلغ في التنظيف<span class="why">لا يقوم غير التراب مقامه.</span></button><button type="button" class="tq-o" data-ok="1">لم يطهر؛ لا بد من التراب في إحدى الغسلات<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">طهر مع الكراهة<span class="why">بل لم يطهر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>بولٌ جفَّ على أرضٍ ولم يبقَ له لونٌ ولا ريح:</div><button type="button" class="tq-o" data-ok="1">يكفي جريُ الماء عليه مرة<span class="why">صحيح؛ لأنها نجاسةٌ حكمية.</span></button><button type="button" class="tq-o" data-ok="0">يجب غسله ثلاثًا<span class="why">الثلاث أفضل لا واجب.</span></button><button type="button" class="tq-o" data-ok="0">يطهر بالجفاف<span class="why">الشمس والريح ليستا من المطهِّرات.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>بقي لونُ دمٍ في ثوب بعد غسله ثلاثًا مع الحت والقرص:</div><button type="button" class="tq-o" data-ok="1">يُعفى عنه<span class="why">صحيح؛ لعُسر زواله.</span></button><button type="button" class="tq-o" data-ok="0">يجب الاستمرار في الغسل حتى يزول<span class="why">يُعفى عن اللون العسِر.</span></button><button type="button" class="tq-o" data-ok="0">الثوب نجس لا تصح فيه الصلاة<span class="why">بل يُعفى عنه.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s35"><h3><span class="secnum">٣٥</span>الاستحالة: تخلُّل الخمر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وإذا تخلَّلت الخمرةُ بنفسها طهُرت، وإن خُلِّلت بطرح شيءٍ فيها لم تطهُر».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الاستحالة:</b> انقلاب الشيء من صفةٍ إلى صفةٍ أخرى. والذي يطهر بالاستحالة في المذهب شيئان: <b>جلد الميتة إذا دُبغ، والخمر إذا تخلَّلت</b>.
+</div>
+<div class="vs">
+<div class="side"><b style="color:var(--green)">تطهر</b>إذا صارت خلًّا <b>بنفسها</b> — ولو نُقلت من شمسٍ إلى ظلٍّ أو عكسه، أو أُوقدت تحتها النار؛ لأن علة النجاسة الإسكار وقد زال. ويطهر إناؤها (الدَّن) تبعًا.</div>
+<div class="mid">≠</div>
+<div class="side"><b style="color:var(--red)">لا تطهر</b>إذا خُلِّلت <b>بطرح شيءٍ فيها</b>؛ لأن المطروح يتنجَّس بها، فينجِّسها بعد أن تصير خلًّا.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وتطهُرُ الخمرُ إذا تخلَّلتْ</span><span>بنفسِها، وإن غَلَتْ أو نُقِلتْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٢ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>وضع رجلٌ بصلًا في خمرٍ حتى صارت خلًّا:</div><button type="button" class="tq-o" data-ok="0">طهرت؛ لزوال الإسكار<span class="why">المطروح يتنجس بها فينجِّسها.</span></button><button type="button" class="tq-o" data-ok="1">لا تطهر<span class="why">صحيح؛ لأنها خُلِّلت بطرح شيءٍ فيها.</span></button><button type="button" class="tq-o" data-ok="0">تطهر إن أخرج البصل قبل التخلل<span class="why">البصل نجَّسها ولو أُخرج.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>نُقلت خمرٌ من الظل إلى الشمس فتخلَّلت:</div><button type="button" class="tq-o" data-ok="1">طهرت<span class="why">صحيح؛ النقل لا يضر.</span></button><button type="button" class="tq-o" data-ok="0">لم تطهر؛ لأنها خُلِّلت بفعل آدمي<span class="why">الممنوع طرحُ عينٍ فيها.</span></button><button type="button" class="tq-o" data-ok="0">طهرت دون إنائها<span class="why">يطهر الإناء تبعًا.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d8"><h2>الحيض والنفاس والاستحاضة، وما يحرم بالحدث</h2><div class="ls">الدماء الثلاثة · المدد والمقادير · أحكام المستحاضة · محرمات الحيض والجنابة والحدث</div></div>
+<section class="card" id="s36"><h3><span class="secnum">٣٦</span>فصلٌ: الدماءُ الثلاثة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويخرج من الفرج ثلاثة دماء: دم الحيض، والنفاس، والاستحاضة. فالحيض: هو الدم الخارج من فرج المرأة على سبيل الصحة من غير سبب الولادة، ولونه أسود محتدِمٌ لذَّاع. والنفاس: هو الدم الخارج عقب الولادة. والاستحاضة: هو الدم الخارج في غير أيام الحيض والنفاس».</p>
+</div>
+<p>أخَّر المصنف هذا الفصل إلى آخر الطهارة؛ لأن أحكامه <b>تختص بالنساء</b>، بخلاف ما تقدم من الوضوء والغسل والتيمم وإزالة النجاسة.</p>
+<div class="tw"><table><tr><th>الدم</th><th>تعريفه</th><th>شرح القيود</th></tr>
+<tr><td>الحيض</td><td>الخارج من فرج المرأة على سبيل الصحة، من غير سبب الولادة</td><td>«على سبيل الصحة» يُخرج الاستحاضة · «من غير سبب الولادة» يُخرج النفاس · «محتدِم»: شديد الحمرة حتى اسودَّ · «لذَّاع»: موجع</td></tr>
+<tr><td>النفاس</td><td>الخارج عقب الولادة، وقبل مضيِّ خمسة عشر يومًا منها</td><td>فما خرج قبل الولادة أو معها ليس نفاسًا، بل حيضٌ إن كان في زمنه، أو دم فساد</td></tr>
+<tr><td>الاستحاضة</td><td>ما ليس حيضًا ولا نفاسًا</td><td>دم علةٍ يخرج من عِرقٍ في أدنى الرحم يُقال له «العاذل»</td></tr>
+</table></div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>ولدت ولم ترَ دمًا حتى مضت عشرة أيام ثم رأته ⟵ <b>نفاس</b>. وإن لم تره حتى مضى عشرون يومًا ⟵ ليس نفاسًا، بل حيضٌ إن تمَّت شروطه، وإلا فاستحاضة.</p>
+</div>
+</section>
+<section class="card" id="s37"><h3><span class="secnum">٣٧</span>مقاديرُ المُدد</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وأقل الحيض يومٌ وليلة، وأكثره خمسة عشر يومًا، وغالبه ستٌّ أو سبع. وأقل النفاس لحظة، وأكثره ستون يومًا، وغالبه أربعون يومًا. وأقل الطهر بين الحيضتين خمسة عشر يومًا، ولا حدَّ لأكثره. وأقل زمنٍ تحيض فيه المرأة تسع سنين. وأقل الحمل ستة أشهر، وأكثره أربع سنين، وغالبه تسعة أشهر».</p>
+</div>
+<div class="tw"><table><tr><th></th><th>أقلُّه</th><th>غالبه</th><th>أكثره</th></tr>
+<tr><td>الحيض</td><td>يوم وليلة (٢٤ ساعة)</td><td>٦ أو ٧ أيام</td><td>١٥ يومًا</td></tr>
+<tr><td>النفاس</td><td>لحظة (مجَّة دم)</td><td>٤٠ يومًا</td><td>٦٠ يومًا</td></tr>
+<tr><td>الطهر بين الحيضتين</td><td>١٥ يومًا</td><td>بقية الشهر</td><td>لا حدَّ له</td></tr>
+<tr><td>سنُّ الحيض</td><td colspan="3">تسع سنين قمرية <b>تقريبية</b></td></tr>
+<tr><td>الحمل</td><td>٦ أشهر</td><td>٩ أشهر</td><td>٤ سنين</td></tr>
+</table></div>
+<ul>
+<li><b>أقل الحيض:</b> ٢٤ ساعة <b>مع اتصال الدم المعتاد</b> — بحيث لو وضعت قطنةً لتلوَّثت. و<b>أكثره:</b> ١٥ يومًا وإن لم يتصل نزوله، بشرط أن يبلغ مجموعه ٢٤ ساعة فأكثر.</li>
+<li><b>«بين الحيضتين»:</b> قيدٌ يُخرج الطهر بين حيضٍ ونفاس، أو نفاسٍ وحيض؛ فقد يكون أقلَّ من ١٥ يومًا.</li>
+<li><b>«تقريبية»:</b> فلو رأت الدم وعمرها ثمان سنين وستة أشهر لم يكن حيضًا.</li>
+</ul>
+<div class="box dalil"><span class="bl">الدليل</span>
+<b>أقل الحمل:</b> <span class="ayah">﴿وَحَمْلُهُ وَفِصَالُهُ ثَلَاثُونَ شَهْرًا﴾</span> مع <span class="ayah">﴿وَفِصَالُهُ فِي عَامَيْنِ﴾</span> ⟵ يبقى للحمل ستة أشهر.
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>مرجع هذه التقديرات <b>استقراء الإمام الشافعي</b> وسؤاله عن أحوال النساء؛ إذ لا ضابط لها في الشرع ولا في اللغة. وأكثر الحمل أربع سنين مما تتابع عليه الفقهاء، وإن كان الأطباء يردُّونه.</p>
+</div>
+<div class="box dabit"><span class="bl">النقاء المتخلِّل</span>
+<p>النقاء الذي يتخلَّل الحيض <b>حيضٌ</b> (قول السَّحب) — فمن رأت الدم أربعة أيام ثم انقطع ثلاثة ثم عاد ثلاثة، وبلغ المجموع ٢٤ ساعة، فأيام الانقطاع حيض: لا تصح فيها صلاتها ولا صومها.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>رأت امرأةٌ الدم ١٢ ساعة فقط ثم انقطع ولم يعد:</div><button type="button" class="tq-o" data-ok="0">حيض؛ لأن الحيض لا أقل له<span class="why">أقله يوم وليلة.</span></button><button type="button" class="tq-o" data-ok="1">ليس حيضًا؛ لأنه دون أقلِّه<span class="why">صحيح؛ فهو دم فساد.</span></button><button type="button" class="tq-o" data-ok="0">نفاس<span class="why">النفاس يكون عقب الولادة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما أكثر النفاس؟</div><button type="button" class="tq-o" data-ok="0">أربعون يومًا<span class="why">هذا غالبه.</span></button><button type="button" class="tq-o" data-ok="1">ستون يومًا<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">خمسة عشر يومًا<span class="why">هذا أكثر الحيض.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>من أين أُخذ أن أقل الحمل ستة أشهر؟</div><button type="button" class="tq-o" data-ok="1">من الجمع بين آيتي «ثلاثون شهرًا» و«فصاله في عامين»<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">من استقراء الشافعي<span class="why">الاستقراء في غيره كأكثر الحمل؛ أما أقلُّه فمن القرآن.</span></button><button type="button" class="tq-o" data-ok="0">من حديثٍ صريح<span class="why">بل من دلالة الآيتين.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s38"><h3><span class="secnum">٣٨</span>أحكامُ المستحاضة</h3>
+<p>المستحاضة <b>لها حكم الطاهرة</b> (فتصلي وتصوم)، ولكنها <b>دائمة الحدث</b>، فيجب عليها ستة أمور:</p>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>غسل الفرج</b>من النجاسة.</div>
+<div class="cell"><b><span class="n">٢</span>الحشو</b>بقطنةٍ ونحوها دفعًا للنجاسة أو تخفيفًا لها.</div>
+<div class="cell"><b><span class="n">٣</span>العصب</b>بخرقةٍ ونحوها إن لم يكفِ الحشو.</div>
+<div class="cell g"><b><span class="n">٤</span>الوضوء بعد دخول الوقت</b>ولو لنفل؛ فلا يصح قبله.</div>
+<div class="cell g"><b><span class="n">٥</span>التجديد لكل فرض</b>تجدِّد العصابة والطهارة لكل فرضٍ عيني؛ فلا تجمع بين فريضتين بطهارة.</div>
+<div class="cell r"><b><span class="n">٦</span>المبادرة بالصلاة</b>عقب الوضوء؛ فإن أخَّرت لغير مصلحة الصلاة (كأكل) استأنفت الجميع، أما لمصلحتها (كانتظار جماعة) فلا يضر.</div>
+</div>
+</section>
+<section class="card" id="s39"><h3><span class="secnum">٣٩</span>ما يحرم بالحيض والنفاس، والجنابة، والحدث</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويحرم بالحيض والنفاس ثمانية أشياء: الصلاة، والصوم، وقراءة القرآن، ومسُّ المصحف وحملُه، ودخول المسجد، والطواف، والوطء، والاستمتاع بما بين السرة والركبة. ويحرم على الجُنُب خمسة أشياء: الصلاة، وقراءة القرآن، ومسُّ المصحف وحملُه، والطواف، واللبث في المسجد. ويحرم على المحدث ثلاثة أشياء: الصلاة، والطواف، ومسُّ المصحف وحملُه».</p>
+</div>
+<div class="tw"><table><tr><th>المحرَّم</th><th>الحائض والنفساء (٨)</th><th>الجنب (٥)</th><th>المحدث (٣)</th></tr>
+<tr><td>الصلاة</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>الطواف</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>مس المصحف وحمله</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>قراءة القرآن</td><td>✓</td><td>✓</td><td>—</td></tr>
+<tr><td>المسجد</td><td>✓ (الدخول إن خافت التلويث)</td><td>✓ (اللبث والتردد)</td><td>—</td></tr>
+<tr><td>الصوم</td><td>✓</td><td>—</td><td>—</td></tr>
+<tr><td>الوطء</td><td>✓</td><td>—</td><td>—</td></tr>
+<tr><td>الاستمتاع بما بين السرة والركبة</td><td>✓</td><td>—</td><td>—</td></tr>
+</table></div>
+<h4 id="h58">تفصيل المحرَّمات</h4>
+<ul>
+<li><b>الصلاة:</b> فرضًا ونفلًا، ومثلها <b>سجدة التلاوة والشكر وصلاة الجنازة وخطبة الجمعة</b>. ولا يُشترط الطهارة لذكرٍ إلا خطبة الجمعة؛ فخطبة العيد والكسوف والاستسقاء تصح من المحدث. <span class="hadith">«لا يقبل الله صلاة أحدكم إذا أحدث حتى يتوضأ»</span>.</li>
+<li><b>مس المصحف وحمله:</b> <span class="ayah">﴿لَا يَمَسُّهُ إِلَّا الْمُطَهَّرُونَ﴾</span> — خبرٌ بمعنى النهي — و<span class="hadith">«لا يمسُّ القرآنَ إلا طاهر»</span>. والحمل أولى بالتحريم. ويحرم مسُّ كيسٍ أو حقيبةٍ أو صندوقٍ فيه مصحف.<br><span class="muted">ويجوز حمله: خوفًا عليه من ضياعٍ أو تنجُّس، أو في متاعٍ لم يُقصد به المصحف، وللصبي المميز للدراسة.</span></li>
+<li><b>قراءة القرآن:</b> المحرَّم ما كان <b>بقصد القراءة</b> وبلفظٍ <b>يُسمع به نفسه</b>؛ فلا يحرم بالقلب أو بتحريك اللسان دون إسماع، ولا بقصد الذكر أو الوعظ أو التحصُّن — ولو قرأ القرآن كله بذلك القصد عند الرملي.</li>
+<li><b>المسجد:</b> يحرم على الجنب <b>اللبث والتردد</b> فيه: <span class="ayah">﴿وَلَا جُنُبًا إِلَّا عَابِرِي سَبِيلٍ﴾</span>، ولا يحرم في المدارس والمعاهد. ويحرم على الحائض دخوله <b>إن خافت تلويثه</b> ولو توهُّمًا، فإن أمنته جاز لها العبور مع الكراهة.</li>
+<li><b>الصوم:</b> <span class="hadith">«أليس إذا حاضت لم تصلِّ ولم تصم؟»</span>، وتقضي الصوم دون الصلاة.</li>
+<li><b>الوطء:</b> من الكبائر: <span class="ayah">﴿فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ﴾</span>. ويُستحب لمن وطئ في إقبال الدم أن يتصدق بدينار (≈ ٤٫٢٥ غرام ذهب)، وفي إدباره بنصف دينار — استحبابًا لا وجوبًا، خلافًا للحنابلة.</li>
+<li><b>الاستمتاع بما بين السرة والركبة:</b> عبَّر بالاستمتاع ليشمل النظر واللمس بشهوة. سُئل ﷺ: ما يحل لي من امرأتي وهي حائض؟ قال: <span class="hadith">«لك ما فوق الإزار»</span>.</li>
+</ul>
+<div class="box faida"><span class="bl">زيادات على المتن</span>
+<b>• الطلاق:</b> يحرم في الحيض ويقع، إلا لغير المدخول بها والمختلعة.<br>
+<b>• التطهُّر بنية التعبُّد:</b> يحرم على الحائض والنفساء (كالاغتسال لرفع الحدث)؛ لأنه تلاعبٌ بالعبادة — إلا أغسال الحج والعيدين.
+</div>
+<div class="box dabit"><span class="bl">ما يحلُّ بمجرد انقطاع الدم قبل الغسل — ثلاثة</span>
+<b>١. الصوم</b> · <b>٢. الطلاق</b> (لأنها تشرع في العدة) · <b>٣. عبور المسجد</b> (لأمن التلويث). وما سواها يستمر تحريمه حتى تغتسل.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيُّ هذه يحرم على المحدث حدثًا أصغر؟</div><button type="button" class="tq-o" data-ok="0">قراءة القرآن غيبًا<span class="why">تحرم على الجنب والحائض لا على المحدث.</span></button><button type="button" class="tq-o" data-ok="1">حمل المصحف<span class="why">صحيح؛ والصلاة والطواف كذلك.</span></button><button type="button" class="tq-o" data-ok="0">اللبث في المسجد<span class="why">يحرم على الجنب لا المحدث.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>جنبٌ قال: «بسم الله الرحمن الرحيم» عند الأكل:</div><button type="button" class="tq-o" data-ok="0">حرام لأنها آية<span class="why">المحرَّم ما كان بقصد القراءة.</span></button><button type="button" class="tq-o" data-ok="1">جائز لأنه قصد الذكر<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">لا كراهة مع قصد الذكر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>انقطع دم الحائض ليلًا ولم تغتسل حتى الفجر، فنوت الصيام:</div><button type="button" class="tq-o" data-ok="1">يصح صومها<span class="why">صحيح؛ الصوم يحل بمجرد الانقطاع.</span></button><button type="button" class="tq-o" data-ok="0">لا يصح حتى تغتسل<span class="why">الغسل شرطٌ للصلاة لا للصوم.</span></button><button type="button" class="tq-o" data-ok="0">يصح مع الكراهة<span class="why">بل يصح بلا كراهة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>ما حكم خطبة العيد من المحدث؟</div><button type="button" class="tq-o" data-ok="1">تصح<span class="why">صحيح؛ الطهارة شرطٌ في خطبة الجمعة فقط.</span></button><button type="button" class="tq-o" data-ok="0">لا تصح<span class="why">هذا حكم خطبة الجمعة.</span></button><button type="button" class="tq-o" data-ok="0">تصح من المحدث لا من الجنب<span class="why">لا فرق في هذا الحكم.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s40"><h3><span class="secnum">٤٠</span>بطاقةُ مراجعة كتاب الطهارة</h3>
+<div class="grid">
+<div class="cell"><b>المياه</b>٧ مياه · ٤ أقسام · القلتان ≈ ٢١٧ لترًا (٥٠٠ رطل بغدادي)</div>
+<div class="cell"><b>المقاصد والوسائل</b>٤ مقاصد · ٤ وسائل</div>
+<div class="cell g"><b>الوضوء</b>٥ شروط · ٦ فروض · ١٠ سنن · ٦ نواقض · ٧ أحكام للنية</div>
+<div class="cell g"><b>الغسل</b>٦ موجبات · ٣ فرائض · ٥ سنن · ١٧ غسلًا مسنونًا</div>
+<div class="cell b"><b>الخف</b>٣ شروط · ٣ مبطلات · مقيمٌ يومٌ وليلة · مسافرٌ ٣ أيام</div>
+<div class="cell b"><b>التيمم</b>٥ شروط · ٤ فرائض · ٣ سنن · ٣ مبطلات</div>
+<div class="cell r"><b>النجاسة</b>٣ أقسام: مغلظة · مخففة · متوسطة</div>
+<div class="cell p"><b>الحيض والنفاس</b>محرماتهما ٨ · الجنب ٥ · المحدث ٣</div>
+</div>
+<div class="tw"><table><tr><th>ضابط</th><th>نصُّه</th></tr>
+<tr><td>الحجر الشرعي</td><td>كل جامدٍ طاهرٍ قالعٍ غيرِ محترم</td></tr>
+<tr><td>الميتات الطاهرة</td><td>الآدمي والسمك والجراد</td></tr>
+<tr><td>المائعات</td><td>لها حكم الماء القليل وإن كثرت</td></tr>
+<tr><td>المعفوات</td><td>ما يشق الاحتراز عنه: ليس من مغلَّظ، ولا بفعله، ولا مغيِّرًا</td></tr>
+<tr><td>الشك</td><td>اليقين لا يزول بالشك · الرخص لا تُناط بالشك</td></tr>
+<tr><td>المعاصي</td><td>الرخص لا تُناط بالمعاصي</td></tr>
+<tr><td>الاستعمال والاتخاذ</td><td>ما حرُم استعماله حرُم اتخاذه</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">مواضع خالف فيها المتنُ المعتمد</span>
+<p>• استدبار الشمس والقمر — المعتمد: لا يُكره، وإنما يُكره الاستقبال.<br></p>
+<p>• الرمل المخالط للتراب — المعتمد: يصح التيمم به إن كان له غبار.<br></p>
+<p>• الغسل للمبيت بمزدلفة والطواف والسعي ودخول المدينة — المعتمد: لا يُستحب.</p>
+</div>
+</section>
+<p class="fin">والحمدُ للهِ الذي بنعمتِه تتمُّ الصالحات</p>
+</main>
+</div>
+<button class="nav-toggle" id="navt">☰ الموضوعات</button>
+<button class="totop" id="totop" aria-label="إلى الأعلى">↑</button>
+<script>
+(function(){
+  const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  // quizzes
+  document.querySelectorAll('.tq').forEach(tq=>{
+    const qs=tq.querySelectorAll('.tq-q'), sc=tq.querySelector('.tq-score');
+    const upd=()=>{let a=0,c=0;qs.forEach(q=>{if(q.classList.contains('done')){a++;if(q.dataset.right==='1')c++;}});
+      sc.textContent=a?('النتيجة: '+ar(c)+' من '+ar(qs.length)):('عدد الأسئلة: '+ar(qs.length));};
+    tq.querySelector('.tq-h').addEventListener('click',()=>tq.classList.toggle('open'));
+    qs.forEach(q=>q.querySelectorAll('.tq-o').forEach(o=>o.addEventListener('click',()=>{
+      if(q.classList.contains('done'))return;
+      q.classList.add('done');const ok=o.dataset.ok==='1';q.dataset.right=ok?'1':'0';
+      o.classList.add(ok?'ok':'bad');if(!ok)q.querySelector('.tq-o[data-ok="1"]').classList.add('ok');upd();})));
+    tq.querySelector('.tq-reset').addEventListener('click',()=>{qs.forEach(q=>{q.classList.remove('done');delete q.dataset.right;
+      q.querySelectorAll('.tq-o').forEach(o=>o.classList.remove('ok','bad'));});upd();});
+    upd();
+  });
+  // nav search
+  const links=[...document.querySelectorAll('#navb a')];
+  document.getElementById('navq').addEventListener('input',e=>{const v=e.target.value.trim().replace(/[ً-ْ]/g,'');
+    links.forEach(a=>a.classList.toggle('hide',!!v&&!a.textContent.replace(/[ً-ْ]/g,'').includes(v)));});
+  // scroll spy + progress
+  const tgts=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  const bar=document.querySelector('#prog i'), top=document.getElementById('totop');
+  let cur=null;
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    top.classList.toggle('show',h.scrollTop>600);
+    let best=null; for(const t of tgts){ if(t.getBoundingClientRect().top<120) best=t; else break; }
+    if(best!==cur){cur=best;links.forEach(a=>a.classList.toggle('on',best&&a.getAttribute('href')==='#'+best.id));
+      const on=document.querySelector('#navb a.on'); if(on) on.scrollIntoView({block:'nearest'});}
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  top.addEventListener('click',()=>scrollTo({top:0}));
+  const nav=document.getElementById('nav');
+  document.getElementById('navt').addEventListener('click',()=>nav.classList.toggle('open'));
+  links.forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+})();
+</script>
+</body>
+</html>

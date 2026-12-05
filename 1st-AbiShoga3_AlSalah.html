@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كتاب الصلاة — شرح متن أبي شجاع</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#faf6ec; --card:#fffdf8; --ink:#1f2a24; --muted:#6a6f68;
+  --green:#0b3d2c; --green-2:#14573f; --green-soft:#e8f1ec;
+  --gold:#b08a2e; --gold-2:#d8b45a; --gold-soft:#fbf3df;
+  --blue:#1d4e78; --blue-soft:#eaf2f9;
+  --red:#8c2b2b; --red-soft:#fbecea;
+  --purple:#5b3b7a; --purple-soft:#f2ecf8;
+  --line:#e6dcc6; --line-2:#d3c49f;
+  --kufi:"Reem Kufi","Amiri",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Amiri,"Scheherazade New","Geeza Pro","Traditional Arabic",serif;
+  font-size:19px;line-height:2}
+a{color:var(--green-2)}
+b,strong{color:var(--green)}
+
+/* progress bar */
+#prog{position:fixed;top:0;inset-inline:0;height:4px;z-index:60;background:transparent}
+#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2))}
+
+/* ---------- cover ---------- */
+.cover{background:radial-gradient(900px 420px at 50% 0%,#145a41 0%,var(--green) 62%);color:#f6eedb;
+  padding:46px 18px 54px;text-align:center;position:relative}
+.cover-frame{max-width:860px;margin:0 auto;border:1.5px solid rgba(216,180,90,.55);outline:1px solid rgba(216,180,90,.25);
+  outline-offset:7px;border-radius:6px;padding:34px 22px 30px}
+.basmala{font-size:1.35rem;color:var(--gold-2);margin-bottom:10px}
+.cover-series{display:inline-block;font-family:var(--kufi);font-size:.82rem;border:1px solid rgba(216,180,90,.6);
+  padding:2px 14px;border-radius:4px;color:#f1dfae}
+.cover h1{font-size:3rem;line-height:1.5;margin:14px 0 2px;color:#fff;font-weight:700}
+.cover .matn-name{color:#e9dcb8;font-size:1.05rem}
+.cover .book{display:inline-block;margin:18px 0 6px;background:linear-gradient(180deg,#e2c271,#b48b2f);color:#2b230c;
+  font-family:var(--kufi);font-weight:700;padding:4px 22px;border-radius:5px;font-size:1.05rem}
+.cover .lessons{font-size:1.2rem;color:#fff;margin:6px 0}
+.cover .divider{color:var(--gold-2);letter-spacing:.5em;margin:12px 0}
+.cover .meta{color:#e4d8b8;font-size:.98rem;line-height:1.9}
+.cover .stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.cover .stat{border:1px solid rgba(216,180,90,.45);border-radius:10px;padding:6px 16px;min-width:96px;background:rgba(255,255,255,.04)}
+.cover .stat b{display:block;color:var(--gold-2);font-size:1.45rem;line-height:1.3}
+.cover .stat span{font-size:.8rem;color:#e4d8b8;font-family:var(--kufi)}
+
+/* ---------- layout ---------- */
+.layout{max-width:1260px;margin:0 auto;padding:26px 16px 80px;display:flex;gap:24px;align-items:flex-start}
+main{flex:1 1 auto;min-width:0}
+aside.nav{flex:0 0 290px;position:sticky;top:14px;max-height:calc(100vh - 28px);display:flex;flex-direction:column;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(60,45,10,.08)}
+.nav-head{background:linear-gradient(135deg,var(--green),var(--green-2));color:#fff;padding:12px 14px}
+.nav-head b{color:#fff;font-family:var(--kufi);font-weight:700;font-size:1rem}
+.nav-search{width:100%;margin-top:8px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;
+  border-radius:999px;padding:4px 14px;font:inherit;font-size:.85rem;outline:none}
+.nav-search::placeholder{color:rgba(255,255,255,.8)}
+.nav-body{overflow:auto;padding:8px 10px 14px;font-size:.9rem;line-height:1.75}
+.nav-body .nl{margin:8px 0 2px;font-family:var(--kufi);font-size:.78rem;color:var(--gold)}
+.nav-body a{display:block;text-decoration:none;color:#2c3a33;padding:2px 8px;border-radius:6px}
+.nav-body a.sub{padding-inline-start:20px;font-size:.84rem;color:#56605a}
+.nav-body a:hover{background:var(--green-soft)}
+.nav-body a.on{background:var(--green);color:#fff}
+.nav-body .hide{display:none}
+.nav-toggle{display:none}
+
+/* ---------- TOC ---------- */
+.toc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:26px;box-shadow:0 8px 24px rgba(60,45,10,.06)}
+.toc h2{margin:0 0 10px;font-family:var(--kufi);color:var(--green);font-size:1.3rem}
+.toc .tl{font-family:var(--kufi);color:var(--gold);font-size:.88rem;margin:14px 0 4px;border-bottom:1px dashed var(--line-2);padding-bottom:2px}
+.toc a{display:flex;gap:8px;text-decoration:none;color:var(--ink);padding:1px 0}
+.toc a .n{color:var(--gold);min-width:1.8em;font-weight:700}
+.toc a:hover .t{color:var(--green-2);text-decoration:underline}
+
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.legend span{font-family:var(--kufi);font-size:.78rem;padding:2px 12px;border-radius:999px;border:1px solid}
+
+/* ---------- lesson banner ---------- */
+.lesson{margin:44px 0 18px;text-align:center}
+.lesson .lb{display:inline-block;background:var(--green);color:#f3e6c2;font-family:var(--kufi);padding:4px 22px;border-radius:6px;font-size:.95rem}
+.lesson h2{margin:8px 0 0;font-size:1.65rem;color:var(--green)}
+.lesson .ls{color:var(--muted);font-size:.95rem}
+.lesson::after{content:"❖";display:block;color:var(--gold);margin-top:6px}
+
+/* ---------- section cards ---------- */
+section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px 18px;margin:0 0 22px;
+  box-shadow:0 8px 24px rgba(60,45,10,.06);scroll-margin-top:16px}
+section.card>h3{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding-bottom:10px;border-bottom:2px solid var(--gold-soft);
+  font-family:var(--kufi);font-size:1.28rem;color:var(--green);font-weight:700;line-height:1.5}
+.secnum{flex:0 0 auto;width:38px;height:38px;border-radius:9px;background:var(--green);color:var(--gold-2);display:grid;place-items:center;font-size:1rem}
+section.card h4{font-size:1.12rem;color:var(--blue);margin:18px 0 6px;scroll-margin-top:16px}
+section.card h4::before{content:"◆ ";color:var(--gold);font-size:.8em}
+p{margin:.5rem 0}
+ul,ol{margin:.4rem 0;padding-inline-start:1.5rem}
+li{margin:.15rem 0}
+li::marker{color:var(--gold);font-weight:700}
+.muted{color:var(--muted)}
+.q{color:var(--green-2);font-weight:700}
+
+/* ---------- boxes ---------- */
+.box{position:relative;border-radius:10px;padding:20px 18px 10px;margin:22px 0 14px;border:1px solid}
+.box>.bl{position:absolute;top:-13px;inset-inline-start:14px;font-family:var(--kufi);font-size:.78rem;padding:1px 12px;border-radius:5px;color:#fff;line-height:1.9}
+.box p:first-of-type{margin-top:0}
+.matn{background:linear-gradient(135deg,#f4faf6,#eef6f0);border-color:#b9d6c4;border-inline-start:5px solid var(--green-2);font-size:1.12rem}
+.matn>.bl{background:var(--green-2)}
+.matn p{margin:.2rem 0}
+.dalil{background:var(--gold-soft);border-color:#ead9a8;border-inline-start:5px solid var(--gold)}
+.dalil>.bl{background:var(--gold)}
+.ayah{color:#1b5e20;font-weight:700}
+.hadith{color:#6b4a07}
+.src{color:var(--muted);font-size:.85em}
+.faida{background:var(--blue-soft);border-color:#c5d9ec;border-inline-start:5px solid var(--blue)}
+.faida>.bl{background:var(--blue)}
+.dabit{background:var(--purple-soft);border-color:#d8c9ea;border-inline-start:5px solid var(--purple)}
+.dabit>.bl{background:var(--purple)}
+.tanbih{background:var(--red-soft);border-color:#efc9c4;border-inline-start:5px solid var(--red)}
+.tanbih>.bl{background:var(--red)}
+.mithal{background:#f3f4f1;border-color:#d9dcd4;border-inline-start:5px solid #6b7a6e}
+.mithal>.bl{background:#6b7a6e}
+.taarif{background:#fff;border-color:var(--line-2);border-inline-start:5px solid var(--green)}
+.taarif>.bl{background:var(--green)}
+.shir{background:#fffaf0;border-color:#ecd9a6;text-align:center}
+.shir>.bl{background:#8a6a1f}
+.shir .bayt{display:flex;justify-content:center;gap:2.2em;flex-wrap:wrap;font-size:1.12rem;color:#5c4512;font-weight:700}
+.shir .who{font-size:.82rem;color:var(--muted)}
+
+/* ---------- chips / grids / figures ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:2px 14px;font-size:.95rem}
+.chip i{font-style:normal;color:var(--gold);font-weight:700;margin-inline-end:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+.cell{border:1px solid var(--line);border-top:4px solid var(--green-2);border-radius:10px;background:#fff;padding:10px 14px;font-size:.96rem;line-height:1.85}
+.cell>b:first-child{display:block;font-family:var(--kufi);font-size:.98rem;margin-bottom:2px}
+.cell.g{border-top-color:var(--gold)} .cell.r{border-top-color:var(--red)} .cell.b{border-top-color:var(--blue)} .cell.p{border-top-color:var(--purple)}
+.cell .n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:.8rem;margin-inline-end:6px}
+
+/* tree diagram */
+.tree{margin:16px 0;text-align:center}
+.tree .root{display:inline-block;background:var(--green);color:#fff;font-family:var(--kufi);padding:6px 22px;border-radius:8px;font-size:1rem}
+.tree .stem{width:2px;height:18px;background:var(--line-2);margin:0 auto}
+.tree .kids{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;border-top:2px solid var(--line-2);padding-top:14px;margin:0 6%}
+.tree .kid{flex:1 1 150px;max-width:260px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:10px;padding:8px 10px;font-size:.92rem;line-height:1.8}
+.tree .kid>b{display:block;font-family:var(--kufi);color:var(--green)}
+
+/* steps */
+.steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:12px 0;justify-content:center}
+.step{flex:1 1 120px;max-width:200px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;font-size:.92rem;line-height:1.7}
+.step b{display:block;color:var(--gold);font-family:var(--kufi)}
+.step-arrow{align-self:center;color:var(--gold);font-size:1.2rem}
+
+/* compare */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;margin:14px 0;align-items:stretch}
+.vs .side{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.95rem}
+.vs .side>b:first-child{display:block;font-family:var(--kufi);text-align:center;margin-bottom:4px}
+.vs .mid{align-self:center;background:var(--gold);color:#fff;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-family:var(--kufi);font-size:.85rem}
+
+/* tables */
+.tw{overflow-x:auto;margin:12px 0 16px;border:1px solid var(--line-2);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.8;min-width:460px}
+th{background:var(--green);color:#f6eedb;font-family:var(--kufi);font-weight:500;padding:6px 10px;text-align:center}
+td{border-top:1px solid var(--line);padding:6px 10px;vertical-align:top;background:#fff}
+tr:nth-child(even) td{background:#fdfaf2}
+td:first-child{font-weight:700;color:var(--green)}
+
+/* ---------- quiz ---------- */
+.tq{margin:20px 0 6px;border:1px solid #cfe0d6;border-radius:12px;background:#f7fbf8;overflow:hidden}
+.tq-h{display:flex;align-items:center;gap:10px;padding:8px 14px;cursor:pointer;background:var(--green-soft);user-select:none}
+.tq-h .ic{width:30px;height:30px;border-radius:8px;background:var(--green-2);color:#fff;display:grid;place-items:center;font-size:.95rem}
+.tq-h .tt{flex:1;font-family:var(--kufi);color:var(--green);font-size:.95rem}
+.tq-h .tt small{display:block;color:var(--muted);font-family:Amiri,serif;font-size:.8rem;line-height:1.3}
+.tq-h .ar{color:var(--green-2);transition:transform .2s}
+.tq.open .tq-h .ar{transform:rotate(180deg)}
+.tq-b{display:none;padding:6px 16px 12px}
+.tq.open .tq-b{display:block}
+.tq-q{padding:10px 0;border-bottom:1px dashed var(--line-2)}
+.tq-q:last-of-type{border-bottom:none}
+.tq-qt{font-weight:700;margin-bottom:6px}
+.tq-qt .qn{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#fff;font-size:.8rem;margin-inline-end:6px}
+.tq-o{display:block;width:100%;text-align:start;font:inherit;font-size:.98rem;line-height:1.8;background:#fff;border:1px solid var(--line);border-radius:9px;
+  padding:5px 12px;margin:5px 0;cursor:pointer;color:var(--ink)}
+.tq-o:hover{border-color:var(--green-2)}
+.tq-o .why{display:none;font-size:.88rem;color:#3d4a43;margin-top:2px;border-top:1px dashed var(--line);padding-top:3px}
+.tq-q.done .tq-o{cursor:default}
+.tq-q.done .tq-o .why{display:block}
+.tq-o.ok{background:#e7f5ea;border-color:#5aa36f}
+.tq-o.ok::before{content:"✓ ";color:#2e7d32;font-weight:700}
+.tq-o.bad{background:#fbe9e7;border-color:#d27a6e}
+.tq-o.bad::before{content:"✗ ";color:#c62828;font-weight:700}
+.tq-q.done .tq-o:not(.ok):not(.bad){opacity:.75}
+.tq-f{display:flex;justify-content:space-between;align-items:center;font-family:var(--kufi);font-size:.85rem;color:var(--green);padding-top:6px}
+.tq-f button{font:inherit;background:none;border:1px solid var(--line-2);border-radius:999px;padding:0 12px;cursor:pointer;color:var(--muted)}
+
+/* end */
+.fin{text-align:center;margin:40px 0 10px;color:var(--green);font-size:1.15rem}
+.fin::before{content:"❁ ❁ ❁";display:block;color:var(--gold);letter-spacing:.4em}
+.totop{position:fixed;bottom:18px;inset-inline-start:18px;width:42px;height:42px;border-radius:50%;border:none;background:var(--green);color:var(--gold-2);
+  font-size:1.2rem;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.show{opacity:1;pointer-events:auto}
+
+@media (max-width:980px){
+  .layout{display:block}
+  aside.nav{position:fixed;top:0;bottom:0;inset-inline-start:0;width:300px;max-height:none;border-radius:0;z-index:50;transform:translateX(105%);transition:transform .25s}
+  aside.nav.open{transform:none}
+  .nav-toggle{display:block;position:fixed;bottom:18px;inset-inline-end:18px;z-index:55;border:none;background:var(--gold);color:#fff;
+    font-family:var(--kufi);border-radius:999px;padding:8px 16px;box-shadow:0 6px 18px rgba(0,0,0,.2);cursor:pointer}
+}
+@media (max-width:640px){
+  body{font-size:17.5px}
+  .cover h1{font-size:2.1rem}
+  section.card{padding:18px 16px 14px}
+  .vs{grid-template-columns:1fr}.vs .mid{margin:0 auto}
+}
+@media print{
+  aside.nav,.nav-toggle,.totop,#prog{display:none}
+  .layout{display:block;padding:0}
+  .tq{display:none}
+  section.card{break-inside:avoid-page;box-shadow:none}
+  .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div id="prog"><i></i></div>
+<header class="cover"><div class="cover-frame">
+<div class="basmala">بسم الله الرحمن الرحيم</div>
+<span class="cover-series">معهد الإمام النووي للتفقه الشافعي — السنة الأولى</span>
+<h1>شَرْحُ مَتْنِ أَبِي شُجَاع</h1>
+<div class="matn-name">«الغاية والتقريب» في فقه الإمام الشافعي رحمه الله</div>
+<div class="book">كتابُ الصَّلاة</div>
+<div class="divider">◆ ◆ ◆</div>
+<div class="meta">متنُ القاضي أبي شجاع أحمد بن الحسين الأصفهاني رحمه الله<br>المواقيت · الشروط · الأركان · السنن · المبطلات · السهو · النوافل · الجماعة · القصر والجمع · الجمعة · العيدان · الكسوف · الاستسقاء · الخوف · اللباس · الجنائز</div>
+<div class="stats"><div class="stat"><b>٣٧</b><span>مبحثًا</span></div>
+<div class="stat"><b>٣٥</b><span>نصًّا من المتن</span></div>
+<div class="stat"><b>٨٩</b><span>سؤالًا تفاعليًّا</span></div></div>
+</div></header>
+<div class="layout">
+<aside class="nav" id="nav">
+  <div class="nav-head"><b>☰ شجرة الموضوعات</b><input class="nav-search" id="navq" placeholder="ابحث في العناوين…"></div>
+  <div class="nav-body" id="navb"><div class="nl">المواقيت، وشروط الوجوب، والسنن الرواتب</div>
+<a href="#s1">١. كتابُ الصلاة: تعريفها ومنزلتها</a>
+<a href="#s2">٢. مواقيتُ الصلوات الخمس</a>
+<a class="sub" href="#h1">زوالُ المانع وطروءُ المانع</a>
+<a href="#s3">٣. فصلٌ: شروطُ وجوب الصلاة</a>
+<a href="#s4">٤. فصلٌ: الصلواتُ المسنونة والرواتب</a>
+<a class="sub" href="#h2">الرواتب: مؤكَّدةٌ وغير مؤكدة</a>
+<a class="sub" href="#h3">وقت الرواتب</a>
+<a href="#s5">٥. النوافلُ المؤكَّدة وغيرها</a>
+<div class="nl">شروط صحة الصلاة، وأركانها</div>
+<a href="#s6">٦. فصلٌ: شروطُ صحة الصلاة</a>
+<a class="sub" href="#h4">ستر العورة</a>
+<a class="sub" href="#h5">طهارة المكان والعلم بالوقت</a>
+<a class="sub" href="#h6">استقبال القبلة</a>
+<a href="#s7">٧. أركانُ الصلاة الثمانية عشر</a>
+<a class="sub" href="#h7">١. النية — ثلاث مراتب</a>
+<a class="sub" href="#h8">٢. القيام مع القدرة</a>
+<a class="sub" href="#h9">٣. تكبيرة الإحرام</a>
+<a class="sub" href="#h10">٤. قراءة الفاتحة</a>
+<a class="sub" href="#h11">٥–١٢. الركوع والاعتدال والسجود والجلوس — مع الطمأنينة</a>
+<a class="sub" href="#h12">١٣–١٦. الجلوس الأخير، والتشهد، والصلاة على النبي ﷺ، والتسليمة الأولى</a>
+<a class="sub" href="#h13">١٧–١٨. نية الخروج، والترتيب</a>
+<div class="nl">سنن الصلاة: الأبعاض والهيئات، ومخالفة المرأة للرجل، والمبطلات</div>
+<a href="#s8">٨. فصلٌ: السننُ قبل الصلاة — الأذان والإقامة</a>
+<a href="#s9">٩. الأبعاضُ: السننُ المجبورة بسجود السهو</a>
+<a href="#s10">١٠. الهيئاتُ الخمس عشرة</a>
+<a class="sub" href="#h14">الجهر والإسرار</a>
+<a href="#s11">١١. فصلٌ: فيما تخالف فيه المرأةُ الرجلَ</a>
+<a href="#s12">١٢. مبطلاتُ الصلاة الأحد عشر</a>
+<a href="#s13">١٣. فصلٌ: أعدادُ الفرائض وأركانها</a>
+<div class="nl">سجود السهو، وأوقات النهي، وأول صلاة الجماعة</div>
+<a href="#s14">١٤. مراتبُ صلاة العاجز (من التشجير)</a>
+<a href="#s15">١٥. فصلٌ: المتروكاتُ وسجودُ السهو</a>
+<a class="sub" href="#h15">ترك الركن</a>
+<a class="sub" href="#h16">ترك البعض والهيئة</a>
+<a class="sub" href="#h17">أسباب سجود السهو</a>
+<a href="#s16">١٦. فصلٌ: الأوقاتُ التي تحرم فيها الصلاة</a>
+<a class="sub" href="#h18">ما الذي يحرم فيها؟ — أقسام الصلاة الستة</a>
+<a class="sub" href="#h19">الاستثناءات</a>
+<a href="#s17">١٧. فصلٌ: صلاةُ الجماعة — حكمها وشروط القدوة</a>
+<a class="sub" href="#h20">حكم الجماعة</a>
+<a class="sub" href="#h21">الشرط الأول: نية الاقتداء</a>
+<a class="sub" href="#h22">الشرط الثاني: ألا يقتدي رجلٌ بامرأة</a>
+<a class="sub" href="#h23">الشرط الثالث: ألا يقتدي قارئٌ بأمي</a>
+<a class="sub" href="#h24">من تصح إمامتهم</a>
+<div class="nl">تتمة الجماعة، وصلاة المسافر (القصر والجمع)</div>
+<a href="#s18">١٨. تتمةُ الجماعة: شروطُ صحة القدوة</a>
+<a class="sub" href="#h25">ضابط التقدم</a>
+<a class="sub" href="#h26">الإمام والمأموم في المسجد أو خارجه</a>
+<a href="#s19">١٩. فصلٌ: قصرُ الصلاة للمسافر</a>
+<a class="sub" href="#h27">أيهما أفضل: القصر أم الإتمام؟</a>
+<a class="sub" href="#h28">الشروط الخمسة بالتفصيل</a>
+<a class="sub" href="#h29">متى يبدأ الترخص؟ ومتى ينتهي؟</a>
+<a href="#s20">٢٠. فصلٌ: الجمعُ بين الصلاتين</a>
+<a class="sub" href="#h30">شروط جمع التقديم والتأخير</a>
+<a class="sub" href="#h31">الجمع بالمطر للمقيم</a>
+<a class="sub" href="#h32">أسباب الجمع عند الشافعية</a>
+<div class="nl">صلاة الجمعة</div>
+<a href="#s21">٢١. فصلٌ: شرائطُ وجوب الجمعة</a>
+<a class="sub" href="#h33">الناس في الجمعة ثلاثة أقسام</a>
+<a href="#s22">٢٢. شرائطُ صحة الجمعة وفرائضُها</a>
+<a class="sub" href="#h34">الخطبتان: الشروط والأركان</a>
+<a href="#s23">٢٣. فصلٌ: هيئاتُ الجمعة وآدابُها</a>
+<a class="sub" href="#h35">الإنصات وحكم الكلام</a>
+<a class="sub" href="#h36">الصلاة بعد صعود الخطيب</a>
+<a class="sub" href="#h37">سننٌ وآدابٌ أخرى</a>
+<div class="nl">صلاة العيدين، والكسوفين، والاستسقاء</div>
+<a href="#s24">٢٤. فصلٌ: صلاةُ العيدين</a>
+<a class="sub" href="#h38">صفة صلاة العيد</a>
+<a class="sub" href="#h39">خطبتا العيد</a>
+<a class="sub" href="#h40">من سنن العيد</a>
+<a href="#s25">٢٥. التكبيرُ في العيدين</a>
+<a href="#s26">٢٦. فصلٌ: صلاةُ الكسوف والخسوف</a>
+<a class="sub" href="#h41">كيفياتها الثلاث</a>
+<a href="#s27">٢٧. فصلٌ: صلاةُ الاستسقاء</a>
+<a class="sub" href="#h42">مراتب الاستسقاء</a>
+<a class="sub" href="#h43">الآداب قبل الخروج</a>
+<a class="sub" href="#h44">صفة الصلاة والخطبة</a>
+<a class="sub" href="#h45">عند المطر والرعد والبرق والريح</a>
+<div class="nl">صلاة الخوف، واللباس، وأول كتاب الجنائز</div>
+<a href="#s28">٢٨. فصلٌ: صلاةُ الخوف</a>
+<a class="sub" href="#h46">الضرب الأول: صلاة ذات الرقاع</a>
+<a class="sub" href="#h47">الضرب الثاني: صلاة عسفان</a>
+<a class="sub" href="#h48">الضرب الثالث: صلاة شدة الخوف</a>
+<a href="#s29">٢٩. فصلٌ: ما يحرم من اللباس</a>
+<a class="sub" href="#h49">الثوب المركَّب من حريرٍ وغيره</a>
+<a class="sub" href="#h50">التشبُّه والكِبر</a>
+<a href="#s30">٣٠. كتابُ الجنائز: ما يلزم للميت</a>
+<a class="sub" href="#h51">حكم الميت الكافر</a>
+<a href="#s31">٣١. من لا يُغسَّل ولا يُصلى عليه</a>
+<a class="sub" href="#h52">الشهيد</a>
+<a class="sub" href="#h53">السِّقط وأحواله الثلاثة</a>
+<a href="#s32">٣٢. كيفيةُ غسل الميت</a>
+<a class="sub" href="#h54">ترتيب الغسلات</a>
+<a class="sub" href="#h55">آداب الغسل والغاسل</a>
+<div class="nl">تتمة الجنائز: التكفين، والصلاة، والدفن</div>
+<a href="#s33">٣٣. فصلٌ: تكفينُ الميت</a>
+<a class="sub" href="#h56">آداب حمل الجنازة واتباعها</a>
+<a href="#s34">٣٤. فصلٌ: الصلاةُ على الميت</a>
+<a class="sub" href="#h57">أركانها السبعة</a>
+<a class="sub" href="#h58">شروطها وسننها</a>
+<a class="sub" href="#h59">مسائل</a>
+<a href="#s35">٣٥. فصلٌ: الدفنُ وأحكامُ القبر</a>
+<a class="sub" href="#h60">كيفية الإدخال</a>
+<a class="sub" href="#h61">أحكام القبر</a>
+<a href="#s36">٣٦. البكاءُ والتعزية</a>
+<a class="sub" href="#h62">التعزية</a>
+<a href="#s37">٣٧. مراجعةٌ ختامية لكتاب الصلاة</a></div>
+</aside>
+<main>
+<div class="toc" id="toc"><h2>❖ فهرسُ المحتويات</h2><div class="tl">المواقيت، وشروط الوجوب، والسنن الرواتب</div>
+<a href="#s1"><span class="n">١</span><span class="t">كتابُ الصلاة: تعريفها ومنزلتها</span></a>
+<a href="#s2"><span class="n">٢</span><span class="t">مواقيتُ الصلوات الخمس</span></a>
+<a href="#s3"><span class="n">٣</span><span class="t">فصلٌ: شروطُ وجوب الصلاة</span></a>
+<a href="#s4"><span class="n">٤</span><span class="t">فصلٌ: الصلواتُ المسنونة والرواتب</span></a>
+<a href="#s5"><span class="n">٥</span><span class="t">النوافلُ المؤكَّدة وغيرها</span></a>
+<div class="tl">شروط صحة الصلاة، وأركانها</div>
+<a href="#s6"><span class="n">٦</span><span class="t">فصلٌ: شروطُ صحة الصلاة</span></a>
+<a href="#s7"><span class="n">٧</span><span class="t">أركانُ الصلاة الثمانية عشر</span></a>
+<div class="tl">سنن الصلاة: الأبعاض والهيئات، ومخالفة المرأة للرجل، والمبطلات</div>
+<a href="#s8"><span class="n">٨</span><span class="t">فصلٌ: السننُ قبل الصلاة — الأذان والإقامة</span></a>
+<a href="#s9"><span class="n">٩</span><span class="t">الأبعاضُ: السننُ المجبورة بسجود السهو</span></a>
+<a href="#s10"><span class="n">١٠</span><span class="t">الهيئاتُ الخمس عشرة</span></a>
+<a href="#s11"><span class="n">١١</span><span class="t">فصلٌ: فيما تخالف فيه المرأةُ الرجلَ</span></a>
+<a href="#s12"><span class="n">١٢</span><span class="t">مبطلاتُ الصلاة الأحد عشر</span></a>
+<a href="#s13"><span class="n">١٣</span><span class="t">فصلٌ: أعدادُ الفرائض وأركانها</span></a>
+<div class="tl">سجود السهو، وأوقات النهي، وأول صلاة الجماعة</div>
+<a href="#s14"><span class="n">١٤</span><span class="t">مراتبُ صلاة العاجز (من التشجير)</span></a>
+<a href="#s15"><span class="n">١٥</span><span class="t">فصلٌ: المتروكاتُ وسجودُ السهو</span></a>
+<a href="#s16"><span class="n">١٦</span><span class="t">فصلٌ: الأوقاتُ التي تحرم فيها الصلاة</span></a>
+<a href="#s17"><span class="n">١٧</span><span class="t">فصلٌ: صلاةُ الجماعة — حكمها وشروط القدوة</span></a>
+<div class="tl">تتمة الجماعة، وصلاة المسافر (القصر والجمع)</div>
+<a href="#s18"><span class="n">١٨</span><span class="t">تتمةُ الجماعة: شروطُ صحة القدوة</span></a>
+<a href="#s19"><span class="n">١٩</span><span class="t">فصلٌ: قصرُ الصلاة للمسافر</span></a>
+<a href="#s20"><span class="n">٢٠</span><span class="t">فصلٌ: الجمعُ بين الصلاتين</span></a>
+<div class="tl">صلاة الجمعة</div>
+<a href="#s21"><span class="n">٢١</span><span class="t">فصلٌ: شرائطُ وجوب الجمعة</span></a>
+<a href="#s22"><span class="n">٢٢</span><span class="t">شرائطُ صحة الجمعة وفرائضُها</span></a>
+<a href="#s23"><span class="n">٢٣</span><span class="t">فصلٌ: هيئاتُ الجمعة وآدابُها</span></a>
+<div class="tl">صلاة العيدين، والكسوفين، والاستسقاء</div>
+<a href="#s24"><span class="n">٢٤</span><span class="t">فصلٌ: صلاةُ العيدين</span></a>
+<a href="#s25"><span class="n">٢٥</span><span class="t">التكبيرُ في العيدين</span></a>
+<a href="#s26"><span class="n">٢٦</span><span class="t">فصلٌ: صلاةُ الكسوف والخسوف</span></a>
+<a href="#s27"><span class="n">٢٧</span><span class="t">فصلٌ: صلاةُ الاستسقاء</span></a>
+<div class="tl">صلاة الخوف، واللباس، وأول كتاب الجنائز</div>
+<a href="#s28"><span class="n">٢٨</span><span class="t">فصلٌ: صلاةُ الخوف</span></a>
+<a href="#s29"><span class="n">٢٩</span><span class="t">فصلٌ: ما يحرم من اللباس</span></a>
+<a href="#s30"><span class="n">٣٠</span><span class="t">كتابُ الجنائز: ما يلزم للميت</span></a>
+<a href="#s31"><span class="n">٣١</span><span class="t">من لا يُغسَّل ولا يُصلى عليه</span></a>
+<a href="#s32"><span class="n">٣٢</span><span class="t">كيفيةُ غسل الميت</span></a>
+<div class="tl">تتمة الجنائز: التكفين، والصلاة، والدفن</div>
+<a href="#s33"><span class="n">٣٣</span><span class="t">فصلٌ: تكفينُ الميت</span></a>
+<a href="#s34"><span class="n">٣٤</span><span class="t">فصلٌ: الصلاةُ على الميت</span></a>
+<a href="#s35"><span class="n">٣٥</span><span class="t">فصلٌ: الدفنُ وأحكامُ القبر</span></a>
+<a href="#s36"><span class="n">٣٦</span><span class="t">البكاءُ والتعزية</span></a>
+<a href="#s37"><span class="n">٣٧</span><span class="t">مراجعةٌ ختامية لكتاب الصلاة</span></a></div>
+<div class="legend">
+  <span style="color:var(--green-2);border-color:var(--green-2)">نصُّ المتن</span>
+  <span style="color:var(--gold);border-color:var(--gold)">الدليل</span>
+  <span style="color:var(--green);border-color:var(--green)">تعريف</span>
+  <span style="color:var(--purple);border-color:var(--purple)">ضابط</span>
+  <span style="color:var(--blue);border-color:var(--blue)">فائدة</span>
+  <span style="color:var(--red);border-color:var(--red)">تنبيه</span>
+  <span style="color:#6b7a6e;border-color:#6b7a6e">مثال</span>
+  <span style="color:#8a6a1f;border-color:#8a6a1f">من الزُّبَد</span>
+  <span style="color:var(--green-2);border-color:#cfe0d6">✎ اختبر فهمك</span>
+</div>
+<div class="lesson" id="d9"><h2>المواقيت، وشروط الوجوب، والسنن الرواتب</h2><div class="ls">تعريف الصلاة · أوقات الخمس · زوال المانع وطروؤه · شروط الوجوب · الصلوات المسنونة · الرواتب · النوافل المؤكدة</div></div>
+<section class="card" id="s1"><h3><span class="secnum">١</span>كتابُ الصلاة: تعريفها ومنزلتها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«كتاب الصلاة. الصلاة المفروضة خمس…».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الصلاة لغةً:</b> الدعاء للغير. <b>وشرعًا:</b> أقوالٌ وأفعالٌ مفتتحةٌ بالتكبير، مختتمةٌ بالتسليم <b>غالبًا</b>.
+</div>
+<div class="box faida"><span class="bl">لماذا «غالبًا»؟</span>
+<p>ليدخل في التعريف <b>صلاة الأخرس</b> — ولا أقوال فيها — و<b>صلاة المربوط على نحو خشبة</b> — ولا أفعال فيها؛ فكلتاهما صلاةٌ شرعًا.</p>
+</div>
+<ul>
+<li>الصلاة <b>عمود الدين</b>، فُرضت الخمس <b>ليلة الإسراء والمعراج بلا واسطة وحي</b>، في أشرف الأوقات والأحوال.</li>
+<li>هي <b>أفضل العبادات العملية</b>: فرضُها أفضل الفروض، ونفلُها أفضل النفل.</li>
+<li>المفروضة <b>خمسٌ في كل يومٍ وليلة</b>، معلومةٌ من الدين بالضرورة، دلَّ عليها الكتاب والسنة والإجماع.</li>
+</ul>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ﴾</span> <span class="src">[البقرة: ١١٠]</span> · <span class="hadith">«بُني الإسلام على خمس: شهادة أن لا إله إلا الله وأن محمدًا رسول الله، وإقام الصلاة…»</span> <span class="src">[متفق عليه]</span>.
+</div>
+</section>
+<section class="card" id="s2"><h3><span class="secnum">٢</span>مواقيتُ الصلوات الخمس</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«الظهر: وأول وقتها زوال الشمس، وآخره إذا صار ظلُّ كل شيءٍ مثلَه بعد ظل الزوال. والعصر: وأول وقتها الزيادة على ظل المثل، وآخره في الاختيار إلى ظل المثلين، وفي الجواز إلى غروب الشمس. والمغرب: ووقتها واحد، وهو غروب الشمس، وبمقدار ما يؤذن ويتوضأ ويستر العورة ويقيم الصلاة ويصلي خمس ركعات. والعشاء: وأول وقتها إذا غاب الشفق الأحمر، وآخره في الاختيار إلى ثلث الليل، وفي الجواز إلى طلوع الفجر الثاني. والصبح: وأول وقتها طلوع الفجر الثاني، وآخره في الاختيار إلى الإسفار، وفي الجواز إلى طلوع الشمس».</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا﴾</span> <span class="src">[النساء: ١٠٣]</span>.
+</div>
+<div class="tw"><table><tr><th>الصلاة</th><th>أول الوقت</th><th>آخره — اختيارًا</th><th>آخره — جوازًا</th></tr>
+<tr><td>الظهر</td><td>زوال الشمس</td><td colspan="2">مصير ظلِّ الشيء مثلَه سوى ظلِّ الزوال</td></tr>
+<tr><td>العصر</td><td>الزيادة على ظل المثل</td><td>ظل المثلين</td><td>غروب الشمس</td></tr>
+<tr><td>المغرب</td><td>غروب الشمس</td><td colspan="2"><b>الجديد:</b> وقتٌ واحد بقدر الأذان والطهارة والستر والإقامة وخمس ركعات · <b>القديم المعتمد:</b> إلى مغيب الشفق الأحمر</td></tr>
+<tr><td>العشاء</td><td>مغيب الشفق الأحمر</td><td>ثلث الليل</td><td>طلوع الفجر الصادق</td></tr>
+<tr><td>الصبح</td><td>طلوع الفجر الصادق (الثاني)</td><td>الإسفار (ظهور الضوء)</td><td>طلوع الشمس</td></tr>
+</table></div>
+<div class="box taarif"><span class="bl">مصطلحات</span>
+<b>الزوال:</b> ميل الشمس عن وسط السماء إلى جهة المغرب.<br>
+<b>ظل الزوال:</b> الظلُّ الباقي عند تحوُّل الشمس من جهة المشرق إلى المغرب، ولا يُحسب في المثل.<br>
+<b>الخمس ركعات في المغرب:</b> ثلاثٌ للفرض واثنتان للسنة.
+</div>
+<div class="box tanbih"><span class="bl">من المسائل التي اعتُمد فيها القديم</span>
+<p>على <b>الجديد</b> يبقى بين المغرب والعشاء فاصلٌ ليس من وقت أيٍّ منهما، و<b>المعتمد القديم</b>: يمتد وقت المغرب إلى مغيب الشفق الأحمر لقوة دليله — وهي من المسائل القليلة التي اعتُمد فيها القديم.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والوقتُ يبقى في القديمِ الأظهرِ</span><span>إلى العشاءِ بمغيبِ الأحمرِ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>للظهر <b>وقتُ فضيلة</b>: من الزوال بقدر ما يتسع للاشتغال بأسبابها (الطهارة والستر ونحوهما) وفعلها، وله أيضًا: وقت اختيار، وجوازٍ بلا كراهة، وحرمة — يُفصَّل في المطوَّلات.</p>
+</div>
+<h4 id="h1">زوالُ المانع وطروءُ المانع</h4>
+<div class="vs">
+<div class="side"><b style="color:var(--green)">زوال المانع</b>كحائضٍ طهرت، أو مجنونٍ ومغمًى عليه أفاقا، وقد بقي من الوقت <b>قدرُ تكبيرة الإحرام</b> ⟵ وجبت صلاة الوقت، و<b>التي قبلها إن كانت تُجمع معها</b>. فإن فعلها في الوقت فأداء، وإلا فقضاء.</div>
+<div class="mid">⇄</div>
+<div class="side"><b style="color:var(--red)">طروء المانع</b>كحيضٍ أو جنونٍ أو إغماءٍ طرأ بعد دخول الوقت، وقد مضى منه <b>قدرُ ما يسع الصلاة بأخفِّ ممكن</b> ⟵ وجب قضاؤها بعد زوال المانع.</div>
+</div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>• طهرت قبل المغرب بدقيقة ⟵ يجب عليها الظهر والعصر، وتقعان قضاءً بعد الغروب.<br></p>
+<p>• طهرت قبل الغروب بنصف ساعة فاغتسلت وصلَّتهما قبل الغروب ⟵ أداء.<br></p>
+<p>• دخل الظهر فأخَّرت قائلة: «سأصلي بعد نصف ساعة» فحاضت بعد مضيِّها ⟵ تقضي الظهر بعد طهرها.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما آخر وقت المغرب على المعتمد؟</div><button type="button" class="tq-o" data-ok="0">بقدر الأذان والطهارة وخمس ركعات<span class="why">هذا هو الجديد، والمعتمد هنا القديم.</span></button><button type="button" class="tq-o" data-ok="1">مغيب الشفق الأحمر<span class="why">صحيح؛ وهي من المسائل التي اعتُمد فيها القديم.</span></button><button type="button" class="tq-o" data-ok="0">ثلث الليل<span class="why">هذا آخر اختيار العشاء.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>طهرت امرأةٌ قبل غروب الشمس بقدر تكبيرة الإحرام. ماذا يجب عليها؟</div><button type="button" class="tq-o" data-ok="0">العصر فقط<span class="why">والظهر أيضًا لأنها تُجمع معها.</span></button><button type="button" class="tq-o" data-ok="1">الظهر والعصر<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا شيء؛ لأن الوقت لا يسع الصلاة<span class="why">يكفي إدراك قدر التكبيرة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>متى يخرج وقت اختيار العصر؟</div><button type="button" class="tq-o" data-ok="1">إذا صار ظلُّ الشيء مثليه<span class="why">صحيح، ويبقى الجواز إلى الغروب.</span></button><button type="button" class="tq-o" data-ok="0">بغروب الشمس<span class="why">هذا آخر وقت الجواز.</span></button><button type="button" class="tq-o" data-ok="0">إذا صار الظل مثله<span class="why">هذا آخر الظهر.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s3"><h3><span class="secnum">٣</span>فصلٌ: شروطُ وجوب الصلاة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وشرائط وجوب الصلاة ثلاثة أشياء: الإسلام، والبلوغ، والعقل، وهو حدُّ التكليف».</p>
+</div>
+<p>ترتيبًا للمعلومات: المطلوب في الصلاة أربعة: <b>شروط، وأركان، وأبعاض، وهيئات</b>.</p>
+<div class="grid">
+<div class="cell"><b>الشرط (شرط الصحة)</b>ما تتوقف عليه صحة الصلاة <b>وليس منها</b>، ويستمر من أولها إلى آخرها كالطهارة والستر والاستقبال.</div>
+<div class="cell g"><b>الركن</b>ما تتوقف عليه صحة الصلاة <b>وهو جزءٌ منها</b>، ولا يستمر فيها كلِّها كالركوع والسجود.</div>
+<div class="cell b"><b>الأبعاض</b>السنن المؤكدة التي يُجبر تركها — عمدًا أو سهوًا — بسجود السهو ندبًا. سُمِّيت أبعاضًا لقربها من الأركان (الأبعاض الحقيقية).</div>
+<div class="cell p"><b>الهيئات</b>السنن غير المؤكدة، لا تُجبر بسجود السهو.</div>
+</div>
+<p>والشروط قسمان: <b>شروط وجوب</b> — وهي المذكورة هنا — و<b>شروط صحة</b> وتأتي.</p>
+<div class="tw"><table><tr><th>الشرط</th><th>بيانه</th></tr>
+<tr><td>١. الإسلام</td><td>فلا تجب على <b>الكافر الأصلي</b> وجوبَ مطالبة، وإن عوقب على تركها في الآخرة، ولا يقضيها إذا أسلم. أما <b>المرتد</b> فيقضي ما تركه أيام ردته.</td></tr>
+<tr><td>٢. البلوغ</td><td>فلا تجب على الصبي، لكن يأمره وليُّه (أبٌ أو جدٌّ أو وصيٌّ أو قيِّم) بها <b>لسبع</b>، ويضربه ضربًا غير مبرِّح <b>لعشر</b>.</td></tr>
+<tr><td>٣. العقل</td><td>فلا تجب على المجنون والمغمى عليه والسكران غير المتعدي، ولا يقضيان إذا أفاقا. «وهو حدُّ التكليف»: أي البلوغ والعقل.</td></tr>
+<tr><td>٤. النقاء من الحيض والنفاس</td><td>زيادة على المتن — ولا تقضيها الحائض والنفساء.</td></tr>
+<tr><td>٥. بلوغ الدعوة</td><td><span class="ayah">﴿وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا﴾</span></td></tr>
+<tr><td>٦. سلامة الحواس</td><td>فلا تجب على من خُلق أعمى أصمَّ ولو كان ناطقًا.</td></tr>
+</table></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٢ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما الفرق بين الشرط والركن؟</div><button type="button" class="tq-o" data-ok="1">الشرط خارجٌ عن الصلاة مستمرٌّ فيها، والركن جزءٌ منها<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا فرق بينهما<span class="why">بينهما فرقٌ جوهري.</span></button><button type="button" class="tq-o" data-ok="0">الركن يُجبر بسجود السهو والشرط لا<span class="why">الأركان لا تُجبر بالسجود؛ هذا وصف الأبعاض.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ارتدَّ رجلٌ سنةً ثم أسلم:</div><button type="button" class="tq-o" data-ok="0">لا يقضي كالكافر الأصلي<span class="why">المرتد يقضي.</span></button><button type="button" class="tq-o" data-ok="1">يقضي صلوات أيام ردته<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يقضي نصفها<span class="why">بل يقضيها كلها.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s4"><h3><span class="secnum">٤</span>فصلٌ: الصلواتُ المسنونة والرواتب</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والصلوات المسنونات خمس: العيدان، والكسوفان، والاستسقاء. والسنن التابعة للفرائض سبع عشرة ركعة: ركعتا الفجر، وأربعٌ قبل الظهر، وركعتان بعده، وأربعٌ قبل العصر، وركعتان بعد المغرب، وثلاثٌ بعد العشاء يوتر بواحدةٍ منهن. وثلاثُ نوافل مؤكدات: صلاة الليل، وصلاة الضحى، وصلاة التراويح».</p>
+</div>
+<div class="tree"><div class="root">الصلوات المسنونة</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>ما تُسن له الجماعة</b>العيدان · الكسوفان · الاستسقاء · ويُزاد: <b>التراويح</b><br><span class="muted">وهو أفضل من القسم الآخر</span></div>
+<div class="kid"><b>ما لا تُسن له الجماعة</b>(أ) التابع للفرائض: الرواتب<br>(ب) غير التابع: كالضحى والتهجد وتحية المسجد</div>
+</div></div>
+<p class="muted">ولو صُلِّيت الرواتب جماعةً فهو مباح — وجعله بعضهم خلاف الأفضل — والصلاة صحيحة.</p>
+<h4 id="h2">الرواتب: مؤكَّدةٌ وغير مؤكدة</h4>
+<div class="vs">
+<div class="side"><b style="color:var(--green)">المؤكدة (١٠ ركعات)</b>ركعتان قبل الصبح · ركعتان قبل الظهر · ركعتان بعده · ركعتان بعد المغرب · ركعتان بعد العشاء</div>
+<div class="mid">+</div>
+<div class="side"><b style="color:var(--gold)">غير المؤكدة</b>ركعتان أخريان قبل الظهر · ركعتان بعده · أربعٌ قبل العصر · ركعتان قبل المغرب · ركعتان قبل العشاء</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ثنتانِ قبلَ الصبحِ والظهرِ كذا</span><span>وبعدَه، ومغربٍ، ثم العِشا</span></div><div class="who">الزُّبَد</div></div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>عن ابن عمر رضي الله عنهما: <span class="hadith">«صليتُ مع رسول الله ﷺ ركعتين قبل الظهر، وركعتين بعد الظهر، وركعتين بعد الجمعة، وركعتين بعد المغرب، وركعتين بعد العشاء»</span>، قال: وحدثتني حفصة: <span class="hadith">«أن النبي ﷺ كان يصلي ركعتين خفيفتين بعدما يطلع الفجر»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+<div class="box tanbih"><span class="bl">ملاحظة على عبارة المتن</span>
+<p>ظاهر قوله «وثلاثٌ بعد العشاء يوتر بواحدة منهن» أن <b>الوتر تابعٌ للعشاء</b> (فعدَّ ١٧ ركعة بركعة الوتر)، وهذا غير مسلَّم؛ فالذي عليه كثير من الشافعية أن <b>الوتر صلاةٌ مستقلة</b>، وإنما يدخل وقته بفعل العشاء.</p>
+</div>
+<h4 id="h3">وقت الرواتب</h4>
+<ul>
+<li><b>القبلية:</b> يدخل وقتها بدخول وقت الفريضة.</li>
+<li><b>البعدية:</b> يدخل وقتها بفعل الفريضة.</li>
+<li>ويخرج وقتهما <b>بخروج وقت الفريضة</b>؛ فما فُعل بعده قضاء.</li>
+</ul>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«ما من عبدٍ مسلمٍ يصلي لله تعالى كلَّ يومٍ ثنتي عشرة ركعةً تطوعًا غير الفريضة، إلا بنى الله له بيتًا في الجنة»</span> <span class="src">[رواه مسلم]</span>.
+</div>
+</section>
+<section class="card" id="s5"><h3><span class="secnum">٥</span>النوافلُ المؤكَّدة وغيرها</h3>
+<div class="grid">
+<div class="cell"><b>صلاة الليل</b>ما يُصلَّى بعد العشاء، ومنها سنة العشاء البعدية. والنفل في الليل آكد وأفضل منه في النهار.</div>
+<div class="cell g"><b>صلاة الضحى</b>أقلُّها ركعتان، وأدنى كمالها أربع، وأكثرها ثمان. وقتها من ارتفاع الشمس قدر رمح إلى الاستواء، وتأخيرها إلى <b>ربع النهار</b> أفضل.</div>
+<div class="cell b"><b>التراويح</b>عشرون ركعةً كلَّ ليلةٍ من رمضان، <b>ركعتين ركعتين</b>؛ فلو صلى أربعًا بسلامٍ لم تصح. ووقتها من فعل العشاء إلى الفجر، وتُسن لها الجماعة.</div>
+<div class="cell p"><b>الوتر</b>أقلُّه ركعة وأكثره إحدى عشرة، ووقته بين صلاة العشاء وطلوع الفجر.</div>
+</div>
+<ul>
+<li><b>تحية المسجد:</b> <span class="hadith">«إذا دخل أحدكم المسجد فلا يجلس حتى يصلي ركعتين»</span>، وتُسن في أي وقتٍ ولو وقت النهي.</li>
+<li><b>سنة الوضوء:</b> ركعتان بعده، في أي وقت ما لم يطل الفصل عرفًا.</li>
+</ul>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>كم عدد الرواتب المؤكدة؟</div><button type="button" class="tq-o" data-ok="0">سبع عشرة ركعة<span class="why">هذا مجموع ما ذكره المصنف مع غير المؤكد والوتر.</span></button><button type="button" class="tq-o" data-ok="1">عشر ركعات<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">اثنتا عشرة ركعة<span class="why">هذا عدد حديث «بنى الله له بيتًا في الجنة».</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>صلى أربع ركعاتٍ من التراويح بتسليمةٍ واحدة:</div><button type="button" class="tq-o" data-ok="0">صحت كالضحى<span class="why">التراويح يُشترط فيها السلام من كل ركعتين.</span></button><button type="button" class="tq-o" data-ok="1">لم تصح تراويح<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">صحت مع الكراهة<span class="why">لا تصح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صلى سنة الظهر القبلية بعد دخول وقت العصر:</div><button type="button" class="tq-o" data-ok="1">تقع قضاءً<span class="why">صحيح؛ يخرج وقتها بخروج وقت الفريضة.</span></button><button type="button" class="tq-o" data-ok="0">تقع أداءً<span class="why">خرج وقتها.</span></button><button type="button" class="tq-o" data-ok="0">لا تصح<span class="why">تصح قضاءً.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>ما أفضل وقتٍ لصلاة الضحى؟</div><button type="button" class="tq-o" data-ok="0">بعد طلوع الشمس مباشرة<span class="why">هذا وقت كراهة حتى ترتفع قدر رمح.</span></button><button type="button" class="tq-o" data-ok="1">عند مضيِّ ربع النهار<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">قبل الظهر بدقائق<span class="why">هذا وقت الاستواء المنهيُّ عنه.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d10"><h2>شروط صحة الصلاة، وأركانها</h2><div class="ls">الشروط الخمسة · عورة الرجل والمرأة · ترك القبلة · الأركان الثمانية عشر · مراتب النية · شروط الفاتحة والسجود والسلام</div></div>
+<section class="card" id="s6"><h3><span class="secnum">٦</span>فصلٌ: شروطُ صحة الصلاة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وشرائط الصلاة قبل الدخول فيها خمسة أشياء: طهارة الأعضاء من الحدث والنجس، وستر العورة بلباسٍ طاهر، والوقوف على مكانٍ طاهر، والعلم بدخول الوقت، واستقبال القبلة. ويجوز ترك القبلة في حالتين: في شدة الخوف، وفي النافلة في السفر على الراحلة».</p>
+</div>
+<div class="chips"><span class="chip"><i>١</i>طهارة الحدث والنجس</span><span class="chip"><i>٢</i>ستر العورة</span><span class="chip"><i>٣</i>طهارة المكان</span><span class="chip"><i>٤</i>العلم بالوقت</span><span class="chip"><i>٥</i>استقبال القبلة</span></div>
+<h4 id="h4">ستر العورة</h4>
+<div class="vs">
+<div class="side"><b>عورة الرجل في الصلاة</b>ما بين السرة والركبة.</div>
+<div class="mid">≠</div>
+<div class="side"><b>عورة المرأة الحرة في الصلاة</b>جميع بدنها إلا الوجه والكفين: فتستر شعرها وذراعيها و<b>باطن قدميها</b> — ويكفي ستر الباطن بالأرض حال القيام، فإن ظهر منه شيءٌ في السجود بطلت.</div>
+</div>
+<div class="box dabit"><span class="bl">شرط الساتر</span>
+<p>أن يكون <b>طاهرًا</b>، وأن <b>لا يصف لون البشرة</b> في مجلس التخاطب. ولا يُشترط أن يستر حجم الأعضاء؛ فتصح في الضيِّق مع <b>الكراهة للمرأة</b>، وهو <b>خلاف الأولى للرجل</b>. ومن لم يجد ساترًا صلى عاريًا ولا إعادة عليه.</p>
+</div>
+<h4 id="h5">طهارة المكان والعلم بالوقت</h4>
+<ul>
+<li>لا تصح الصلاة إذا <b>لاقت</b> النجاسةُ بعضَ ثيابه أو بدنه، أما إن <b>حاذته</b> دون ملاقاة فتصح مع الكراهة.</li>
+<li>العلم بدخول الوقت: <b>يقينًا</b> كرؤية الفجر أو الغروب، أو <b>ظنًّا باجتهاد</b> بوِردٍ من قرآن، أو مطالعةٍ، أو صنعةٍ ونحوها. فمن صلى بلا علمٍ ولا اجتهاد لم تصح صلاته ولو وافق الوقت.</li>
+</ul>
+<h4 id="h6">استقبال القبلة</h4>
+<p>بالصدر: <b>يقينًا</b> لمن يرى الكعبة، و<b>بغالب الظن</b> لمن بينه وبينها حائل.</p>
+<div class="grid">
+<div class="cell r"><b>١. شدة الخوف</b>في قتالٍ مباح، فرضًا أو نفلًا: <span class="ayah">﴿فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًا﴾</span>، قال ابن عمر: «مستقبلي القبلة أو غير مستقبليها».</div>
+<div class="cell g"><b>٢. النافلة في السفر</b>طويلًا أو قصيرًا، صوبَ مقصده — راكبًا أو <b>ماشيًا</b>؛ فقوله «على الراحلة» ليس قيدًا بل اتباعٌ للفظ الحديث: <span class="hadith">«كان ﷺ يسبِّح على راحلته حيث توجَّهت به، ويوتر عليها، غير أنه لا يصلي عليها المكتوبة»</span>.</div>
+</div>
+<div class="box tanbih"><span class="bl">المتنفِّل الماشي</span>
+<p>يجب عليه الاستقبال في <b>التحرُّم والركوع والسجود والجلوس بين السجدتين</b>، ولا يمشي إلا في القيام والاعتدال والتشهد والسلام. أما <b>الفريضة</b> — ولو منذورةً أو صلاة جنازة — فلا بد فيها من الاستقبال ولو في السفر.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ظهر شيءٌ من باطن قدم امرأةٍ في سجودها:</div><button type="button" class="tq-o" data-ok="0">لا يضر لأن القدم ليست عورة<span class="why">باطن القدم من عورة المرأة في الصلاة.</span></button><button type="button" class="tq-o" data-ok="1">بطلت صلاتها<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يُكره فقط<span class="why">بل تبطل.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>صلى رجلٌ في ثوبٍ ضيِّقٍ يُظهر حجم العورة ولا يصف لونها:</div><button type="button" class="tq-o" data-ok="1">صلاته صحيحة، وهو خلاف الأولى<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">صلاته باطلة<span class="why">الشرط ألا يصف اللون.</span></button><button type="button" class="tq-o" data-ok="0">صحيحة مكروهة كراهةً تحريمية<span class="why">الكراهة في حق المرأة، وفي حق الرجل خلاف الأولى.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>مسافرٌ ماشٍ يتنفل: في أيِّ المواضع لا يجب عليه الاستقبال؟</div><button type="button" class="tq-o" data-ok="0">عند الركوع<span class="why">يجب.</span></button><button type="button" class="tq-o" data-ok="1">في القيام والتشهد<span class="why">صحيح؛ فيمشي فيهما.</span></button><button type="button" class="tq-o" data-ok="0">عند تكبيرة الإحرام<span class="why">يجب.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s7"><h3><span class="secnum">٧</span>أركانُ الصلاة الثمانية عشر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وأركان الصلاة ثمانية عشر ركنًا: النية، والقيام مع القدرة، وتكبيرة الإحرام، وقراءة الفاتحة — وبسم الله الرحمن الرحيم آيةٌ منها —، والركوع، والطمأنينة فيه، والرفع، والطمأنينة فيه، والسجود، والطمأنينة فيه، والجلوس بين السجدتين، والطمأنينة فيه، والجلوس الأخير، والتشهد فيه، والصلاة على النبي ﷺ فيه، والتسليمة الأولى، ونية الخروج من الصلاة، وترتيب الأركان على ما ذكرناه».</p>
+</div>
+<div class="grid">
+<div class="cell"><b>قلبية</b>النية</div>
+<div class="cell g"><b>قولية (٥)</b>التكبير · الفاتحة · التشهد · الصلاة على النبي ﷺ · السلام</div>
+<div class="cell b"><b>فعلية</b>القيام · الركوع · الاعتدال · السجود · الجلوس بين السجدتين · الجلوس الأخير — والطمأنينة في الأربعة</div>
+<div class="cell p"><b>معنوية</b>الترتيب</div>
+</div>
+<div class="box faida"><span class="bl">اختلاف العدِّ</span>
+<p>عدَّها <b>النووي في المنهاج ثلاثة عشر</b> — وتبعه صاحب الزبد — بجعل الطمأنينات تابعة. ومنهم من عدَّها ١٤ (الطمأنينة ركنًا واحدًا)، و١٥، و١٧، و١٨ كالمصنف، و١٩ بزيادة الخشوع، و٢٠ بجعل المصلي ركنًا. والخلاف <b>في العدِّ لا في الحقيقة</b>.</p>
+</div>
+<h4 id="h7">١. النية — ثلاث مراتب</h4>
+<div class="tw"><table><tr><th>الصلاة</th><th>الواجب في نيتها</th><th>مثال</th></tr>
+<tr><td>الفرض</td><td>قصد الفعل + التعيين + الفرضية (ولو كان صبيًّا)</td><td>«أصلي فرض الظهر»</td></tr>
+<tr><td>النفل المقيَّد بوقتٍ أو سبب</td><td>قصد الفعل + التعيين</td><td>«سنة الظهر القبلية»، «عيد الأضحى»، «الوتر» — ولا يكفي «سنة الظهر»</td></tr>
+<tr><td>النفل المطلق</td><td>قصد الفعل فقط</td><td>«أصلي»</td></tr>
+</table></div>
+<p class="muted">وما زاد — كنية الأداء أو القضاء، أو الإضافة إلى الله، أو الاستقبال، أو عدد الركعات — مستحب. وتُقرن النية بتكبيرة الإحرام.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>أركانُها ثلاثَ عشْرَ: النيَّهْ</span><span>في الفرضِ قصدُ الفعلِ والفرضيَّهْ</span></div><div class="bayt"><span>أوجِبْ مع التعيينِ، أمَّا ذو سببْ</span><span>والوقتِ فالقصدُ وتعيينٌ وجبْ</span></div><div class="bayt"><span>كالوترِ، أمَّا مطلقٌ من نفلِها</span><span>ففيه تكفي نيةٌ لفعلِها</span></div><div class="who">الزُّبَد</div></div>
+<div class="box faida"><span class="bl">نية الإمامة والاقتداء</span>
+<p>يجب على <b>المأموم</b> نية الاقتداء أو الجماعة، ويُستحب للإمام نية الإمامة إلا في أربعة مواضع فتجب: <b>الجمعة، والمعادة، والمنذورة جماعةً، والمجموعة بالمطر</b>.</p>
+</div>
+<h4 id="h8">٢. القيام مع القدرة</h4>
+<p>ركنٌ في <b>الفرض</b> دون النفل. ويُشترط أن يعتمد على قدميه وينصب فقار ظهره.</p>
+<div class="steps">
+<div class="step"><b>القادر</b>قائمًا</div><span class="step-arrow">⟵</span>
+<div class="step"><b>عجز عن القيام</b>قاعدًا كيف شاء، والافتراش أفضل</div><span class="step-arrow">⟵</span>
+<div class="step"><b>عجز عن القعود</b>على جنبه، والأيمن أفضل</div>
+</div>
+<h4 id="h9">٣. تكبيرة الإحرام</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«مفتاح الصلاة الطُّهور، وتحريمها التكبير، وتحليلها التسليم»</span> <span class="src">[رواه أبو داود والترمذي]</span>.
+</div>
+<ul>
+<li>لفظها: <b>«الله أكبر»</b> — فلا يجزئ «الرحمن أكبر» ولا «الله أعظم».</li>
+<li>بالترتيب؛ فلا يقدِّم «أكبر»، وفي حال القيام في الفرض، وأن <b>يُسمع نفسه</b> (وهذا في كل أذكار الصلاة الواجبة).</li>
+<li>وأوصل بعضهم شروطها إلى عشرين شرطًا.</li>
+</ul>
+<h4 id="h10">٤. قراءة الفاتحة</h4>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«لا صلاة لمن لم يقرأ بأم القرآن»</span> <span class="src">[متفق عليه]</span> — في كل ركعة، لكل مصلٍّ: إمامٍ ومأمومٍ ومنفرد، في السرية والجهرية.
+</div>
+<p>ولا تسقط إلا عن <b>المسبوق</b>: من لم يدرك مع الإمام زمنًا يسع الفاتحة؛ فتسقط كلُّها أو ما بقي منها.</p>
+<div class="box dabit"><span class="bl">شروط الفاتحة</span>
+<b>الترتيب</b> · <b>الموالاة</b> بين كلماتها · مراعاة <b>حروفها</b> (فإن أسقط حرفًا أعاد الكلمة) · مراعاة <b>تشديداتها الأربع عشرة</b> · قراءة <b>البسملة</b> فإنها آيةٌ منها · ألا <b>يلحن لحنًا يغيِّر المعنى</b> (كـ«أنعمتِ» بالكسر): فإن تعمَّد عالمًا بطلت صلاته، وإن جهل أو نسي أعاد الكلمة.
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والحمدُ — لا في ركعةٍ لمن سبقْ —</span><span>ببسمِ، والحروفِ، والشدِّ نطقْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box faida"><span class="bl">من مُلَح العلم</span>
+<p>حروف الفاتحة ١٥٥ حرفًا بقراءة «مَلِك» و١٥٦ بـ«مالك»، وكلماتها ٢٩ كلمة، وتشتمل على جميع حروف العربية إلا سبعة: <b>ث ج خ ز ش ظ ف</b>.</p>
+</div>
+<h4 id="h11">٥–١٢. الركوع والاعتدال والسجود والجلوس — مع الطمأنينة</h4>
+<div class="tw"><table><tr><th>الركن</th><th>أقلُّه / شرطه</th></tr>
+<tr><td>الركوع</td><td>أن ينحني — بلا انخناس — قدرَ بلوغ راحتيه ركبتيه يقينًا. والأكمل: تسوية الظهر والعنق، وتفريق الأصابع، ومجافاة المرفقين.</td></tr>
+<tr><td>الاعتدال (الرفع)</td><td>أن يعود إلى ما كان عليه قبل الركوع من قيامٍ أو قعود.</td></tr>
+<tr><td>السجود (مرتين)</td><td>وضع الأعضاء السبعة: الجبهة، واليدين، والركبتين، والقدمين.</td></tr>
+<tr><td>الجلوس بين السجدتين</td><td>جلوسٌ مطمئن لا يطوِّله فوق الذكر المشروع.</td></tr>
+<tr><td>الطمأنينة (في الأربعة)</td><td>أن تستقر أعضاؤه بحيث <b>ينفصل هويُّه عن رفعه</b>.</td></tr>
+</table></div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والرجلُ الراكعُ جافى مرفقَهْ</span><span>كما يُسوِّي ظهرَه وعنقَهْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box dabit"><span class="bl">شروط السجود</span>
+<b>١. كشف بعض الجبهة</b> — بشرتها أو شعرها النابت فيها —؛ فلا يكفي على العمامة، ولا على الشعر النازل من الرأس، ولا على الجبين.<br>
+<b>٢.</b> ألا يسجد على شيءٍ <b>محمولٍ له يتحرك بحركته</b>.<br>
+<b>٣. التحامل:</b> بحيث لو كان تحته قطنٌ لانكبس وظهر أثره.<br>
+<b>٤. التنكيس:</b> ارتفاع أسافله على أعاليه.
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والسابعُ السجودُ مرتينِ معْ</span><span>شيءٍ من الجبهةِ مكشوفًا يضعْ</span></div><div class="who">الزُّبَد</div></div>
+<div class="box tanbih"><span class="bl">الركنان القصيران</span>
+<p>الاعتدال والجلوس بين السجدتين <b>ركنان قصيران</b> على المعتمد: فإن أطال الاعتدال فوق ذكره بقدر الفاتحة، أو الجلوس بقدر أقل التشهد — عامدًا عالمًا — بطلت صلاته. واختار كثيرٌ من الشافعية أنهما طويلان لا يضرُّ تطويلهما.</p>
+</div>
+<h4 id="h12">١٣–١٦. الجلوس الأخير، والتشهد، والصلاة على النبي ﷺ، والتسليمة الأولى</h4>
+<div class="vs">
+<div class="side"><b>أقل التشهد</b>التحيات لله، سلامٌ عليك أيها النبي ورحمة الله وبركاته، سلامٌ علينا وعلى عباد الله الصالحين، أشهد أن لا إله إلا الله وأن محمدًا رسول الله.</div>
+<div class="mid">⟵</div>
+<div class="side"><b>أكمله</b>التحيات المباركات الصلوات الطيبات لله، السلام عليك أيها النبي ورحمة الله وبركاته، السلام علينا وعلى عباد الله الصالحين، أشهد أن لا إله إلا الله، وأشهد أن محمدًا رسول الله.</div>
+</div>
+<div class="vs">
+<div class="side"><b>أقل الصلاة على النبي ﷺ</b>اللهم صلِّ على محمد.</div>
+<div class="mid">⟵</div>
+<div class="side"><b>أكملها</b>اللهم صلِّ على محمدٍ عبدك ورسولك النبي الأمي، وعلى آل محمدٍ وأزواجه وذريته، كما صليت على إبراهيم وآل إبراهيم، وبارك على محمدٍ النبي الأمي… في العالمين إنك حميدٌ مجيد.</div>
+</div>
+<p><b>أقل السلام:</b> «السلام عليكم» — بالتعريف (بخلاف التشهد لورود التنكير فيه)، وبالخطاب، وبالجمع؛ فلا يصح «سلامٌ عليكم» ولا «السلام عليهم» ولا «عليك».</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>عرِّفْ، وخاطِبْ، وصِلْ، واجمعْ، ووالِ، وكنْ</span><span>مستقبلًا، ثم لا تقصِدْ به الخبرا</span></div><div class="bayt"><span>واجلسْ، وأسمِعْ به نفسًا، فإن كمُلتْ</span><span>تلك الشروطُ وتمَّتْ كان معتبرا</span></div><div class="who">ناظمٌ في شروط السلام العشرة</div></div>
+<h4 id="h13">١٧–١٨. نية الخروج، والترتيب</h4>
+<div class="box tanbih"><span class="bl">المتن على خلاف المعتمد</span>
+<p>عدُّ <b>نية الخروج</b> ركنًا قولٌ ضعيف، و<b>المعتمد أنها مستحبة</b>.</p>
+</div>
+<p><b>الترتيب</b> بين الأركان كما ذُكرت، مع أن بعضها يقارن بعضًا: النية مع التكبير، والقيام مع الفاتحة، والجلوس الأخير مع التشهد والصلاة على النبي ﷺ والسلام.</p>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٥ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ماذا يجب في نية صلاة الوتر؟</div><button type="button" class="tq-o" data-ok="0">قصد الفعل فقط<span class="why">هذا في النفل المطلق.</span></button><button type="button" class="tq-o" data-ok="1">قصد الفعل والتعيين<span class="why">صحيح؛ لأنه نفلٌ مقيَّد.</span></button><button type="button" class="tq-o" data-ok="0">قصد الفعل والتعيين والفرضية<span class="why">الفرضية في الفرض فقط.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>قال المصلي في التحرُّم: «الله الأكبر»:</div><button type="button" class="tq-o" data-ok="0">لا يصح؛ لتغيُّر اللفظ<span class="why">زيادة «ال» لا تمنع الاسم عند الشافعية.</span></button><button type="button" class="tq-o" data-ok="1">يصح، والأَولى «الله أكبر»<span class="why">صحيح؛ لأنه لا يغيِّر المعنى بل يزيده مبالغة.</span></button><button type="button" class="tq-o" data-ok="0">يصح مع وجوب سجود السهو<span class="why">لا سهو هنا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>سجد على شعرٍ نازلٍ من رأسه غطَّى جبهته كلها:</div><button type="button" class="tq-o" data-ok="0">صح سجوده<span class="why">لا بد من كشف بعض الجبهة.</span></button><button type="button" class="tq-o" data-ok="1">لم يصح سجوده<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">صح مع الكراهة<span class="why">بل لم يصح.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>قال في آخر صلاته: «سلامٌ عليكم»:</div><button type="button" class="tq-o" data-ok="0">يجزئ كما في التشهد<span class="why">التنكير ورد في التشهد لا في السلام.</span></button><button type="button" class="tq-o" data-ok="1">لا يجزئ؛ لا بد من التعريف<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يجزئ مع الكراهة<span class="why">لا يجزئ.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٥</span>ما حكم نية الخروج من الصلاة على المعتمد؟</div><button type="button" class="tq-o" data-ok="0">ركن كما في المتن<span class="why">هذا قولٌ ضعيف.</span></button><button type="button" class="tq-o" data-ok="1">مستحبة<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">واجبة غير ركن<span class="why">بل مستحبة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d11"><h2>سنن الصلاة: الأبعاض والهيئات، ومخالفة المرأة للرجل، والمبطلات</h2><div class="ls">الأذان والإقامة · الأبعاض · الهيئات الخمس عشرة · الجهر والإسرار · فروق المرأة · المبطلات الأحد عشر · أعداد الصلوات</div></div>
+<section class="card" id="s8"><h3><span class="secnum">٨</span>فصلٌ: السننُ قبل الصلاة — الأذان والإقامة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وسننها قبل الدخول فيها شيئان: الأذان، والإقامة».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الأذان لغةً:</b> الإعلام. <b>وشرعًا:</b> ذكرٌ مخصوص شُرع للإعلام بدخول وقت الصلاة المكتوبة.<br>
+<b>الإقامة لغةً:</b> مصدر أقام. <b>وشرعًا:</b> ذكرٌ مخصوص شُرع لاستنهاض الحاضرين إلى الصلاة.
+</div>
+<p><b>حكمهما:</b> <b>سنة كفاية</b> للجماعة، و<b>سنة عين</b> للمنفرد.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>أذانٌ، وتشميتٌ، وفعلٌ بميِّتٍ</span><span>إذا كان مندوبًا، وللأكلِ بسمِلا</span></div><div class="bayt"><span>وأضحيةٌ من أهلِ بيتٍ تعدَّدوا</span><span>وبدءُ سلامٍ، والإقامةُ فاعقِلا</span></div><div class="who">ناظمٌ في سنن الكفاية</div></div>
+<div class="vs">
+<div class="side"><b>شروط الأذان والإقامة</b>١. الترتيب على النظام المألوف<br>٢. الموالاة بلا سكوتٍ طويل ولا كلامٍ أجنبي<br>٣. الجهر بحيث يُسمع بعض الجماعة<br>٤. أن يكون من شخصٍ واحد — فلا يُبنى على أذان غيره<br>٥. دخول الوقت إلا في أذان الصبح<br>٦. أن يكون بالعربية</div>
+<div class="mid">+</div>
+<div class="side"><b>شروط المؤذن</b>١. الإسلام<br>٢. التمييز<br>٣. الذكورة<br>٤. معرفة الأوقات إن كان راتبًا</div>
+</div>
+</section>
+<section class="card" id="s9"><h3><span class="secnum">٩</span>الأبعاضُ: السننُ المجبورة بسجود السهو</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وسننها بعد الدخول فيها شيئان: التشهد الأول، والقنوت في الصبح، وفي الوتر في النصف الثاني من شهر رمضان».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>القنوت لغةً:</b> الدعاء. <b>وشرعًا:</b> ذكرٌ مخصوص مشتمل على دعاءٍ وثناء، كقوله: «يا غفور اغفر لي».
+</div>
+<div class="grid">
+<div class="cell"><b>التشهد الأول</b>وقعوده، والصلاة على النبي ﷺ فيه. وأما الصلاة على الآل فيه: لا تُسن عند جماعة، واختار بعضهم سنيتها كما في «التحفة».</div>
+<div class="cell g"><b>القنوت</b>في <b>اعتدال الركعة الثانية من الصبح</b>، وفي <b>الوتر في النصف الأخير من رمضان</b>، والقيام له.</div>
+<div class="cell b"><b>توابع القنوت</b>الصلاة والسلام على النبي ﷺ بعده، وعلى الآل والصحب، والقيام لذلك كله. والصلاة على الآل في التشهد الأخير.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>أفضله ما علَّمه ﷺ للحسن بن علي رضي الله عنهما: <span class="hadith">«اللهم اهدني فيمن هديت، وعافني فيمن عافيت، وتولَّني فيمن توليت، وبارك لي فيما أعطيت، وقني شرَّ ما قضيت…»</span>، والإمام يأتي بلفظ الجمع: «اللهم اهدنا…». ويُسن رفع اليدين فيه.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما حكم الأذان في حق المنفرد؟</div><button type="button" class="tq-o" data-ok="0">سنة كفاية<span class="why">هذا في حق الجماعة.</span></button><button type="button" class="tq-o" data-ok="1">سنة عين<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">واجب<span class="why">بل سنة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>أين محلُّ القنوت في صلاة الصبح؟</div><button type="button" class="tq-o" data-ok="1">اعتدال الركعة الثانية<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">قبل الركوع في الركعة الأولى<span class="why">ليس هذا محله عند الشافعية.</span></button><button type="button" class="tq-o" data-ok="0">بعد التشهد<span class="why">لا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أذَّن رجلٌ نصف الأذان ثم أصابه عارض، فأكمله آخر:</div><button type="button" class="tq-o" data-ok="0">يصح البناء<span class="why">يُشترط أن يكون من شخصٍ واحد.</span></button><button type="button" class="tq-o" data-ok="1">لا يصح؛ يستأنف الثاني الأذان من أوله<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يصح إن كان قريبًا<span class="why">لا يصح مطلقًا.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s10"><h3><span class="secnum">١٠</span>الهيئاتُ الخمس عشرة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وهيئاتها خمس عشرة خصلة: رفع اليدين عند تكبيرة الإحرام، وعند الركوع، والرفع منه، ووضع اليمين على الشمال، والتوجه، والاستعاذة، والجهر في موضعه، والإسرار في موضعه، والتأمين، وقراءة السورة بعد الفاتحة، والتكبيرات عند الخفض والرفع، وقول: سمع الله لمن حمده ربنا لك الحمد، والتسبيح في الركوع والسجود، ووضع اليدين على الفخذين في الجلوس يبسط اليسرى ويقبض اليمنى إلا المسبِّحة فإنه يشير بها متشهدًا، والافتراش في جميع الجلسات، والتورك في الجلسة الأخيرة، والتسليمة الثانية».</p>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>الهيئات كثيرةٌ جدًّا، ذكر المصنف أشهرها؛ قال ابن حبان في «صحيحه»: إن السنن في صلاةٍ رباعية تبلغ <b>ستمائة سنة</b>.</p>
+</div>
+<div class="tw"><table><tr><th>الهيئة</th><th>تفصيلها</th></tr>
+<tr><td>رفع اليدين</td><td>عند التحرُّم والركوع والرفع منه، و<b>موضعٌ رابع</b>: القيام من التشهد الأول. حذوَ منكبيه بحيث تحاذي أطرافُ أصابعه أعلى أذنيه، وباطن الكفين للقبلة، مكشوفتين، ويبدأ الرفع مع ابتداء التكبير.</td></tr>
+<tr><td>وضع اليمين على الشمال</td><td>تحت الصدر وفوق السرة.</td></tr>
+<tr><td>التوجُّه (الاستفتاح)</td><td>في كل صلاةٍ إلا الجنازة، والمسبوق إن أدرك الإمام في غير القيام لا يأتي به. وأحسنه: «وجَّهتُ وجهي للذي فطر السماوات والأرض حنيفًا وما أنا من المشركين، إن صلاتي ونسكي ومحياي ومماتي لله رب العالمين، لا شريك له وبذلك أُمرت وأنا من المسلمين».</td></tr>
+<tr><td>الاستعاذة</td><td>«أعوذ بالله من الشيطان الرجيم» بعد الاستفتاح.</td></tr>
+<tr><td>الجهر والإسرار</td><td>انظر الجدول بعده.</td></tr>
+<tr><td>التأمين</td><td>للإمام والمأموم والمنفرد، ويقارن تأمينُ المأموم تأمينَ الإمام. و«آمين» اسم فعل بمعنى: استجب.</td></tr>
+<tr><td>قراءة السورة</td><td>في الثنائية، وفي الأوليين من غيرها؛ لا في الجنازة، ولا للمأموم إذا سمع قراءة إمامه. وأصل السنة يحصل ببعض آية، والأكمل سورةٌ كاملة.</td></tr>
+<tr><td>تكبيرات الانتقال</td><td>يمدُّها من ابتداء الانتقال إلى انتهائه — وقيَّده ابن حجر بألا يزيد على سبع ألفات (١٤ حركة). ويُكبِّر لسجود التلاوة هويًّا ورفعًا.</td></tr>
+<tr><td>التسميع والتحميد</td><td>«سمع الله لمن حمده» عند الرفع — <b>حتى للمأموم</b>، وهو من مفردات الشافعية — ثم إذا انتصب: «ربنا لك الحمد، ملء السماوات وملء الأرض وملء ما شئت من شيءٍ بعد».</td></tr>
+<tr><td>التسبيح</td><td>«سبحان ربي العظيم وبحمده» ثلاثًا في الركوع، و«سبحان ربي الأعلى وبحمده» ثلاثًا في السجود.</td></tr>
+<tr><td>وضع اليدين في الجلوس</td><td>يبسط اليسرى ويقبض اليمنى إلا المسبِّحة، فيشير بها ويرفعها مع إمالةٍ يسيرة عند «إلا الله».</td></tr>
+<tr><td>الافتراش</td><td>في جميع الجلسات: يجلس على كعب يسراه، وينصب يمناه موجِّهًا أصابعها للقبلة.</td></tr>
+<tr><td>التورُّك</td><td>في كل جلوسٍ <b>بعده سلام</b>: يُخرج يسراه من جهة يمينه ويُلصق وركه بالأرض — فالمسبوق لا يتورَّك.</td></tr>
+<tr><td>التسليمة الثانية</td><td>والالتفات في التسليمتين حتى يُرى خدُّه، و«السلام عليكم» ركن، وما زاد مستحب: «… ورحمة الله».</td></tr>
+</table></div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وعند «إلا اللهُ» فالمهلِّلَهْ</span><span>ارفعْ لتوحيدِ الذي صلَّيتَ لهْ</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h14">الجهر والإسرار</h4>
+<div class="vs">
+<div class="side"><b>يُسن الجهر في</b>الصبح · أوليي المغرب والعشاء · الجمعة · العيدين · التراويح · وتر رمضان · خسوف القمر · ركعتي الطواف ليلًا.</div>
+<div class="mid">≠</div>
+<div class="side"><b>ويُسر في</b>ما سوى ذلك.</div>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>العبرة في <b>القضاء</b> بوقت القضاء: فمن قضى الظهر ليلًا جهر، ومن قضى العشاء نهارًا أسرَّ.<br><b>ضابط الجهر:</b> أن يُسمع من بقربه. <b>والإسرار:</b> أن يُسمع نفسه فقط.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>هل يقول المأموم «سمع الله لمن حمده» عند الشافعية؟</div><button type="button" class="tq-o" data-ok="1">نعم، ثم «ربنا لك الحمد»<span class="why">صحيح؛ وهو من مفردات المذهب.</span></button><button type="button" class="tq-o" data-ok="0">لا، يقول «ربنا لك الحمد» فقط<span class="why">هذا قول غير الشافعية.</span></button><button type="button" class="tq-o" data-ok="0">يقولها الإمام فقط<span class="why">بل يُسن للجميع.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>مسبوقٌ أدرك الإمام في الركعة الأخيرة، فجلس معه للتشهد الأخير. كيف يجلس؟</div><button type="button" class="tq-o" data-ok="0">متورِّكًا<span class="why">التورك في جلوسٍ بعده سلام، والمسبوق سيقوم.</span></button><button type="button" class="tq-o" data-ok="1">مفترشًا<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">كيف شاء<span class="why">السنة الافتراش.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>قضى صلاة الظهر بعد المغرب:</div><button type="button" class="tq-o" data-ok="0">يُسر لأنها سرية<span class="why">العبرة بوقت القضاء.</span></button><button type="button" class="tq-o" data-ok="1">يجهر<span class="why">صحيح؛ لأنه قضاها ليلًا.</span></button><button type="button" class="tq-o" data-ok="0">يتخير<span class="why">بل السنة الجهر.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s11"><h3><span class="secnum">١١</span>فصلٌ: فيما تخالف فيه المرأةُ الرجلَ</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والمرأة تخالف الرجل في خمسة أشياء: فالرجل يجافي مرفقيه عن جنبيه، ويُقِلُّ بطنه عن فخذيه في الركوع والسجود، ويجهر في موضع الجهر، وإذا نابه شيءٌ في الصلاة سبَّح، وعورة الرجل ما بين سرته وركبته. والمرأة تضم بعضها إلى بعض، وتخفض صوتها بحضرة الرجال الأجانب، وإذا نابها شيءٌ في الصلاة صفَّقت، وجميع بدن الحرة عورةٌ إلا وجهها وكفيها، والأمة كالرجل».</p>
+</div>
+<div class="tw"><table><tr><th>المسألة</th><th>الرجل</th><th>المرأة</th></tr>
+<tr><td>الهيئة</td><td>يجافي مرفقيه عن جنبيه، ويرفع بطنه عن فخذيه</td><td>تضمُّ بعضها إلى بعض؛ لأنه أستر لها</td></tr>
+<tr><td>الصوت</td><td>يجهر في موضع الجهر</td><td>تخفض صوتها بحضرة أجنبيٍّ ولو واحدًا</td></tr>
+<tr><td>التنبيه</td><td>يسبِّح: «سبحان الله» بقصد الذكر، أو الذكر والإعلام</td><td>تصفِّق: ببطن كفٍّ على <b>ظهر</b> الأخرى، لا بطنًا لبطن</td></tr>
+<tr><td>العورة</td><td>ما بين السرة والركبة (والأمة كالرجل)</td><td>جميع بدن الحرة إلا الوجه والكفين</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>من سبَّح <b>بقصد الإعلام فقط</b> أو بلا قصدٍ بطلت صلاته. ولو صفَّق الرجل أو سبَّحت المرأة جاز مع مخالفة السنة.</p>
+</div>
+</section>
+<section class="card" id="s12"><h3><span class="secnum">١٢</span>مبطلاتُ الصلاة الأحد عشر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والذي يُبطل الصلاة أحد عشر شيئًا: الكلام العمد، والعمل الكثير، والحدث، وحدوث النجاسة، وانكشاف العورة، وتغيير النية، واستدبار القبلة، والأكل، والشرب، والقهقهة، والردة».</p>
+</div>
+<div class="grid">
+<div class="cell r"><b><span class="n">١</span>الكلام العمد</b>حرفان ولو غير مفهمين، أو حرفٌ مفهم (كـ«قِ»). أما الناسي: فلا يضرُّ اليسير — ست كلماتٍ عرفيةٍ فأقل — ويبطلها الكثير.</div>
+<div class="cell r"><b><span class="n">٢</span>العمل الكثير</b>بخمسة قيود — انظر الضابط.</div>
+<div class="cell r"><b><span class="n">٣</span>الحدث</b>أصغرَ أو أكبر.</div>
+<div class="cell r"><b><span class="n">٤</span>حدوث النجاسة</b>إلا يابسةً ألقاها حالًا بلا حمل، كأن نفض ثوبه.</div>
+<div class="cell r"><b><span class="n">٥</span>انكشاف العورة</b>إلا إن كشفتها ريحٌ فسترها حالًا.</div>
+<div class="cell r"><b><span class="n">٦</span>تغيير النية</b>كالعزم على قطعها، أو تعليق الخروج بشيء: «إن رنَّ الهاتف خرجت».</div>
+<div class="cell r"><b><span class="n">٧</span>استدبار القبلة</b>بل يكفي التحوُّل بالصدر عنها.</div>
+<div class="cell r"><b><span class="n">٨–٩</span>الأُكل والشرب</b>بضم الهمزة: المأكول عمدًا؛ لأن الفعل داخلٌ في العمل الكثير.</div>
+<div class="cell r"><b><span class="n">١٠</span>القهقهة</b>الضحك بصوتٍ إذا ظهر منه حرفان أو حرفٌ مفهم.</div>
+<div class="cell r"><b><span class="n">١١</span>الردة</b>قطع الإسلام باعتقادٍ أو قولٍ أو فعل.</div>
+</div>
+<div class="box dabit"><span class="bl">العمل المبطل — خمسة قيود</span>
+<b>١. كثير</b> عرفًا، كثلاث خطوات — لا خطوةٌ ولا خطوتان.<br>
+<b>٢. متوالٍ</b> بحيث لا يُعدُّ الثاني منقطعًا عن الأول.<br>
+<b>٣. بعضوٍ ثقيل</b> كاليد والرأس والرجل؛ لا خفيف كالأصابع والشفة والجفن ولو توالى.<br>
+<b>٤. لغير حاجة:</b> فمن به جربٌ يحكُّ لا تبطل صلاته.<br>
+<b>٥. لا بقصد اللعب:</b> فإن قصده بطلت مطلقًا ولو قلَّ.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>تنحنح المصلي فظهر منه حرفان لغير عذر:</div><button type="button" class="tq-o" data-ok="1">بطلت صلاته<span class="why">صحيح؛ لأنه كلامٌ عمد بحرفين.</span></button><button type="button" class="tq-o" data-ok="0">لا تبطل؛ التنحنح ليس كلامًا<span class="why">يبطل إن ظهر حرفان بلا عذر.</span></button><button type="button" class="tq-o" data-ok="0">تُكره فقط<span class="why">بل تبطل.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>حرَّك أصابعه في السبحة عشر مرات متتالية:</div><button type="button" class="tq-o" data-ok="0">بطلت؛ لأنه عملٌ كثير<span class="why">الأصابع عضوٌ خفيف.</span></button><button type="button" class="tq-o" data-ok="1">لا تبطل<span class="why">صحيح؛ لأن الحركة بعضوٍ خفيف.</span></button><button type="button" class="tq-o" data-ok="0">بطلت إن كان عمدًا<span class="why">لا تبطل بالخفيف ولو تعمَّد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>تكلم ناسيًا بثلاث كلمات:</div><button type="button" class="tq-o" data-ok="1">لا تبطل صلاته<span class="why">صحيح؛ لأنه يسيرٌ دون ست كلمات.</span></button><button type="button" class="tq-o" data-ok="0">بطلت<span class="why">الناسي يُعذر في اليسير.</span></button><button type="button" class="tq-o" data-ok="0">يجب عليه سجود السهو وتبطل<span class="why">لا تبطل.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>سقطت على كتفه ورقةٌ يابسة نجسة فنفضها فورًا:</div><button type="button" class="tq-o" data-ok="1">لا تبطل صلاته<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">بطلت لحدوث النجاسة<span class="why">يُعفى إن ألقاها حالًا بلا حمل.</span></button><button type="button" class="tq-o" data-ok="0">بطلت لأنه عملٌ في الصلاة<span class="why">النفض يسير.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s13"><h3><span class="secnum">١٣</span>فصلٌ: أعدادُ الفرائض وأركانها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وركعات الفرائض سبع عشرة ركعة: فيها أربعٌ وثلاثون سجدة، وأربعٌ وتسعون تكبيرة، وتسعُ تشهدات، وعشرُ تسليمات، ومائةٌ وثلاثٌ وخمسون تسبيحة. وجملة الأركان في الصلاة مائةٌ وستةٌ وعشرون ركنًا: في الصبح ثلاثون ركنًا، وفي المغرب اثنان وأربعون ركنًا، وفي الرباعية أربعةٌ وخمسون ركنًا».</p>
+</div>
+<div class="grid">
+<div class="cell"><b>١٧</b>ركعة</div>
+<div class="cell"><b>٣٤</b>سجدة</div>
+<div class="cell"><b>٩٤</b>تكبيرة</div>
+<div class="cell"><b>٩</b>تشهدات</div>
+<div class="cell"><b>١٠</b>تسليمات</div>
+<div class="cell"><b>١٥٣</b>تسبيحة</div>
+<div class="cell g"><b>١٢٦ ركنًا</b>الصبح ٣٠ · المغرب ٤٢ · الرباعية ٥٤</div>
+</div>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ومن عجز عن القيام في الفريضة صلى جالسًا، ومن عجز عن الجلوس صلى مضطجعًا».</p>
+</div>
+<p>جالسًا كيف شاء والافتراش أفضل، ومضطجعًا والأيمن أفضل. وقيد «في الفريضة» يُخرج النافلة؛ لأن القيام ليس ركنًا فيها.</p>
+</section>
+<div class="lesson" id="d12"><h2>سجود السهو، وأوقات النهي، وأول صلاة الجماعة</h2><div class="ls">مراتب العاجز · المتروكات الثلاثة · حالات ترك الركن · أسباب السهو · الأوقات الخمسة · حكم الجماعة · نية الاقتداء · من تصح إمامته</div></div>
+<section class="card" id="s14"><h3><span class="secnum">١٤</span>مراتبُ صلاة العاجز (من التشجير)</h3>
+<div class="steps">
+<div class="step"><b>١</b>القيام — ولو معتمدًا على عصًا أو جدار</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>القعود كيف شاء — والافتراش أفضل</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>الاضطجاع على جنبه مستقبلًا بمقدَّمه — والأيمن أفضل</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>الاستلقاء على ظهره وأخمصاه للقبلة، ويرفع رأسه قليلًا</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b>الإيماء بالرأس ثم بالطَّرف، ثم يُجري الأفعال على قلبه</div>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>لا تسقط الصلاة <b>ما دام العقل ثابتًا</b>.</p>
+</div>
+</section>
+<section class="card" id="s15"><h3><span class="secnum">١٥</span>فصلٌ: المتروكاتُ وسجودُ السهو</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«والمتروك من الصلاة ثلاثة أشياء: فرضٌ، وسنةٌ، وهيئة. فالفرض لا ينوب عنه سجود السهو، بل إن ذكره والزمان قريبٌ أتى به وبنى عليه وسجد للسهو. والسنة لا يعود إليها بعد التلبُّس بالفرض، لكنه يسجد للسهو عنها. والهيئة لا يعود إليها بعد تركها، ولا يسجد للسهو عنها. وإذا شكَّ في عدد ما أتى به من الركعات بنى على اليقين — وهو الأقل — وسجد للسهو. وسجود السهو سنة، ومحلُّه قبل السلام».</p>
+</div>
+<div class="tw"><table><tr><th>المتروك</th><th>المراد به</th><th>هل يعود إليه؟</th><th>هل يسجد للسهو؟</th></tr>
+<tr><td>الفرض</td><td>الركن</td><td>لا بد من الإتيان به — لا يجبره السجود</td><td>نعم (مع التدارك)</td></tr>
+<tr><td>السنة</td><td>الأبعاض</td><td>لا يعود بعد التلبُّس بالفرض، ويعود قبله</td><td>نعم</td></tr>
+<tr><td>الهيئة</td><td>السنن غير المؤكدة</td><td>لا يعود</td><td>لا</td></tr>
+</table></div>
+<h4 id="h15">ترك الركن</h4>
+<p><b>عمدًا:</b> تبطل الصلاة. <b>سهوًا:</b> إن كان المتروك <b>النية أو التكبيرة</b> لم تنعقد أصلًا، وإن كان غيرهما فله أربع حالات:</p>
+<div class="tw"><table><tr><th>متى تذكَّر؟</th><th>الحكم</th></tr>
+<tr><td>١. قبل الوصول إلى مثله</td><td>يعود إليه فورًا ويأتي به، ثم يكمل على النظام — كمن تذكَّر الفاتحة في الركوع.</td></tr>
+<tr><td>٢. بعد الوصول إلى مثله في الركعة التالية</td><td>تُلغى الركعة الناقصة، وتقوم الثانية مقامها، ويأتي بركعةٍ آخر صلاته.</td></tr>
+<tr><td>٣. بعد السلام والزمن قريب عرفًا</td><td>يأتي بالمتروك وما بعده، ويكمل ويسجد للسهو — وهي صورة المتن.</td></tr>
+<tr><td>٤. بعد السلام والزمن بعيد</td><td>يعيد الصلاة — مفهوم قوله «والزمان قريب».</td></tr>
+</table></div>
+<h4 id="h16">ترك البعض والهيئة</h4>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>قام ناسيًا التشهد الأول: إن تذكَّر <b>قبل أن ينتصب</b> عاد إليه، وإن تذكَّر <b>بعد الانتصاب قائمًا</b> لم يعد، ويسجد للسهو استحبابًا.<br></p>
+<p>ترك الاستفتاح أو التعوذ أو الدعاء قبل السلام ⟵ لا يعود إليه، ولا يسجد.</p>
+</div>
+<h4 id="h17">أسباب سجود السهو</h4>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>ترك بعضٍ</b>من الأبعاض، عمدًا أو سهوًا.</div>
+<div class="cell"><b><span class="n">٢</span>فعلُ ما يبطل عمدُه سهوًا</b>ككلامٍ يسيرٍ ناسيًا، أو زيادة ركنٍ فعليٍّ سهوًا. أما ما لا يبطل عمدُه ولا سهوُه — كالالتفات والخطوة — فلا سجود له.</div>
+<div class="cell"><b><span class="n">٣</span>نقل ركنٍ قوليٍّ</b>إلى غير موضعه، كقراءة الفاتحة في التشهد أو التشهد في القيام.</div>
+<div class="cell"><b><span class="n">٤</span>الشكُّ في عدد الركعات</b>يبني على الأقل ويسجد؛ لأنه أتى بفعلٍ مع احتمال زيادته.</div>
+</div>
+<div class="box dabit"><span class="bl">حكمه وموضعه</span>
+<b>حكمه:</b> سنة، إلا على <b>المأموم إذا سجد إمامه</b> فيجب عليه متابعته.<br>
+<b>موضعه:</b> قبل السلام <b>مطلقًا</b> — بعد التشهد والصلاة على النبي ﷺ — وهو سجدتان كسجود الصلاة.<br>
+<b>فواته:</b> إن سلَّم عامدًا، أو ناسيًا وطال الفصل.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>شكَّ: أصلى ثلاثًا أم أربعًا؟</div><button type="button" class="tq-o" data-ok="0">يبني على الأكثر ويسجد<span class="why">يبني على اليقين وهو الأقل.</span></button><button type="button" class="tq-o" data-ok="1">يجعلها ثلاثًا، ويأتي بركعة، ويسجد للسهو<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يعيد الصلاة<span class="why">لا يعيد، بل يبني على اليقين.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>تذكَّر في قيام الركعة الثانية أنه لم يقرأ الفاتحة في الأولى:</div><button type="button" class="tq-o" data-ok="0">يعود إلى الأولى ليقرأ<span class="why">وصل إلى مثله فلا يعود.</span></button><button type="button" class="tq-o" data-ok="1">تُلغى الأولى وتصير هذه أولاه، ويأتي بركعةٍ آخر صلاته<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يسجد للسهو فقط<span class="why">الركن لا يجبره السجود.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ترك دعاء الاستفتاح ناسيًا:</div><button type="button" class="tq-o" data-ok="1">لا يعود إليه ولا يسجد للسهو<span class="why">صحيح؛ لأنه هيئة.</span></button><button type="button" class="tq-o" data-ok="0">يسجد للسهو<span class="why">الهيئات لا يُسجد لها.</span></button><button type="button" class="tq-o" data-ok="0">يعود إليه إن لم يركع<span class="why">لا يعود إليه بعد الشروع في الفاتحة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>أين محلُّ سجود السهو عند الشافعية؟</div><button type="button" class="tq-o" data-ok="1">قبل السلام مطلقًا<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">بعد السلام مطلقًا<span class="why">هذا قول غيرهم.</span></button><button type="button" class="tq-o" data-ok="0">قبل السلام للنقص وبعده للزيادة<span class="why">هذا تفصيل مذهبٍ آخر.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s16"><h3><span class="secnum">١٦</span>فصلٌ: الأوقاتُ التي تحرم فيها الصلاة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وخمسة أوقاتٍ لا يُصلَّى فيها إلا صلاةٌ لها سبب: بعد صلاة الصبح حتى تطلع الشمس، وعند طلوعها حتى تتكامل وترتفع قدر رمح، وإذا استوت حتى تزول، وبعد صلاة العصر حتى تغرب الشمس، وعند الغروب حتى يتكامل غروبها».</p>
+</div>
+<div class="box tanbih"><span class="bl">الحكم</span>
+<p>النهي هنا <b>نهي تحريم</b> على المعتمد، و<b>لا تنعقد</b> الصلاة المنهيُّ عنها فيها.</p>
+</div>
+<div class="vs">
+<div class="side"><b>متعلقةٌ بالزمن (٣)</b>١. عند طلوع الشمس حتى ترتفع قدر رمح (≈ ١٦ دقيقة / ٤ درجات)<br>٢. عند الاستواء حتى تزول<br>٣. عند الغروب حتى يتكامل</div>
+<div class="mid">+</div>
+<div class="side"><b>متعلقةٌ بالفعل (٢)</b>٤. بعد صلاة الصبح حتى تطلع الشمس<br>٥. بعد صلاة العصر حتى تغرب الشمس<br><span class="muted">فمن لم يصلِّ الصبح أو العصر لا يتعلق به هذا النهي</span></div>
+</div>
+<h4 id="h18">ما الذي يحرم فيها؟ — أقسام الصلاة الستة</h4>
+<div class="tw"><table><tr><th>القسم</th><th>مثاله</th><th>في وقت النهي</th></tr>
+<tr><td>١. الفرض</td><td>أداءً أو قضاءً</td><td>يجوز</td></tr>
+<tr><td>٢. نفلٌ مقيَّد بوقت</td><td>العيدان، الرواتب (قضاءً)</td><td>يجوز</td></tr>
+<tr><td>٣. نفلٌ بسببٍ متقدم</td><td>تحية المسجد، سنة الوضوء</td><td>يجوز</td></tr>
+<tr><td>٤. نفلٌ بسببٍ مقارن</td><td>المعادة، الكسوف، الاستسقاء</td><td>يجوز</td></tr>
+<tr><td>٥. نفلٌ بسببٍ متأخر</td><td>الاستخارة، ركعتا الإحرام</td><td><b>يحرم ولا ينعقد</b></td></tr>
+<tr><td>٦. النفل المطلق</td><td>ما لا سبب له ولا وقت</td><td><b>يحرم ولا ينعقد</b></td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">تصحيح</span>
+<p>النفل المطلق <b>لا يجوز</b> في أوقات النهي؛ فالذي يجوز هو الفرض، والمؤقَّت، وذو السبب المتقدم أو المقارن فقط.</p>
+</div>
+<h4 id="h19">الاستثناءات</h4>
+<div class="grid">
+<div class="cell g"><b>استثناءٌ مكاني: حرم مكة</b>كلُّه لا المسجد فقط — فلا تحرم فيه صلاةٌ مطلقًا ولو نفلًا مطلقًا: <span class="hadith">«يا بني عبد مناف، لا تمنعوا أحدًا طاف بهذا البيت وصلى أيةَ ساعةٍ شاء من ليلٍ أو نهار»</span>.</div>
+<div class="cell b"><b>استثناءٌ زماني: الاستواء يوم الجمعة</b>ولو لمن لا يحضرها كالمريض والمرأة. ويبقى التحريم في استواء سائر الأيام.</div>
+<div class="cell r"><b>استثناءٌ حاليٌّ من الجواز</b>من <b>تقصَّد</b> إيقاع ذات السبب المتقدم في وقت النهي لأجله — كأن يدخل المسجد ليصلي التحية فقط وقت الكراهة — حرُمت عليه؛ لأنه قصد مراغمة الشرع. أما من دخل لاعتكافٍ أو قراءة فله أن يصلي التحية.</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>وبقي وقتٌ سادس تحرم فيه الصلاة: <b>بعد جلوس الخطيب على المنبر يوم الجمعة</b> — ويأتي في بابها.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>أيُّ صلاةٍ تحرم بعد صلاة العصر؟</div><button type="button" class="tq-o" data-ok="0">قضاء الظهر<span class="why">الفرائض تُقضى في كل وقت.</span></button><button type="button" class="tq-o" data-ok="0">تحية المسجد<span class="why">سببها متقدم فتجوز.</span></button><button type="button" class="tq-o" data-ok="1">ركعتا الاستخارة<span class="why">صحيح؛ سببها متأخر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>صلى نفلًا مطلقًا وقت الاستواء يوم الخميس في المدينة:</div><button type="button" class="tq-o" data-ok="1">حرامٌ ولا تنعقد<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">تصح مع الكراهة التنزيهية<span class="why">المعتمد التحريم وعدم الانعقاد.</span></button><button type="button" class="tq-o" data-ok="0">تصح لأنه في الحرم<span class="why">الاستثناء لحرم مكة فقط.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صلى نفلًا مطلقًا بعد العصر داخل حرم مكة:</div><button type="button" class="tq-o" data-ok="0">لا تنعقد<span class="why">الحرم المكي مستثنى.</span></button><button type="button" class="tq-o" data-ok="1">تصح<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">تصح في المسجد الحرام فقط دون باقي الحرم<span class="why">الاستثناء لجميع الحرم.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s17"><h3><span class="secnum">١٧</span>فصلٌ: صلاةُ الجماعة — حكمها وشروط القدوة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصلاة الجماعة سنةٌ مؤكدة. وعلى المأموم أن ينوي الجماعة دون الإمام. ويجوز أن يأتمَّ الحرُّ بالعبد، والبالغُ بالمراهق، ولا تصح قدوةُ رجلٍ بامرأة، ولا قارئٍ بأمي».</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«صلاة الجماعة تفضُل صلاة الفذِّ بسبعٍ وعشرين درجة»</span> <span class="src">[متفق عليه]</span>.
+</div>
+<h4 id="h20">حكم الجماعة</h4>
+<p>اتفقوا على أنها <b>فرض عينٍ في الجمعة</b>، ومستحبةٌ للنساء والمسافرين. واختلفوا في الخمس <b>للرجال المقيمين</b>:</p>
+<div class="grid">
+<div class="cell"><b>سنة مؤكدة</b>ما ذكره المصنف، واعتمده الرافعي.</div>
+<div class="cell g"><b>فرض كفاية</b><b>المعتمد في المذهب</b>؛ فالمتن هنا على خلاف المعتمد.</div>
+<div class="cell r"><b>فرض عين</b>مذهب الحنابلة، واختاره بعض الشافعية.</div>
+</div>
+<ul>
+<li>لا يسقط فرض الكفاية إلا <b>بظهور الشعار</b>؛ فلو صلَّوها في بيوتهم لم يسقط.</li>
+<li>أقلُّ الجماعة <b>اثنان</b>: إمامٌ ومأموم، إلا الجمعة فأربعون.</li>
+</ul>
+<h4 id="h21">الشرط الأول: نية الاقتداء</h4>
+<p>يجب على المأموم نية الاقتداء أو الائتمام أو الجماعة، فلو تابع الإمام في فعلٍ قاصدًا بلا نية وطال انتظاره عرفًا <b>بطلت صلاته</b>. ويُستحب للإمام نية الإمامة لينال ثواب الجماعة، وتجب في <b>الجمعة، والمعادة، والمجموعة بالمطر، والمنذورة جماعة</b>.</p>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ونيةُ المأمومِ أوَّلًا تجبْ</span><span>وللإمامِ غيرَ جُمعةٍ نُدِبْ</span></div><div class="who">الزُّبَد</div></div>
+<h4 id="h22">الشرط الثاني: ألا يقتدي رجلٌ بامرأة</h4>
+<div class="chips"><span class="chip">رجلٌ خلف رجل ✓</span><span class="chip">امرأة خلف امرأة ✓</span><span class="chip">امرأة خلف رجل ✓</span><span class="chip" style="border-color:var(--red);color:var(--red)">رجلٌ خلف امرأة ✗</span></div>
+<h4 id="h23">الشرط الثالث: ألا يقتدي قارئٌ بأمي</h4>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الأمي:</b> من لا يُحسن حرفًا من الفاتحة — ولو أتقن عدة لغات. <b>والقارئ:</b> من يُحسنها.
+</div>
+<div class="tw"><table><tr><th>الإمام</th><th>المأموم</th><th>الحكم</th></tr>
+<tr><td>قارئ</td><td>قارئ أو أمي</td><td>تصح</td></tr>
+<tr><td>أمي</td><td>قارئ</td><td><b>لا تصح</b></td></tr>
+<tr><td>أمي</td><td>أمي</td><td>تصح إن <b>اتحدا</b> في الحرف المعجوز عنه، ولا تصح إن اختلفا</td></tr>
+</table></div>
+<h4 id="h24">من تصح إمامتهم</h4>
+<ul>
+<li><b>العبد</b> بالحر.</li>
+<li><b>الصبي المميز (المراهق)</b> بالبالغ — <b>ولو في الفرض</b>، وهو من مفردات الشافعية.</li>
+<li><b>الفاسق</b> بالعدل مع الكراهة.</li>
+</ul>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>يؤمُّ عبدٌ وصبيٌّ يعقِلُ</span><span>وفاسقٌ، لكنْ سواهم أفضلُ</span></div><div class="who">الزُّبَد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ما المعتمد في حكم الجماعة في الصلوات الخمس للرجال المقيمين؟</div><button type="button" class="tq-o" data-ok="0">سنة مؤكدة<span class="why">هذا ما في المتن واعتمده الرافعي.</span></button><button type="button" class="tq-o" data-ok="1">فرض كفاية<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">فرض عين<span class="why">مذهب الحنابلة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>صلى بالغٌ الظهر خلف صبيٍّ مميز يُحسن القراءة:</div><button type="button" class="tq-o" data-ok="1">صحت صلاته<span class="why">صحيح؛ وهو من مفردات المذهب.</span></button><button type="button" class="tq-o" data-ok="0">لا تصح في الفرض<span class="why">تصح عند الشافعية.</span></button><button type="button" class="tq-o" data-ok="0">تصح في النفل فقط<span class="why">بل فيهما.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>إمامٌ يُبدل السين ثاءً، والمأموم يُبدلها زايًا:</div><button type="button" class="tq-o" data-ok="1">تصح القدوة؛ لاتحاد الحرف المعجوز عنه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">لا تصح؛ لاختلاف البدل<span class="why">العبرة بالحرف المعجوز عنه لا بالبدل.</span></button><button type="button" class="tq-o" data-ok="0">تصح للإمام دون المأموم<span class="why">الصورة كلها صحيحة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d13"><h2>تتمة الجماعة، وصلاة المسافر (القصر والجمع)</h2><div class="ls">شروط القدوة · موقف المأموم · القرب والحائل · شروط القصر · مدة الترخص · جمع التقديم والتأخير · الجمع بالمطر</div></div>
+<section class="card" id="s18"><h3><span class="secnum">١٨</span>تتمةُ الجماعة: شروطُ صحة القدوة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وأيُّ موضعٍ صلى في المسجد بصلاة الإمام فيه، وهو عالمٌ بصلاته أجزأه، ما لم يتقدم عليه، وإن صلى في المسجد والمأمومُ خارجَ المسجد قريبًا منه وهو عالمٌ بصلاته ولا حائلَ هناك جاز. وحدُّ القرب بينهما: ثلاثُ مائة ذراعٍ تقريبًا».</p>
+</div>
+<p>تقدَّم من شروط القدوة: <b>نية الاقتداء</b>، و<b>ألا يقتدي الذكر بالأنثى</b>، و<b>لا القارئ بالأمي</b>. ويُضاف هنا ما يتعلق بالمكان:</p>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>نية الاقتداء</b>أو الجماعة أو الائتمام — تجب على المأموم مطلقًا، ولا تجب على الإمام إلا في الجمعة والمعادة والمنذورة جماعةً والمجموعة بالمطر.</div>
+<div class="cell g"><b><span class="n">٢</span>ألا يتقدم على الإمام</b>في الموقف يقينًا، ولا في تكبيرة الإحرام.</div>
+<div class="cell g"><b><span class="n">٣</span>العلم بانتقالات الإمام</b>برؤيته، أو رؤية بعض الصف، أو سماع صوته أو صوت المبلِّغ.</div>
+<div class="cell g"><b><span class="n">٤</span>الاجتماع في المكان</b>في المسجد مطلقًا، أو خارجه بقربٍ (≤ ٣٠٠ ذراع) بلا حائل.</div>
+<div class="cell b"><b><span class="n">٥</span>توافق نظم الصلاتين</b>فلا يقتدي في الظهر بمن يصلي الكسوف أو الجنازة.</div>
+<div class="cell b"><b><span class="n">٦</span>صلاحية الإمام</b>فلا يقتدي بمن تلزمه الإعادة، ولا الرجل بالمرأة، ولا القارئ بالأمي.</div>
+</div>
+<h4 id="h25">ضابط التقدم</h4>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>العبرة في التقدم بـ<b>العقب</b> لمن صلى قائمًا، وبـ<b>الألية</b> لمن صلى قاعدًا، وبـ<b>الجنب</b> لمن صلى مضطجعًا. فإن تقدم عقبُه على عقب الإمام بطلت قدوته، و<b>تُكره المساواة</b>، والسنة أن يتأخر عنه قليلًا.</p>
+</div>
+<h4 id="h26">الإمام والمأموم في المسجد أو خارجه</h4>
+<div class="vs">
+<div class="side"><b>كلاهما في المسجد</b>تصح القدوة <b>مهما بعدت المسافة</b> وإن حالت أبنيةٌ نافذة، بشرطين:<br>١. العلم بصلاة الإمام<br>٢. عدم التقدم عليه</div>
+<div class="mid">⇄</div>
+<div class="side"><b>أحدهما أو كلاهما خارج المسجد</b>تصح بثلاثة شروط:<br>١. ألا تزيد المسافة على <b>٣٠٠ ذراع ≈ ١٥٠ مترًا</b><br>٢. العلم بصلاة الإمام<br>٣. ألا يوجد <b>حائل يمنع المرور أو الرؤية</b> كالجدار والباب المغلق</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>لا يُعدُّ <b>الطريق</b> ولا <b>النهر</b> ولا <b>التلُّ اليسير</b> حائلًا بين الإمام والمأموم.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ودون حائلٍ إذا لم يزدِ</span><span>وليقربنْ منه بغير المسجدِ</span></div><div class="bayt"><span>على ثلاثمائةٍ من الذراعْ</span><span>ولم يحُلْ نهرٌ وطرْقٌ وتلاعْ</span></div><div class="who">الزبد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>صلى المأموم في آخر مسجدٍ كبير والإمام في المحراب، والمسافة بينهما ٤٠٠ ذراع، وهو يسمع المبلِّغ:</div><button type="button" class="tq-o" data-ok="1">تصح القدوة<span class="why">صحيح؛ في المسجد لا تضرُّ المسافة مهما طالت.</span></button><button type="button" class="tq-o" data-ok="0">لا تصح؛ لأن المسافة زادت على ٣٠٠ ذراع<span class="why">هذا الحد لما كان خارج المسجد.</span></button><button type="button" class="tq-o" data-ok="0">تصح مع الكراهة<span class="why">لا كراهة لمجرد البعد هنا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>بمَ يُعتبر تقدم المأموم القائم على إمامه؟</div><button type="button" class="tq-o" data-ok="0">بأصابع القدمين<span class="why">لو طالت قدمه فتقدمت أصابعه وحدها لم يضر.</span></button><button type="button" class="tq-o" data-ok="1">بالعقب<span class="why">صحيح، وللقاعد بالألية.</span></button><button type="button" class="tq-o" data-ok="0">بالرأس<span class="why">لا عبرة بالرأس.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>إمامٌ في المسجد، والمأموم في بيتٍ مجاور على بعد ١٠٠ ذراع، بينهما جدارٌ لا باب فيه:</div><button type="button" class="tq-o" data-ok="0">تصح؛ لأن المسافة أقل من ٣٠٠ ذراع<span class="why">الحائل يمنع ولو قربت المسافة.</span></button><button type="button" class="tq-o" data-ok="1">لا تصح؛ لوجود الحائل<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">تصح إن سمع صوت الإمام<span class="why">السماع وحده لا يرفع أثر الحائل خارج المسجد.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s19"><h3><span class="secnum">١٩</span>فصلٌ: قصرُ الصلاة للمسافر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويجوز للمسافر قصرُ الصلاة الرباعية بخمس شرائط: أن يكون سفرُه في غير معصية، وأن تكون مسافتُه ستة عشر فرسخًا، وأن يكون مؤدِّيًا للصلاة الرباعية، وأن ينوي القصر مع الإحرام، وأن لا يأتمَّ بمقيم».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>القصر:</b> أن يصلي الرباعية — الظهر والعصر والعشاء — ركعتين. وهو <b>رخصةٌ خاصةٌ بالسفر</b>؛ فلا سبب له غيره، ولا قصر في الصبح والمغرب.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ﴾</span> <span class="src">[النساء: ١٠١]</span>، وقال عمر رضي الله عنه للنبي ﷺ في القصر مع الأمن، فقال: <span class="hadith">«صدقةٌ تصدَّق الله بها عليكم، فاقبلوا صدقته»</span> <span class="src">[مسلم]</span>.
+</div>
+<h4 id="h27">أيهما أفضل: القصر أم الإتمام؟</h4>
+<div class="vs">
+<div class="side"><b>مرحلتان (أقل من ثلاث)</b>الإتمام أفضل؛ لأنه الأصل.</div>
+<div class="mid">⇄</div>
+<div class="side"><b>ثلاث مراحل فأكثر</b>القصر أفضل؛ خروجًا من خلاف أبي حنيفة الذي أوجبه.</div>
+</div>
+<h4 id="h28">الشروط الخمسة بالتفصيل</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>ألا يكون سفرَ معصية</b>فلا يقصر الآبق، ولا الناشز المسافرة بغير إذن زوجها، ولا من سافر لفعل محرَّم؛ لأن <b>الرخص لا تُناط بالمعاصي</b>. ويقصر في السفر الواجب والمستحب والمباح والمكروه.</div>
+<div class="cell g"><b><span class="n">٢</span>أن يكون سفرًا طويلًا</b>١٦ فرسخًا = ٤٨ ميلًا هاشميًّا = مرحلتان = مسيرة يومين، <b>ذهابًا فقط</b> دون الإياب — وتُقدَّر بنحو <b>٨٠–٨٥ كم</b> تقريبًا.</div>
+<div class="cell g"><b><span class="n">٣</span>أن تكون الصلاة مؤداة</b>أو فائتةَ سفرٍ قضاها في سفر. فائتة الحضر تُقضى تامة، وفائتة السفر في الحضر تامة.</div>
+<div class="cell g"><b><span class="n">٤</span>نية القصر مع تكبيرة الإحرام</b>فلو لم ينوه عندها انعقدت تامة ولزمه الإتمام، ولا تنفعه النية في أثنائها.</div>
+<div class="cell g"><b><span class="n">٥</span>ألا يأتمَّ بمُتِمٍّ</b>ولو في جزءٍ من صلاته، مقيمًا كان الإمام أو مسافرًا يُتم، ولو كانت صلاة الإمام صبحًا أو مغربًا أو نفلًا.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ستة عشر فرسخًا ذهابًا</span><span>في السفر المباح حتى آبا</span></div><div class="who">الزبد</div></div>
+<div class="box tanbih"><span class="bl">تعبير أدق</span>
+<p>الأولى أن يُقال: «وأن لا يأتمَّ <b>بمُتِمٍّ</b>»؛ لأن العبرة بإتمام الإمام لا بإقامته، فلو اقتدى بمسافرٍ يُتمُّ لزمه الإتمام.</p>
+</div>
+<div class="box dabit"><span class="bl">قاعدتان</span>
+<p>١. <b>الرخص لا تُناط بالمعاصي.</b><br>٢. <b>الرخص لا تُناط بالشك</b> — فمن شك: هل فاتته الصلاة في سفرٍ أو حضر؟ أتمَّ، ومن شك في نية القصر أتمَّ.</p>
+</div>
+<h4 id="h29">متى يبدأ الترخص؟ ومتى ينتهي؟</h4>
+<div class="steps">
+<div class="step"><b>١</b>يبدأ بمجاوزة <b>سور البلد</b> أو <b>عمرانه</b> إن لم يكن لها سور</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>يترخَّص طوال سيره، وفي إقامةٍ دون أربعة أيام</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>ينتهي ببلوغ وطنه، أو نية إقامة أربعة أيام تامة</div>
+</div>
+<div class="tw"><table><tr><th>حال المسافر في البلد الذي نزله</th><th>الحكم</th></tr>
+<tr><td>نوى إقامة <b>أقل من أربعة أيام</b> غير يومي الدخول والخروج</td><td>يترخص</td></tr>
+<tr><td>نوى إقامة <b>أربعة أيام فأكثر</b> غير يومي الدخول والخروج</td><td>يُتمُّ من حين وصوله</td></tr>
+<tr><td>أقام لحاجةٍ <b>يتوقع قضاءها كل وقت</b> ولا يدري متى</td><td>يترخص إلى <b>١٨ يومًا</b> صحاحًا، ثم يُتم</td></tr>
+<tr><td>أقام لحاجةٍ يعلم أنها لا تنقضي إلا في أربعة أيام فأكثر</td><td>يُتمُّ</td></tr>
+</table></div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>أقام النبي ﷺ بمكة عام الفتح ثمانية عشر يومًا يقصر الصلاة <span class="src">[أبو داود]</span>.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>فاتته صلاة الظهر في بلده، فتذكرها وهو مسافرٌ سفرًا طويلًا:</div><button type="button" class="tq-o" data-ok="0">يقضيها ركعتين<span class="why">فائتة الحضر لا تُقصر.</span></button><button type="button" class="tq-o" data-ok="1">يقضيها أربعًا<span class="why">صحيح؛ لأنها وجبت عليه تامة.</span></button><button type="button" class="tq-o" data-ok="0">يتخير<span class="why">لا تخيير هنا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>مسافرٌ اقتدى بمسافرٍ آخر، ثم تبيَّن أن الإمام نوى الإتمام:</div><button type="button" class="tq-o" data-ok="0">يقصر؛ لأن إمامه مسافر<span class="why">العبرة بالإتمام لا بالإقامة.</span></button><button type="button" class="tq-o" data-ok="1">يلزمه الإتمام<span class="why">صحيح؛ لأنه ائتمَّ بمُتِمٍّ.</span></button><button type="button" class="tq-o" data-ok="0">تبطل صلاته<span class="why">لا تبطل، بل يُتمُّها.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>كبَّر للإحرام بالظهر في سفره ناويًا الظهر فقط، ثم نوى القصر بعد الفاتحة:</div><button type="button" class="tq-o" data-ok="0">يصح قصره<span class="why">النية يجب أن تقارن الإحرام.</span></button><button type="button" class="tq-o" data-ok="1">يلزمه الإتمام<span class="why">صحيح؛ انعقدت تامة.</span></button><button type="button" class="tq-o" data-ok="0">يتخير<span class="why">لا تخيير بعد انعقادها تامة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>وصل مسافرٌ بلدًا ونوى الإقامة فيه خمسة أيام سوى يومي الدخول والخروج:</div><button type="button" class="tq-o" data-ok="1">يُتمُّ من حين وصوله<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يقصر أربعة أيام ثم يُتم<span class="why">بل انقطع سفره بالنية.</span></button><button type="button" class="tq-o" data-ok="0">يقصر الأيام كلها<span class="why">لأنها تجاوزت ثلاثة أيام.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s20"><h3><span class="secnum">٢٠</span>فصلٌ: الجمعُ بين الصلاتين</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويجوز للمسافر أن يجمع بين الظهر والعصر في وقت أيِّهما شاء، وبين المغرب والعشاء في وقت أيِّهما شاء، ويجوز للحاضر في المطر أن يجمع بينهما في وقت الأولى منهما».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الجمع:</b> أن يصلي الظهر والعصر في وقت إحداهما، أو المغرب والعشاء في وقت إحداهما.<br>
+<b>جمع التقديم:</b> في وقت الأولى (الظهر/المغرب). <b>جمع التأخير:</b> في وقت الثانية (العصر/العشاء).
+</div>
+<div class="chips"><span class="chip">الظهر + العصر</span><span class="chip">المغرب + العشاء</span><span class="chip">لا جمع للصبح</span><span class="chip">لا جمع للعصر مع المغرب</span></div>
+<div class="box tanbih"><span class="bl">الحكم</span>
+<p>التعبير بالجواز يفيد أن <b>ترك الجمع أفضل</b>، وأن إيقاع كل صلاة في وقتها أفضل، إلا في صورٍ مستثناة في المطولات كالحاجِّ بعرفة ومزدلفة.</p>
+</div>
+<h4 id="h30">شروط جمع التقديم والتأخير</h4>
+<div class="vs">
+<div class="side"><b>جمع التقديم — ٤ شروط</b>١. <b>الترتيب</b>: البداءة بالأولى؛ فلو قدَّم الثانية لم تصح<br>٢. <b>نية الجمع</b> في الأولى — ولو مع تحلُّلها، والأفضل عند تحرُّمها<br>٣. <b>الموالاة</b>: ألا يفصل بينهما بما يسع ركعتين بأخف ممكن<br>٤. <b>دوام العذر</b> إلى عقد الثانية</div>
+<div class="mid">⇄</div>
+<div class="side"><b>جمع التأخير — شرطان</b>١. <b>نية التأخير</b> في وقت الأولى، وقد بقي منه ما يسعها<br>٢. <b>دوام السفر</b> إلى تمام الثانية<br><span class="muted">والترتيب والموالاة سنةٌ فيه</span></div>
+</div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>صلى المسافر الظهر ثم تذكر أنه لم ينوِ الجمع، فنواه بعد السلام ⟵ <b>لا يجمع</b>؛ لأن النية فات محلها. أما لو نواه قبل التحلل من الظهر فيكفيه.</p>
+</div>
+<h4 id="h31">الجمع بالمطر للمقيم</h4>
+<p>يجوز للمقيم الجمع بالمطر <b>تقديمًا فقط</b>؛ لأن استدامة المطر ليست إليه. وتُشترط له شروط جمع التقديم، ويُزاد عليها:</p>
+<div class="grid">
+<div class="cell b"><b><span class="n">١</span>وجود المطر في ثلاثة مواضع</b>عند تحرُّم الأولى، وعند التحلل منها، وعند تحرُّم الثانية. ولا يضر انقطاعه في غير ذلك.</div>
+<div class="cell b"><b><span class="n">٢</span>أن يصلي الثانية جماعةً</b>فلا يجمع المنفرد.</div>
+<div class="cell b"><b><span class="n">٣</span>في مسجدٍ أو مصلى بعيد</b>عرفًا عن بيته، بخلاف القريب.</div>
+<div class="cell b"><b><span class="n">٤</span>أن يتأذى بالمطر في طريقه</b>بأن يبلَّ ثوبه؛ فلا جمع بطريقٍ مسقوف، أو مطرٍ خفيف لا يبلُّ.</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>الثلج والبَرَد كالمطر <b>إن ذابا</b> وبلَّا الثوب.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>كما يجوز الجمعُ للمقيمِ</span><span>لمطرٍ لكن مع التقديمِ</span></div><div class="bayt"><span>إن مطرتْ عند ارتداء البادِيَهْ</span><span>وختمِها وفي ابتداء الثانيهْ</span></div><div class="bayt"><span>لمن يصلي في جماعةٍ إذا</span><span>جا من بعيدِ مسجدٍ نال الأذى</span></div><div class="who">الزبد</div></div>
+<h4 id="h32">أسباب الجمع عند الشافعية</h4>
+<div class="tree">
+<div class="root">أسباب الجمع على المعتمد: سببان فقط</div>
+<div class="stem"></div>
+<div class="kids">
+<div class="kid"><b>السفر الطويل المباح</b>تقديمًا وتأخيرًا</div>
+<div class="kid"><b>المطر</b>تقديمًا فقط، للمقيم بشروطه</div>
+</div>
+</div>
+<div class="box tanbih"><span class="bl">الجمع بالمرض</span>
+<p>لا يجوز الجمع <b>بالمرض</b> ولا <b>بالوحل</b> ولا <b>الريح</b> ولا <b>الظلمة</b> على المعتمد. واختار الإمام <b>النووي</b> والخطابي جوازه بالمرض — وهو قولٌ للشافعي ومذهب أحمد.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>في مرضٍ قولٌ حُكي وقوِي</span><span>واختاره حَمْدٌ ويحيى النووي</span></div><div class="who">الزبد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>مقيمٌ أراد أن يجمع العصر مع الظهر جمع تأخيرٍ بسبب المطر:</div><button type="button" class="tq-o" data-ok="0">يجوز بشروطه<span class="why">الجمع بالمطر تقديمٌ فقط.</span></button><button type="button" class="tq-o" data-ok="1">لا يجوز<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يجوز إن صلى جماعة<span class="why">ولو صلى جماعة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما الشرط الذي يجب في جمع التقديم ولا يجب في جمع التأخير؟</div><button type="button" class="tq-o" data-ok="0">دوام السفر<span class="why">يجب في كليهما (إلى عقد الثانية / إلى تمامها).</span></button><button type="button" class="tq-o" data-ok="1">الموالاة بين الصلاتين<span class="why">صحيح؛ وهي سنة في جمع التأخير.</span></button><button type="button" class="tq-o" data-ok="0">النية<span class="why">النية شرط في كليهما.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>مريضٌ يشق عليه الخروج لكل صلاة، فما المعتمد في جمعه؟</div><button type="button" class="tq-o" data-ok="0">يجوز تقديمًا وتأخيرًا<span class="why">هذا اختيار النووي، لا المعتمد.</span></button><button type="button" class="tq-o" data-ok="1">لا يجوز<span class="why">صحيح على المعتمد.</span></button><button type="button" class="tq-o" data-ok="0">يجوز تقديمًا فقط<span class="why">لا يجوز أصلًا على المعتمد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>نزل المطر عند تحرُّمه بالمغرب، وانقطع في أثنائها، ثم عاد عند السلام منها واستمر عند تحرُّمه بالعشاء:</div><button type="button" class="tq-o" data-ok="1">يصح الجمع<span class="why">صحيح؛ لا يضر انقطاعه في غير المواضع الثلاثة.</span></button><button type="button" class="tq-o" data-ok="0">لا يصح؛ لانقطاع المطر<span class="why">الانقطاع بينها لا يضر.</span></button><button type="button" class="tq-o" data-ok="0">يصح إن كان منفردًا<span class="why">يشترط أن يصلي الثانية جماعة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d14"><h2>صلاة الجمعة</h2><div class="ls">شروط الوجوب السبعة · المستوطن والمقيم والمسافر · شروط الصحة · الخطبتان: شروطهما وأركانهما · الهيئات والآداب · تحية المسجد والإمام يخطب</div></div>
+<section class="card" id="s21"><h3><span class="secnum">٢١</span>فصلٌ: شرائطُ وجوب الجمعة</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وشرائط وجوب الجمعة سبعة أشياء: الإسلام، والبلوغ، والعقل، والحرية، والذكورية، والصحة، والاستيطان».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الجمعة</b> — بضم الميم أفصح —: سُمِّيت بذلك لاجتماع الناس لها. ويومها <b>أفضل أيام الأسبوع</b>، وصلاتها فرض عين على من استوفى شروط وجوبها، و<b>يحرم تركها</b>.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ﴾</span> <span class="src">[الجمعة: ٩]</span>، وقال ﷺ: <span class="hadith">«من ترك ثلاث جُمَعٍ تهاونًا بها طبع الله على قلبه»</span> <span class="src">[أبو داود والترمذي]</span>.
+</div>
+<div class="chips"><span class="chip">١. الإسلام</span><span class="chip">٢. البلوغ</span><span class="chip">٣. العقل</span><span class="chip">٤. الحرية</span><span class="chip">٥. الذكورة</span><span class="chip">٦. الصحة</span><span class="chip">٧. الاستيطان (الإقامة)</span></div>
+<p>فلا تجب على كافرٍ، ولا صبيٍّ، ولا مجنون، ولا عبد، ولا امرأة، ولا مريضٍ يشقُّ عليه الحضور، ولا مسافر. والأفصح أن يُقال: <b>الذكورة</b> بدل «الذكورية».</p>
+<div class="box tanbih"><span class="bl">المريض إذا حضر</span>
+<p>المريض إذا حضر الجامع بعد دخول الوقت <b>وجبت عليه</b> الجمعة، وحرم انصرافه قبل أن يصليها، إلا أن يشقَّ عليه الانتظار.</p>
+</div>
+<h4 id="h33">الناس في الجمعة ثلاثة أقسام</h4>
+<div class="tw"><table><tr><th>القسم</th><th>تعريفه</th><th>تجب عليه؟</th><th>تنعقد به؟</th></tr>
+<tr><td><b>المستوطن</b></td><td>اتخذ البلد وطنًا لا يظعن عنه صيفًا ولا شتاءً إلا لحاجة</td><td>نعم</td><td>نعم — يُعدُّ من الأربعين</td></tr>
+<tr><td><b>المقيم</b></td><td>نوى إقامة أربعة أيام فأكثر دون أن يتخذه وطنًا، كطالب العلم والمعالَج</td><td>نعم</td><td>لا</td></tr>
+<tr><td><b>المسافر</b></td><td>الجادُّ في سيره، أو النازل دون أربعة أيام</td><td>لا</td><td>لا</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">تعبير أدق</span>
+<p>الأولى أن يقول المصنف: «<b>والإقامة</b>» بدل «الاستيطان»؛ لأن المقيم غير المستوطن تجب عليه الجمعة على المعتمد وإن لم تنعقد به — إلا أن يُحمل الاستيطان على ما يشمله.</p>
+</div>
+</section>
+<section class="card" id="s22"><h3><span class="secnum">٢٢</span>شرائطُ صحة الجمعة وفرائضُها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وشرائط فعلها ثلاثة: أن تكون البلد مصرًا أو قريةً، وأن يكون العدد أربعين من أهل الجمعة، وأن يكون الوقت باقيًا؛ فإن خرج الوقت أو عُدمت الشروط صُلِّيت ظهرًا. وفرائضها ثلاثة: خطبتان يقوم فيهما ويجلس بينهما، وأن تُصلَّى ركعتين في جماعة».</p>
+</div>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>دار الإقامة</b>بلدٌ أو قرية مجتمعة البناء؛ فلا تصح في الخيام والبوادي والمخيمات المؤقتة.</div>
+<div class="cell g"><b><span class="n">٢</span>العدد: أربعون</b>من أهل الانعقاد: مسلمون، مكلَّفون، أحرار، ذكور، مستوطنون — والإمام منهم.</div>
+<div class="cell g"><b><span class="n">٣</span>بقاء وقت الظهر</b>للخطبتين والصلاة كلها؛ فإن شكوا في خروجه قبل الإحرام صلوا ظهرًا.</div>
+<div class="cell b"><b><span class="n">٤</span>ألا تسبقها أو تقارنها جمعةٌ</b>في البلد نفسه، إلا إذا عسر اجتماعهم في مكانٍ واحد. <span class="muted">(من التشجير)</span></div>
+<div class="cell b"><b><span class="n">٥</span>تقدم خطبتين</b>بشروطهما وأركانهما — وهو أول «فرائضها».</div>
+<div class="cell b"><b><span class="n">٦</span>أن تُصلى ركعتين جماعةً</b>ويكفي أن تكون الجماعة في <b>الركعة الأولى</b>؛ فلا تصح فرادى.</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>ما سماه المصنف «فرائضها» هو في الحقيقة <b>تتمة شروط الصحة</b>، وقد تفنَّن في العبارة. وتُشترط مع ذلك نية الإمامة للإمام ونية الاقتداء للمأموم.</p>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>متى <b>فُقد شرطٌ</b> من شروط الصحة، أو <b>خرج الوقت</b> قبل الإحرام بها — يقينًا أو ظنًّا أو شكًّا — <b>صلَّوا ظهرًا</b>.</p>
+</div>
+<h4 id="h34">الخطبتان: الشروط والأركان</h4>
+<div class="vs">
+<div class="side"><b>شروط الخطبتين</b>١. وقوعهما في وقت الظهر<br>٢. تقدُّمهما على الصلاة<br>٣. الطهارة من الحدثين والنجس<br>٤. ستر العورة<br>٥. القيام فيهما للقادر<br>٦. الجلوس بينهما بقدر الطمأنينة<br>٧. الموالاة بينهما وبين الصلاة<br>٨. كون الأركان بالعربية<br>٩. الجهر بحيث يُسمع الأربعين</div>
+<div class="mid">+</div>
+<div class="side"><b>أركان الخطبتين (٥)</b>١. <b>حمد الله</b> بمادة «ح م د» ولفظ الجلالة — في كلٍّ منهما<br>٢. <b>الصلاة على النبي ﷺ</b> بلفظها — في كلٍّ منهما<br>٣. <b>الوصية بالتقوى</b> — في كلٍّ منهما<br>٤. <b>قراءة آيةٍ مفهمة</b> — في إحداهما<br>٥. <b>الدعاء للمؤمنين</b> بأمرٍ أخروي — في الثانية</div>
+</div>
+<div class="box mithal"><span class="bl">مثال توضيحي</span>
+<p>قال الخطيب: «الشكر لله» أو «أثني على الله» ⟵ <b>لا يجزئ</b>؛ لا بد من مادة الحمد. وقرأ <span class="ayah">﴿ثُمَّ نَظَرَ﴾</span> ⟵ <b>لا يجزئ</b>؛ لأنها غير مُفهِمة.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>طالبٌ وافد أقام في المدينة ثلاث سنين للدراسة وعزمُه الرجوع إلى بلده:</div><button type="button" class="tq-o" data-ok="0">لا تجب عليه الجمعة<span class="why">بل تجب؛ لأنه مقيم.</span></button><button type="button" class="tq-o" data-ok="1">تجب عليه ولا يُحسب من الأربعين<span class="why">صحيح؛ مقيمٌ غير مستوطن.</span></button><button type="button" class="tq-o" data-ok="0">تجب وتنعقد به<span class="why">الانعقاد خاصٌّ بالمستوطن.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>خرجت جماعة في رحلة تخييمٍ في الصحراء، وهم أربعون مستوطنًا من بلدٍ واحد:</div><button type="button" class="tq-o" data-ok="0">يصلون الجمعة لاكتمال العدد<span class="why">لا بد من دار إقامة.</span></button><button type="button" class="tq-o" data-ok="1">يصلون ظهرًا<span class="why">صحيح؛ لفقد شرط البلد أو القرية.</span></button><button type="button" class="tq-o" data-ok="0">يتخيرون<span class="why">لا تخيير.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أيُّ أركان الخطبة يكفي في إحدى الخطبتين فقط؟</div><button type="button" class="tq-o" data-ok="0">الوصية بالتقوى<span class="why">تجب في كلٍّ منهما.</span></button><button type="button" class="tq-o" data-ok="1">قراءة آيةٍ مفهمة<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">الصلاة على النبي ﷺ<span class="why">تجب في كلٍّ منهما.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>شكُّوا قبل الإحرام بالجمعة: هل خرج وقت الظهر؟</div><button type="button" class="tq-o" data-ok="0">يصلونها جمعة؛ لأن الأصل بقاء الوقت<span class="why">الجمعة لا تُفعل إلا بيقين الوقت.</span></button><button type="button" class="tq-o" data-ok="1">يصلون ظهرًا<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يصلون الجمعة ثم الظهر احتياطًا<span class="why">بل يصلون ظهرًا فقط.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s23"><h3><span class="secnum">٢٣</span>فصلٌ: هيئاتُ الجمعة وآدابُها</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وهيئاتها أربع خصال: الغسل، وتنظيف الجسد، ولبس الثياب البيض، وأخذ الظفر، والطيب. ويُستحب الإنصات في وقت الخطبة، ومن دخل والإمام يخطب صلى ركعتين خفيفتين ثم يجلس».</p>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>المراد بـ«الهيئات» هنا: <b>السنن المطلوبة للجمعة</b>، لا الهيئات التي لا تُجبر بسجود السهو كما سبق في صفة الصلاة.</p>
+</div>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>الغسل</b>سنةٌ مؤكدة، ويُكره تركه. وقته من <b>الفجر الصادق</b>، والأفضل تأخيره إلى الرواح، ويُسن لمن يريد الحضور.</div>
+<div class="cell g"><b><span class="n">٢</span>تنظيف الجسد</b>بنتف الإبط، وقص الشارب، وتقليم الأظفار، وحلق العانة، وإزالة الريح الكريهة.</div>
+<div class="cell g"><b><span class="n">٣</span>لبس البياض</b>جميع الثياب حتى العمامة، إلا لعذرٍ كخوف تدنيسها.</div>
+<div class="cell g"><b><span class="n">٤</span>الطيب</b>للذكر غير المُحرم والصائم.</div>
+<div class="cell b"><b><span class="n">٥</span>التبكير</b>من طلوع الفجر لغير الإمام، ماشيًا بسكينة.</div>
+<div class="cell b"><b><span class="n">٦</span>الإنصات للخطبة</b>ومن لا يسمع يشتغل بالذكر سرًّا.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«غُسل يوم الجمعة واجبٌ على كل محتلم»</span> <span class="src">[متفق عليه]</span> — والمراد عند الجمهور: متأكدٌ كالواجب. وقال ﷺ: <span class="hadith">«البسوا من ثيابكم البياض؛ فإنها من خير ثيابكم، وكفِّنوا فيها موتاكم»</span> <span class="src">[أبو داود والترمذي]</span>.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«من غسَّل يوم الجمعة واغتسل، وبكَّر وابتكر، ومشى ولم يركب، ودنا من الإمام فاستمع ولم يلغُ؛ كان له بكل خطوةٍ عملُ سنةٍ أجرُ صيامها وقيامها»</span> <span class="src">[أبو داود والترمذي]</span>.
+</div>
+<h4 id="h35">الإنصات وحكم الكلام</h4>
+<div class="vs">
+<div class="side"><b>الأربعون</b>يجب أن يسمعوا <b>أركان الخطبتين</b> ولو بالقوة.</div>
+<div class="mid">⇄</div>
+<div class="side"><b>من زاد عليهم</b>يُسن لهم الإنصات، والكلام <b>مكروه</b> لا محرَّم على الجديد. ومن سلَّم وجب الرد عليه وإن كُره سلامه.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«إذا قلت لصاحبك يوم الجمعة: أنصت، والإمام يخطب، فقد لغوت»</span> <span class="src">[متفق عليه]</span> — أي: تركت الأدب.
+</div>
+<h4 id="h36">الصلاة بعد صعود الخطيب</h4>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>إذا <b>صعد الخطيب المنبر وجلس</b> حرم على كل من يريد الجمعة — ولو لم تلزمه كالمرأة — أن يُنشئ صلاةً، فرضًا أو نفلًا ذا سبب، <b>ولو في حرم مكة</b>، ولا تنعقد. ويُستثنى <b>تحية المسجد للداخل</b> فيصليها ركعتين خفيفتين.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>جاء سُليكٌ الغطفاني والنبي ﷺ يخطب فجلس، فقال: <span class="hadith">«يا سُليك، قم فاركع ركعتين وتجوَّز فيهما»</span> <span class="src">[مسلم]</span>.</p>
+</div>
+<div class="box faida"><span class="bl">ضابط التخفيف</span>
+<p>اعتمد ابن حجر في بعض كتبه: <b>الاقتصار على الواجبات</b>، واعتمد غيره: <b>التخفيف عرفًا</b>. ولو جلس قبل التحية لم يصلِّها؛ لفواتها بالجلوس عمدًا.</p>
+</div>
+<h4 id="h37">سننٌ وآدابٌ أخرى</h4>
+<div class="chips"><span class="chip">قراءة الكهف يومها وليلتها</span><span class="chip">الإكثار من الصلاة على النبي ﷺ</span><span class="chip">الإكثار من الدعاء</span><span class="chip">المشي إليها بسكينة</span><span class="chip">الدنو من الإمام</span></div>
+<div class="box faida"><span class="bl">ساعة الإجابة</span>
+<p>أرجاها ما بين <b>جلوس الخطيب على المنبر</b> إلى <b>انقضاء الصلاة</b>، ويكفي فيها استحضار الدعاء بالقلب.</p>
+</div>
+<div class="box tanbih"><span class="bl">مكروهات</span>
+<p>الاحتباء وقت الخطبة إن جلب النعاس · السلام على الحاضرين وقت الخطبة · تخطي الرقاب إلا لفرجةٍ أمامه أو للإمام.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>سننُها: الغسلُ وتنظيفُ الجسدْ</span><span>ولبسُ أبيضٍ وطيبٌ إن وُجدْ</span></div><div class="bayt"><span>وبكِّرِ المشيَ لها من فجرِ</span><span>وازددْ من قراءةٍ وذكرِ</span></div><div class="who">الزبد</div></div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>دخل المسجدَ والخطيب على المنبر، فماذا يصلي؟</div><button type="button" class="tq-o" data-ok="0">لا يصلي شيئًا<span class="why">تُستثنى تحية المسجد.</span></button><button type="button" class="tq-o" data-ok="1">ركعتين خفيفتين تحيةً للمسجد ثم يجلس<span class="why">صحيح؛ لحديث سُليك.</span></button><button type="button" class="tq-o" data-ok="0">يقضي فائتةً عليه<span class="why">يحرم إنشاء غير التحية.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>امرأةٌ في بيتها تريد حضور الجمعة، وقد صعد الخطيب المنبر، فأرادت أن تتنفل:</div><button type="button" class="tq-o" data-ok="1">يحرم عليها<span class="why">صحيح؛ الحكم معلَّقٌ بإرادة الجمعة ولو لم تلزمها.</span></button><button type="button" class="tq-o" data-ok="0">يجوز؛ لأن الجمعة لا تجب عليها<span class="why">العبرة بإرادة صلاتها.</span></button><button type="button" class="tq-o" data-ok="0">يجوز إن لم يشرع في الخطبة<span class="why">يحرم بمجرد الصعود والجلوس.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>متى يبدأ وقت غسل الجمعة؟</div><button type="button" class="tq-o" data-ok="0">من زوال الشمس<span class="why">بل قبله.</span></button><button type="button" class="tq-o" data-ok="1">من طلوع الفجر الصادق<span class="why">صحيح، وتأخيره إلى الرواح أفضل.</span></button><button type="button" class="tq-o" data-ok="0">من ليلة الجمعة<span class="why">لا يجزئ قبل الفجر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>ما حكم الكلام لمن زاد على الأربعين وقت الخطبة على المعتمد؟</div><button type="button" class="tq-o" data-ok="0">محرَّم<span class="why">هذا القديم.</span></button><button type="button" class="tq-o" data-ok="1">مكروه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">مباح بلا كراهة<span class="why">بل يُكره.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d15"><h2>صلاة العيدين، والكسوفين، والاستسقاء</h2><div class="ls">حكم العيد ووقته · صفة صلاته وخطبتيه · التكبير المرسل والمقيد · الكسوف: الكيفيات الثلاث · الاستسقاء: مراتبه وآدابه · أذكار المطر والرعد والريح</div></div>
+<section class="card" id="s24"><h3><span class="secnum">٢٤</span>فصلٌ: صلاةُ العيدين</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصلاة العيدين سنةٌ مؤكدة، وهي ركعتان، يكبر في الأولى سبعًا سوى تكبيرة الإحرام، وفي الثانية خمسًا سوى تكبيرة القيام، ويخطب بعدها خطبتين، يكبر في الأولى تسعًا، وفي الثانية سبعًا».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>العيد:</b> من العَوْد؛ لتكرُّره كل عام، أو لعَوْد السرور فيه.<br>
+<b>حكمها:</b> سنةٌ مؤكدة على المعتمد؛ لمواظبة النبي ﷺ — وقيل: فرض كفاية، وهو مذهب الحنابلة. وتُسن جماعةً، وتصح من المنفرد.<br>
+<b>وقتها:</b> من <b>طلوع الشمس</b> إلى <b>الزوال</b>، ويُسن تأخيرها حتى ترتفع قدر رمح (≈ ١٦ دقيقة).
+</div>
+<h4 id="h38">صفة صلاة العيد</h4>
+<div class="steps">
+<div class="step"><b>١</b>تكبيرة الإحرام بنية عيد الفطر أو الأضحى</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>دعاء الاستفتاح</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b><b>٧ تكبيرات</b> يرفع يديه معها</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>التعوذ، الفاتحة، ثم «ق» أو «الأعلى» جهرًا</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b>الركعة الثانية: <b>٥ تكبيرات</b> بعد تكبيرة القيام</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٦</b>الفاتحة ثم «القمر» أو «الغاشية»</div>
+</div>
+<div class="box faida"><span class="bl">بين التكبيرات</span>
+<p>يقول سرًّا: «سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر»، ويضع اليمنى على اليسرى بين كل تكبيرتين. ولو شك في عددها <b>بنى على الأقل</b>.</p>
+</div>
+<div class="box tanbih"><span class="bl">فوات التكبيرات</span>
+<p>التكبيرات الزوائد <b>سنةٌ (هيئة)</b> لا يُسجد لتركها. فإن نسيها وشرع في <b>الفاتحة</b> فاتت، ولا يعود إليها. أما مجرد التعوذ فلا يُفوِّتها.</p>
+</div>
+<h4 id="h39">خطبتا العيد</h4>
+<div class="vs">
+<div class="side"><b>كخطبتي الجمعة في الأركان</b>الحمد، والصلاة على النبي ﷺ، والوصية بالتقوى، والآية، والدعاء للمؤمنين.</div>
+<div class="mid">≠</div>
+<div class="side"><b>لا في الشروط</b>فتصح من المحدث والقاعد، وتكون <b>بعد الصلاة</b> سنةً، ويُندب أن يخطب متطهرًا قائمًا.</div>
+</div>
+<p>يُستحب أن يفتتح الأولى بـ<b>تسع تكبيرات</b> متواليات، والثانية بـ<b>سبع</b>، ويُعلِّم الناس في الفطر <b>زكاة الفطر</b>، وفي الأضحى <b>أحكام الأضحية</b>.</p>
+<h4 id="h40">من سنن العيد</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>الغسل</b>يدخل وقته من <b>نصف الليل</b>، ويخرج بغروب شمس يوم العيد.</div>
+<div class="cell g"><b><span class="n">٢</span>التطيب والتزين</b>بأحسن الثياب ولو لم تكن بيضاء.</div>
+<div class="cell g"><b><span class="n">٣</span>المخالفة في الطريق</b>يذهب في طريقٍ ويرجع في آخر.</div>
+<div class="cell g"><b><span class="n">٤</span>الأكل قبل الفطر</b>تمراتٍ وترًا، و<b>الإمساك في الأضحى</b> حتى يصلي.</div>
+<div class="cell b"><b><span class="n">٥</span>المكان</b>المسجد أفضل لشرفه، إلا إذا ضاق فالمصلى.</div>
+<div class="cell b"><b><span class="n">٦</span>القضاء</b>تُقضى إذا فاتت؛ لأنها نفلٌ مؤقَّت.</div>
+</div>
+</section>
+<section class="card" id="s25"><h3><span class="secnum">٢٥</span>التكبيرُ في العيدين</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويكبر من غروب الشمس من ليلة العيد إلى أن يدخل الإمام في الصلاة، وفي الأضحى خلف الصلوات المفروضات من صبح يوم عرفة إلى العصر من آخر أيام التشريق».</p>
+</div>
+<div class="vs">
+<div class="side"><b>التكبير المرسل (المطلق)</b>لا يتقيد بصلاة؛ يُكبَّر في البيوت والطرق والأسواق.<br><b>من:</b> غروب الشمس ليلة العيد<br><b>إلى:</b> إحرام الإمام بصلاة العيد<br>في <b>العيدين</b> كليهما، وهو في ليلة الفطر آكد.</div>
+<div class="mid">⇄</div>
+<div class="side"><b>التكبير المقيد</b>عقب الصلوات.<br><b>من:</b> صبح يوم عرفة<br><b>إلى:</b> عصر آخر أيام التشريق<br>في <b>الأضحى</b> فقط — ٢٣ صلاة مكتوبة<br><span class="muted">ولا يُسن في الفطر على المعتمد</span></div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَى مَا هَدَاكُمْ﴾</span> <span class="src">[البقرة: ١٨٥]</span> — وهي في الفطر؛ فلذلك كان التكبير ليلته آكد.
+</div>
+<div class="box tanbih"><span class="bl">تقييد المتن</span>
+<p>قوله «خلف الصلوات <b>المفروضات</b>» ليس قيدًا؛ فالمعتمد أنه يُكبِّر عقب <b>كل صلاة</b> في هذه الأيام: المؤداة، والمقضية — ولو فاتته قبلها — والرواتب، والنوافل، وصلاة الجنازة، جماعةً أو فرادى.</p>
+</div>
+<div class="box dabit"><span class="bl">صيغته وموضعه</span>
+<p>«الله أكبر، الله أكبر، الله أكبر، لا إله إلا الله، والله أكبر، الله أكبر ولله الحمد». ويُقدَّم <b>عقب السلام</b> على أذكار الصلاة، ويستقبل الإمامُ الناسَ عنده.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>نسي التكبيرات الزوائد في الركعة الأولى من العيد، وتذكرها بعد أن شرع في الفاتحة:</div><button type="button" class="tq-o" data-ok="0">يعود إليها ثم يعيد الفاتحة<span class="why">لا يعود؛ فات محلها.</span></button><button type="button" class="tq-o" data-ok="1">لا يأتي بها، ولا سجود<span class="why">صحيح؛ هي هيئة.</span></button><button type="button" class="tq-o" data-ok="0">يأتي بها ويسجد للسهو<span class="why">لا سجود لتركها.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>هل يُسن التكبير عقب الصلوات في أيام عيد الفطر؟</div><button type="button" class="tq-o" data-ok="0">نعم، من فجر يوم العيد<span class="why">هذا في الأضحى، ومن عرفة.</span></button><button type="button" class="tq-o" data-ok="1">لا يُسن على المعتمد، وإنما المرسل<span class="why">صحيح؛ كما قرره النووي.</span></button><button type="button" class="tq-o" data-ok="0">نعم، خلف الفرائض فقط<span class="why">لا مقيد في الفطر.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صلى سنة الضحى في ثاني أيام التشريق، فهل يكبر عقبها؟</div><button type="button" class="tq-o" data-ok="1">نعم<span class="why">صحيح؛ المعتمد التكبير عقب كل صلاة في هذه الأيام.</span></button><button type="button" class="tq-o" data-ok="0">لا؛ لأن المتن قيَّده بالمفروضات<span class="why">ليس قيدًا على المعتمد.</span></button><button type="button" class="tq-o" data-ok="0">لا، إلا إن صلاها جماعة<span class="why">الجماعة والانفراد سواء.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>متى يخرج وقت صلاة العيد؟</div><button type="button" class="tq-o" data-ok="0">بارتفاع الشمس قدر رمح<span class="why">هذا وقت استحباب فعلها.</span></button><button type="button" class="tq-o" data-ok="1">بزوال الشمس<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">بغروب الشمس<span class="why">هذا آخر وقت غسله.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s26"><h3><span class="secnum">٢٦</span>فصلٌ: صلاةُ الكسوف والخسوف</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصلاة الكسوف سنةٌ مؤكدة، فإن فاتت لم تُقضَ، ويصلي لكسوف الشمس وخسوف القمر ركعتين، في كل ركعةٍ قيامان يُطيل القراءة فيهما، وركوعان يُطيل التسبيح فيهما، دون السجود، ويخطب بعدها خطبتين، ويُسرُّ في كسوف الشمس، ويجهر في خسوف القمر».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<p>الأشهر أن <b>الكسوف للشمس</b> و<b>الخسوف للقمر</b>، ويجوز العكس.<br></p>
+<b>حكمها:</b> سنةٌ مؤكدة، يُكره تركها، وتُسن جماعةً في المسجد، وتصح فرادى.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«إن الشمس والقمر آيتان من آيات الله، لا ينكسفان لموت أحدٍ ولا لحياته، فإذا رأيتم ذلك فادعوا الله، وكبِّروا، وصلُّوا، وتصدَّقوا»</span> <span class="src">[متفق عليه]</span>.
+</div>
+<div class="box dabit"><span class="bl">القضاء</span>
+<p>ما له <b>سببٌ</b> إذا فات لم يُقضَ لفوات سببه — كالكسوف، وما له <b>وقتٌ</b> يُقضى — كالعيد والرواتب. فتفوت صلاة الكسوف بالانجلاء التام، أو بغروب الشمس كاسفة، والخسوف بطلوع الشمس.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وفائتُ النفلِ المؤقَّتِ اندُبِ</span><span>قضاءَه لا فائتًا ذا سببِ</span></div><div class="who">الزبد</div></div>
+<h4 id="h41">كيفياتها الثلاث</h4>
+<div class="steps">
+<div class="step"><b>أدنى</b>ركعتان كسنة الصبح — يحصل بها أصل السنة</div><span class="step-arrow">⟵</span>
+<div class="step"><b>أوسط</b>ركعتان، في كلٍّ قيامان وركوعان، <b>بلا تطويل</b></div><span class="step-arrow">⟵</span>
+<div class="step"><b>أكمل</b>ركعتان، في كلٍّ قيامان وركوعان <b>مع التطويل</b></div>
+</div>
+<div class="tw"><table><tr><th>الموضع</th><th>الركعة الأولى</th><th>الركعة الثانية</th></tr>
+<tr><td>القيام الأول</td><td>الفاتحة + البقرة أو قدرها</td><td>الفاتحة + النساء أو قدرها</td></tr>
+<tr><td>الركوع الأول</td><td>تسبيحٌ بقدر ١٠٠ آية</td><td>بقدر ٧٠ آية</td></tr>
+<tr><td>القيام الثاني</td><td>الفاتحة + آل عمران أو قدرها</td><td>الفاتحة + المائدة أو قدرها</td></tr>
+<tr><td>الركوع الثاني</td><td>بقدر ٨٠ آية</td><td>بقدر ٥٠ آية</td></tr>
+<tr><td>السجدتان</td><td>كركوعَي الركعة: ١٠٠ ثم ٨٠</td><td>٧٠ ثم ٥٠</td></tr>
+</table></div>
+<p class="muted">المعتبر آيات البقرة المتوسطة. ولا يُطيل الاعتدال ولا الجلوس بين السجدتين؛ لأنهما ركنان قصيران.</p>
+<div class="box tanbih"><span class="bl">خلاف المعتمد</span>
+<p>قول المتن «<b>دون السجود</b>» خلاف المعتمد؛ والمعتمد <b>استحباب تطويل السجدتين</b> كالركوعين؛ لثبوته في الصحيحين.</p>
+</div>
+<div class="vs">
+<div class="side"><b>كسوف الشمس</b>القراءة <b>سرية</b> — لأنها صلاةٌ نهارية</div>
+<div class="mid">⇄</div>
+<div class="side"><b>خسوف القمر</b>القراءة <b>جهرية</b> — لأنها صلاةٌ ليلية</div>
+</div>
+<div class="box faida"><span class="bl">خطبتا الكسوف</span>
+<p>كخطبتي الجمعة في <b>الأركان لا الشروط</b>، ولا يفتتحهما بالتكبير، ويحثُّ الناس على التوبة والصدقة والعتق.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>انجلت الشمس كلها قبل أن يُحرم بصلاة الكسوف:</div><button type="button" class="tq-o" data-ok="0">يصليها قضاءً<span class="why">ذات السبب لا تُقضى.</span></button><button type="button" class="tq-o" data-ok="1">فاتت ولا تُقضى<span class="why">صحيح؛ لزوال سببها.</span></button><button type="button" class="tq-o" data-ok="0">يصليها ركعتين كسنة الصبح<span class="why">فاتت بالانجلاء.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ما المعتمد في تطويل السجود في صلاة الكسوف؟</div><button type="button" class="tq-o" data-ok="0">لا يُطوَّل، كما في المتن<span class="why">هذا خلاف المعتمد.</span></button><button type="button" class="tq-o" data-ok="1">يُستحب تطويله<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يجب تطويله<span class="why">هو سنة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>القراءة في صلاة خسوف القمر:</div><button type="button" class="tq-o" data-ok="1">جهرية<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">سرية<span class="why">السر في كسوف الشمس.</span></button><button type="button" class="tq-o" data-ok="0">يتخير<span class="why">بل يجهر.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s27"><h3><span class="secnum">٢٧</span>فصلٌ: صلاةُ الاستسقاء</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصلاة الاستسقاء مسنونة، فيأمرهم الإمام بالتوبة، والصدقة، والخروج من المظالم، ومصالحة الأعداء، وصيام ثلاثة أيام، ثم يخرج بهم في اليوم الرابع في ثيابِ بِذلةٍ واستكانةٍ وتضرُّع، ويصلي بهم ركعتين كصلاة العيد، ثم يخطب بعدهما، ويُحوِّل رداءه، ويُكثر من الدعاء والاستغفار».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الاستسقاء:</b> طلب السُّقيا من الله تعالى عند الحاجة، من انقطاع غيثٍ أو قلة ماء.<br>
+<b>حكمها:</b> سنةٌ مؤكدة، وتُعاد إن لم يُسقَوا ثانيًا وثالثًا حتى يسقيهم الله.
+</div>
+<h4 id="h42">مراتب الاستسقاء</h4>
+<div class="steps">
+<div class="step"><b>١</b>الدعاء مجتمعين أو فرادى، في أي وقت</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>الدعاء خلف الصلوات ولو نوافل، وفي خطبة الجمعة</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣ (الأكمل)</b>ركعتان وخطبتان</div>
+</div>
+<h4 id="h43">الآداب قبل الخروج</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>التوبة</b>من الذنوب.</div>
+<div class="cell g"><b><span class="n">٢</span>الصدقة</b>والإحسان.</div>
+<div class="cell g"><b><span class="n">٣</span>ردُّ المظالم</b>والخروج منها.</div>
+<div class="cell g"><b><span class="n">٤</span>مصالحة الأعداء</b>وترك التشاحن.</div>
+<div class="cell b"><b><span class="n">٥</span>صيام أربعة أيام</b>ثلاثةٌ قبل الخروج، ويخرجون في <b>الرابع صائمين</b>.</div>
+<div class="cell b"><b><span class="n">٦</span>إخراج الضعفاء</b>الصبيان والشيوخ والعجائز والبهائم.</div>
+</div>
+<div class="box tanbih"><span class="bl">أمر الإمام</span>
+<p>إذا أمر الإمام بالصيام أو الصدقة أو الاستسقاء <b>وجب امتثاله</b> فيما أمر به.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«ولم يمنعوا زكاة أموالهم إلا مُنعوا القطر من السماء، ولولا البهائم لم يُمطروا»</span> <span class="src">[ابن ماجه]</span>.
+</div>
+<h4 id="h44">صفة الصلاة والخطبة</h4>
+<div class="vs">
+<div class="side"><b>كصلاة العيد</b>ركعتان بالتكبيرات الزوائد: ٧ ثم ٥، ويقرأ «ق» و«القمر» أو «الأعلى» و«الغاشية».</div>
+<div class="mid">≠</div>
+<div class="side"><b>وتخالف العيد في</b>١. لا وقت لها<br>٢. لا تُقضى<br>٣. الصحراء أفضل<br>٤. يُبدَّل تكبير الخطبتين <b>بالاستغفار</b>: ٩ ثم ٧<br>٥. يجوز تقديم الخطبة، والأفضل تأخيرها</div>
+</div>
+<div class="box faida"><span class="bl">تحويل الرداء</span>
+<p>في الخطبة الثانية، بعد نحو ثلثها: يستقبل القبلة، ويُحوِّل رداءه — يمينه يساره وأعلاه أسفله — ويفعل الرجال مثله، ويدعو سرًّا وجهرًا رافعًا يديه <b>جاعلًا ظهورهما إلى السماء</b>؛ فإذا جهر أمَّنوا. ثم يستقبل الناس فيحثُّهم ويختم بالاستغفار.</p>
+</div>
+<div class="box dalil"><span class="bl">من دعائه ﷺ</span>
+<span class="hadith">«اللهم اسقنا غيثًا مغيثًا، هنيئًا مريئًا، مريعًا غدقًا، مجلِّلًا سحًّا عامًّا طبقًا دائمًا… اللهم حوالينا ولا علينا، اللهم على الآكام والظِّراب، وبطون الأودية، ومنابت الشجر»</span>.
+</div>
+<h4 id="h45">عند المطر والرعد والبرق والريح</h4>
+<div class="grid">
+<div class="cell"><b><span class="n">١</span>إذا سال الوادي</b>يُسن الاغتسال والوضوء منه، ويكشف بعض بدنه للمطر أول نزوله.</div>
+<div class="cell"><b><span class="n">٢</span>الرعد</b>«سبحان الذي يُسبِّح الرعدُ بحمده والملائكةُ من خيفته».</div>
+<div class="cell"><b><span class="n">٣</span>البرق</b>«سبحان من يُريكم البرق خوفًا وطمعًا».</div>
+<div class="cell"><b><span class="n">٤</span>الريح</b>يُكره سبُّها، ويدعو: «اللهم إني أسألك خيرها، وخير ما فيها، وخير ما أُرسلت به…».</div>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>كم يصوم الناس إذا أمرهم الإمام بالاستسقاء؟</div><button type="button" class="tq-o" data-ok="0">ثلاثة أيام فقط<span class="why">ويخرجون في الرابع صائمين.</span></button><button type="button" class="tq-o" data-ok="1">أربعة أيام: ثلاثة قبل الخروج، والرابع يوم الخروج<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يوم الخروج فقط<span class="why">الأمر بثلاثة قبله.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>بمَ يفتتح الخطيب خطبتي الاستسقاء؟</div><button type="button" class="tq-o" data-ok="0">بتسع تكبيرات ثم سبع<span class="why">هذا في العيد.</span></button><button type="button" class="tq-o" data-ok="1">بالاستغفار: تسعًا ثم سبعًا<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">بالحمد فقط، بلا افتتاح<span class="why">يُسن افتتاحهما بالاستغفار.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أين الأفضل أن تُصلى صلاة الاستسقاء؟</div><button type="button" class="tq-o" data-ok="1">في الصحراء<span class="why">صحيح، بخلاف العيد.</span></button><button type="button" class="tq-o" data-ok="0">في المسجد<span class="why">هذا في العيد إن اتسع.</span></button><button type="button" class="tq-o" data-ok="0">في البيوت فرادى<span class="why">هذه أدنى المراتب.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d16"><h2>صلاة الخوف، واللباس، وأول كتاب الجنائز</h2><div class="ls">أضرب صلاة الخوف الثلاثة · الحرير والذهب · التشبه والكِبر · ما يلزم للميت · الشهيد والسقط · كيفية الغسل</div></div>
+<section class="card" id="s28"><h3><span class="secnum">٢٨</span>فصلٌ: صلاةُ الخوف</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«وصلاة الخوف على ثلاثة أضرب: أحدها: أن يكون العدو في غير جهة القبلة، فيُفرِّقهم الإمام فرقتين: فرقةٌ تقف في وجه العدو، وفرقةٌ خلفه، فيصلي بالفرقة التي خلفه ركعة، ثم تُتمُّ لنفسها وتمضي إلى وجه العدو، وتأتي الطائفة الأخرى فيصلي بها ركعة، وتُتمُّ لنفسها ويُسلِّم بها. والثاني: أن يكون في جهة القبلة، فيصفُّهم الإمام صفَّين ويُحرم بهم، فإذا سجد سجد معه أحد الصفين، والصف الآخر يحرسهم، فإذا رفع سجدوا ولحقوه. والثالث: أن يكون في شدة الخوف والتحام الحرب، فيصلي كيف أمكنه، راجلًا أو راكبًا، مستقبل القبلة وغير مستقبلٍ لها».</p>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>صلاة الخوف <b>ليست صلاةً مستقلة</b> كصلاة العيد، بل هي <b>كيفيةٌ</b> لأداء المكتوبة عند الخوف، يُحتمل فيها ما لا يُحتمل في غيرها، كالحركات الكثيرة وترك الاستقبال. وتُشرع <b>سفرًا وحضرًا</b> في قتالٍ مباح.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿وَإِذَا كُنْتَ فِيهِمْ فَأَقَمْتَ لَهُمُ الصَّلَاةَ فَلْتَقُمْ طَائِفَةٌ مِنْهُمْ مَعَكَ وَلْيَأْخُذُوا أَسْلِحَتَهُمْ﴾</span> <span class="src">[النساء: ١٠٢]</span>.
+</div>
+<div class="tree"><div class="root">أضرب صلاة الخوف</div><div class="stem"></div><div class="kids">
+<div class="kid"><b>١. العدو في غير جهة القبلة</b>صلاة <b>ذات الرِّقاع</b><br>فرقتان؛ لكلٍّ ركعةٌ مع الإمام</div>
+<div class="kid"><b>٢. العدو في جهة القبلة</b>صلاة <b>عُسفان</b><br>صفَّان؛ يسجد صفٌّ ويحرس صف</div>
+<div class="kid"><b>٣. شدة الخوف</b>عند التحام القتال<br>يصلي كيف أمكنه</div>
+</div></div>
+<h4 id="h46">الضرب الأول: صلاة ذات الرقاع</h4>
+<div class="steps">
+<div class="step"><b>١</b>فرقةٌ تحرس في وجه العدو، وفرقةٌ تُحرم مع الإمام</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>يصلي بها ركعة، فإذا قام للثانية <b>نوت المفارقة</b> وأتمت لنفسها</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>تمضي إلى العدو، وتأتي الأخرى فتقتدي به في ركعته الثانية</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>إذا جلس للتشهد قامت فأتمَّت ركعتها، ثم لحقته فسلَّم بها</div>
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>فازت الأولى بـ<b>تكبيرة الإحرام</b> مع الإمام، والثانية بـ<b>السلام</b> معه. وفي <b>المغرب</b> يصلي بفرقةٍ ركعتين وبالأخرى ركعة، وفي <b>الرباعية</b> بكلِّ فرقةٍ ركعتين. ويُسن أن تكون الفرقة الحارسة <b>مقاومةً للعدو</b>.</p>
+</div>
+<h4 id="h47">الضرب الثاني: صلاة عسفان</h4>
+<p>يصفُّهم صفَّين، ويُحرم ويقرأ ويركع ويعتدل بهم جميعًا، فإذا سجد سجد معه صفٌّ وحرس الآخر قائمًا، فإذا قام سجد الحارسون ولحقوه. وفي الركعة الثانية يُعكس: يسجد معه من حرس، ويحرس من سجد. ويجوز أن يتقدم الصف المتأخر ويتأخر المتقدم.</p>
+<h4 id="h48">الضرب الثالث: صلاة شدة الخوف</h4>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>إذا التحم قتالٌ مباح، أو هرب هربًا مباحًا من سيلٍ أو سبُعٍ أو ظالم، وضاق الوقت ⟵ صلى <b>كيف أمكنه</b>:<br></p>
+<p>✓ يُعذر في <b>ترك الاستقبال</b>، وفي <b>الأفعال الكثيرة المتوالية</b> للحاجة كتوالي الضربات، وفي <b>الإيماء</b> بالركوع والسجود.<br></p>
+<p>✗ لا يُعذر في <b>الصياح</b>؛ إذ لا حاجة إليه.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًا﴾</span> <span class="src">[البقرة: ٢٣٩]</span> — قال ابن عمر: «مستقبلي القبلة أو غير مستقبليها» <span class="src">[البخاري]</span>.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>العدو في جهة القبلة، والمسلمون يرونه، فأي صلاةٍ تُشرع؟</div><button type="button" class="tq-o" data-ok="0">ذات الرقاع<span class="why">تلك إذا كان العدو في غير جهة القبلة.</span></button><button type="button" class="tq-o" data-ok="1">صلاة عسفان<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">شدة الخوف<span class="why">لم يلتحم القتال بعد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>في صلاة ذات الرقاع، أيُّ الفرقتين تُسلِّم مع الإمام؟</div><button type="button" class="tq-o" data-ok="0">الأولى<span class="why">الأولى تُتمُّ لنفسها وتنصرف.</span></button><button type="button" class="tq-o" data-ok="1">الثانية<span class="why">صحيح؛ يسلم بها بعد أن تُتم.</span></button><button type="button" class="tq-o" data-ok="0">كلتاهما<span class="why">الأولى سلَّمت قبله.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>صاح المقاتل في صلاة شدة الخوف بلا حاجة:</div><button type="button" class="tq-o" data-ok="1">تبطل صلاته<span class="why">صحيح؛ لا يُعذر في الصياح.</span></button><button type="button" class="tq-o" data-ok="0">لا تبطل؛ لأنه في شدة الخوف<span class="why">العذر فيما تدعو إليه الحاجة فقط.</span></button><button type="button" class="tq-o" data-ok="0">يسجد للسهو<span class="why">الكلام العمد مبطل.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s29"><h3><span class="secnum">٢٩</span>فصلٌ: ما يحرم من اللباس</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويحرم على الرجال لبسُ الحرير والتختُّمُ بالذهب، ويحلُّ للنساء، وقليل الذهب وكثيره في التحريم سواء. وإذا كان بعض الثوب إبريسمًا وبعضه قطنًا أو كتانًا جاز لبسه ما لم يكن الإبريسم غالبًا».</p>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>الحرير (الإبريسم):</b> ما يُستخرج من دود القز، في حياته أو بعد موته.
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قال ﷺ في الحرير والذهب: <span class="hadith">«إن هذين حرامٌ على ذكور أمتي، حلٌّ لإناثهم»</span> <span class="src">[أبو داود والنسائي]</span>.</p>
+</div>
+<div class="box dabit"><span class="bl">ضابط التحريم</span>
+<p>يحرم <b>استعمال</b> الحرير والذهب — لبسًا وافتراشًا وتختُّمًا — على <b>الذكر البالغ العاقل لغير ضرورة أو حاجة</b>.</p>
+</div>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>الأنثى</b>يحل لها لبس الحرير والتحلي بالذهب والفضة.</div>
+<div class="cell g"><b><span class="n">٢</span>الصبي والمجنون</b>يحل لوليِّهما إلباسهما ذلك.</div>
+<div class="cell g"><b><span class="n">٣</span>الضرورة والحاجة</b>كالحرير لحكةٍ أو قمل، والذهب لأنفٍ أو سنٍّ أو أنملة.</div>
+<div class="cell r"><b><span class="n">✗</span>قليل الذهب ككثيره</b>فيحرم خاتم الذهب على الرجل ولو صغر.</div>
+</div>
+<h4 id="h49">الثوب المركَّب من حريرٍ وغيره</h4>
+<div class="tw"><table><tr><th>الحال</th><th>الحكم للرجل</th></tr>
+<tr><td>الحرير أكثر <b>وزنًا</b></td><td>يحرم</td></tr>
+<tr><td>غير الحرير أكثر وزنًا</td><td>يحل</td></tr>
+<tr><td>استويا</td><td>يحل — مفهوم «ما لم يكن الإبريسم غالبًا»</td></tr>
+</table></div>
+<div class="box tanbih"><span class="bl">العبرة بالوزن</span>
+<p>العبرة بـ<b>الوزن لا بالظهور</b>؛ فلو كان الحرير ظاهرًا كثيرًا للعين لكنه أقل وزنًا لم يحرم.</p>
+</div>
+<h4 id="h50">التشبُّه والكِبر</h4>
+<div class="vs">
+<div class="side"><b>يحرم التشبه</b>• تشبُّه الرجال بالنساء والعكس، في اللباس والكلام والمشي<br>• التشبه بما اختص به الكفار شعارًا لهم، كالزُّنَّار</div>
+<div class="mid">+</div>
+<div class="side"><b>يحرم الكبر</b>لبس الثوب بقصد التكبر — ويفسق به. أما حب الثوب الحسن والنعل الحسن فليس من الكبر.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«لعن رسول الله ﷺ المتشبهين من الرجال بالنساء، والمتشبهات من النساء بالرجال»</span> <span class="src">[البخاري]</span>. و<span class="hadith">«لا يدخل الجنة من كان في قلبه مثقال ذرةٍ من كبر… الكبر بطرُ الحق وغمطُ الناس»</span> <span class="src">[مسلم]</span>.
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٣ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>ثوبٌ نصفه حرير ونصفه قطن بالوزن، والحرير هو الظاهر:</div><button type="button" class="tq-o" data-ok="1">يحل للرجل<span class="why">صحيح؛ عند الاستواء يحل، والعبرة بالوزن.</span></button><button type="button" class="tq-o" data-ok="0">يحرم؛ لظهور الحرير<span class="why">لا عبرة بالظهور.</span></button><button type="button" class="tq-o" data-ok="0">يُكره<span class="why">لا كراهة على المعتمد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>ألبس أبٌ ابنه الصغير ثوبًا من حرير:</div><button type="button" class="tq-o" data-ok="0">يحرم<span class="why">التحريم خاصٌّ بالبالغ.</span></button><button type="button" class="tq-o" data-ok="1">يجوز<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يجوز يوم العيد فقط<span class="why">يجوز مطلقًا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>رجلٌ ابتُلي بحكةٍ يخففها لبس الحرير:</div><button type="button" class="tq-o" data-ok="1">يجوز له لبسه<span class="why">صحيح؛ للحاجة.</span></button><button type="button" class="tq-o" data-ok="0">يحرم مطلقًا<span class="why">الحاجة مستثناة.</span></button><button type="button" class="tq-o" data-ok="0">يجوز في السفر فقط<span class="why">لا يختص بالسفر.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s30"><h3><span class="secnum">٣٠</span>كتابُ الجنائز: ما يلزم للميت</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويلزم في الميت أربعة أشياء: غسله، وتكفينه، والصلاة عليه، ودفنه».</p>
+</div>
+<div class="box faida"><span class="bl">مناسبة الموضع</span>
+<p>ذُكرت الجنائز في آخر كتاب الصلاة؛ لأن <b>أهم ما يُفعل للميت الصلاة عليه</b>.</p>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>هذه الأربعة <b>فرض كفاية</b> على الأحياء؛ إذا قام بها واحدٌ — ولو غير مكلف كصبي — سقط الحرج عن الباقين؛ لأن المقصود حصول الفعل بقطع النظر عن فاعله.</p>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>الغسلُ والتكفينُ والصلاةُ</span><span>عليه ثم الدفنُ مفروضاتُ</span></div><div class="bayt"><span>كفايةً، ومن شهيدًا يُعرفُ</span><span>في معركِ الكفار لا يُغسَّلُ</span></div><div class="bayt"><span>ولا يُصلَّى، بل على الغريقِ</span><span>والهدمِ والمبطونِ والحريقِ</span></div><div class="who">الزبد</div></div>
+<h4 id="h51">حكم الميت الكافر</h4>
+<div class="tw"><table><tr><th></th><th>الغسل</th><th>التكفين</th><th>الصلاة</th><th>الدفن</th></tr>
+<tr><td><b>المسلم</b></td><td>واجب</td><td>واجب</td><td>واجبة</td><td>واجب</td></tr>
+<tr><td><b>الكافر المعصوم</b> (الذمي)</td><td>جائز</td><td>واجب</td><td><b>حرام</b></td><td>واجب</td></tr>
+<tr><td><b>الكافر غير المعصوم</b> (الحربي، المرتد)</td><td>جائز</td><td>لا يجب</td><td><b>حرام</b></td><td>لا يجب، ويجوز</td></tr>
+</table></div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="ayah">﴿وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا وَلَا تَقُمْ عَلَى قَبْرِهِ﴾</span> <span class="src">[التوبة: ٨٤]</span>.
+</div>
+</section>
+<section class="card" id="s31"><h3><span class="secnum">٣١</span>من لا يُغسَّل ولا يُصلى عليه</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«واثنان لا يُغسَّلان ولا يُصلى عليهما: الشهيدُ في معركة المشركين، والسِّقطُ الذي لم يستهلَّ صارخًا».</p>
+</div>
+<h4 id="h52">الشهيد</h4>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>شهيد المعركة:</b> من مات في قتال الكفار <b>بسبب القتال</b> قبل انقضائه. فيحرم غسله والصلاة عليه، ويُكفَّن في ثيابه الملطخة بدمه، ويُدفن.
+</div>
+<div class="vs">
+<div class="side"><b>شهيد الدنيا والآخرة</b>من مات في معترك الكفار بسببه<br>⟵ لا يُغسَّل ولا يُصلى عليه</div>
+<div class="mid">⇄</div>
+<div class="side"><b>شهيد الآخرة فقط</b>الغريق، والمبطون، والحريق، والمهدوم عليه، والنفساء، ومن قُتل في قتال البغاة، ومن مات في المعركة بغير سببها<br>⟵ يُغسَّل ويُصلى عليه</div>
+</div>
+<h4 id="h53">السِّقط وأحواله الثلاثة</h4>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>السِّقط</b> — مثلث السين —: الولد النازل قبل تمام أشهره.
+</div>
+<div class="tw"><table><tr><th>حاله</th><th>الغسل والتكفين والدفن</th><th>الصلاة</th></tr>
+<tr><td>١. ظهرت <b>أمارة حياته</b> (استهلَّ أو عطس أو تحرك)</td><td>تجب</td><td>تجب — كالكبير</td></tr>
+<tr><td>٢. ظهر <b>خلقُه</b> ولم تظهر أمارة حياة</td><td>تجب</td><td><b>تحرم</b></td></tr>
+<tr><td>٣. لم يظهر خلقُه</td><td>لا يجب شيء، ويُسن ستره بخرقةٍ ودفنه</td><td>لا</td></tr>
+</table></div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>والسِّقطُ كالكبيرِ في الوفاةِ</span><span>إن ظهرتْ أمارةُ الحياةِ</span></div><div class="bayt"><span>أو خفيتْ وخَلقُه قد ظهرا</span><span>فامنعْ صلاةً وسواها اعتبرا</span></div><div class="bayt"><span>أو اختفى أيضًا ففيه لم يجبْ</span><span>شيءٌ، وسترٌ ثم دفنٌ قد نُدبْ</span></div><div class="who">نظم</div></div>
+</section>
+<section class="card" id="s32"><h3><span class="secnum">٣٢</span>كيفيةُ غسل الميت</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويُغسَّل الميت وترًا، ويكون في أول غسله سدرٌ، وفي آخره شيءٌ من كافور».</p>
+</div>
+<div class="vs">
+<div class="side"><b>أقلُّ الغسل</b>تعميم بدنه بالماء مرة، بعد إزالة النجاسة العينية.<br><b>النية فيه مستحبة</b> لا واجبة؛ لأن المقصود النظافة.</div>
+<div class="mid">⟵</div>
+<div class="side"><b>أكمله</b>١. يمسح بطنه بيسراه بتحاملٍ يسير ليخرج ما فيه<br>٢. يغسل سوأتيه بيسراه ملفوفةً بخرقة<br>٣. ينظف أسنانه ومنخريه بخرقةٍ أخرى<br>٤. <b>يوضئه</b> كوضوء الحي <b>بنيةٍ واجبة</b><br>٥. يغسل رأسه ولحيته<br>٦. الشقَّ الأيمن المقبل، ثم الأيسر، ثم الأيمن المدبر، ثم الأيسر</div>
+</div>
+<div class="box faida"><span class="bl">لغز فقهي</span>
+<p>«لنا شيءٌ واجبٌ نيتُه مستحبة، وشيءٌ مستحبٌّ نيتُه واجبة» ⟵ <b>غسل الميت</b> واجبٌ كفايةً ونيته مستحبة، و<b>وضوؤه</b> مستحبٌّ ونيته واجبة.</p>
+</div>
+<h4 id="h54">ترتيب الغسلات</h4>
+<div class="steps">
+<div class="step"><b>١</b>غسلةٌ بماءٍ وسدر</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>غسلةٌ تُزيل السدر</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>غسلةٌ بماءٍ خالص فيه قليل كافور</div>
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>هذه الثلاث <b>أقل الكمال</b>، فإن لم يحصل الإنقاء <b>وجبت الزيادة</b> حتى يحصل، ويُسن الإيتار: خمسٌ أفضل من ثلاث، وسبعٌ من خمس… — والغسلة المزيلة للسدر <b>لا تُحسب</b> من الثلاث في رفع الحدث.</p>
+</div>
+<h4 id="h55">آداب الغسل والغاسل</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>الخلوة</b>لا يحضره إلا الغاسل ومُعينه والولي.</div>
+<div class="cell g"><b><span class="n">٢</span>تليين المفاصل</b>عقب الموت؛ ليسهل غسله.</div>
+<div class="cell g"><b><span class="n">٣</span>الأولى بغسله</b>الرجالُ للرجل، والنساءُ للمرأة، و<b>الأفقه أولى من الأقرب</b>. ولكلٍّ من الزوجين غسل الآخر.</div>
+<div class="cell g"><b><span class="n">٤</span>الأمانة</b>إن رأى خيرًا سُنَّ ذكره، وإن رأى شرًّا حرم إلا لمصلحة، كالمجاهر بالمعصية.</div>
+<div class="cell r"><b><span class="n">✗</span>يُكره</b>أخذ شعره وظفره ولو طالا.</div>
+<div class="cell b"><b><span class="n">!</span>تعذُّر الغسل</b>لخوف تهرِّيه كالحريق، أو لموت رجلٍ بين أجنبيات فقط ⟵ <b>يُيمَّم بحائل</b>.</div>
+</div>
+<div class="box tanbih"><span class="bl">تنبيه</span>
+<p>لو خرجت منه نجاسة بعد الغسل <b>وجبت إزالتها فقط</b>، ولا تجب إعادة الغسل ولا الوضوء.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>رجلٌ مات غرقًا، فما حكمه في الغسل والصلاة؟</div><button type="button" class="tq-o" data-ok="0">لا يُغسَّل ولا يُصلى عليه لأنه شهيد<span class="why">هو شهيد آخرة فقط.</span></button><button type="button" class="tq-o" data-ok="1">يُغسَّل ويُصلى عليه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يُصلى عليه بلا غسل<span class="why">بل يُغسَّل أيضًا.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>سقطٌ ظهر خلقه ولم تظهر عليه أمارة حياة:</div><button type="button" class="tq-o" data-ok="0">لا يجب له شيء<span class="why">هذا إذا لم يظهر خلقه.</span></button><button type="button" class="tq-o" data-ok="1">يُغسَّل ويُكفن ويُدفن، ولا يُصلى عليه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">كالكبير في الأربعة<span class="why">هذا إن ظهرت أمارة الحياة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>ما الذي تجب فيه النية: غسل الميت أم وضوؤه؟</div><button type="button" class="tq-o" data-ok="0">غسله<span class="why">نية الغسل مستحبة.</span></button><button type="button" class="tq-o" data-ok="1">وضوؤه<span class="why">صحيح؛ وهو اللغز المشهور.</span></button><button type="button" class="tq-o" data-ok="0">كلاهما<span class="why">الغسل نيته مستحبة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>خرجت نجاسة من الميت بعد تمام غسله:</div><button type="button" class="tq-o" data-ok="0">يُعاد غسله<span class="why">لا تجب الإعادة.</span></button><button type="button" class="tq-o" data-ok="1">تُزال النجاسة فقط<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يُعاد وضوؤه<span class="why">يكفي إزالتها.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<div class="lesson" id="d17"><h2>تتمة الجنائز: التكفين، والصلاة، والدفن</h2><div class="ls">الكفن الواجب والأكمل · آداب حمل الجنازة · أركان صلاة الجنازة وشروطها · المسبوق والغائب · الدفن واللحد · القبر · البكاء والتعزية</div></div>
+<section class="card" id="s33"><h3><span class="secnum">٣٣</span>فصلٌ: تكفينُ الميت</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويُكفَّن في ثلاثة أثوابٍ بيض، ليس فيها قميصٌ ولا عمامة. والمرأة في خمسة أثوابٍ بيض».</p>
+</div>
+<div class="vs">
+<div class="side"><b>أقلُّ الكفن (الواجب)</b><b>الرملي:</b> ثوبٌ يستر جميع البدن.<br><b>ابن حجر:</b> ما يستر العورة، فيختلف بين الذكر والأنثى.<br><span class="muted">وتُستر العورة فقط عند ضيق التركة</span></div>
+<div class="mid">⟵</div>
+<div class="side"><b>الأكمل</b><b>الرجل:</b> ثلاث لفائف بيض، تعمُّ كلُّ واحدةٍ البدن، بلا قميص ولا عمامة.<br><b>المرأة:</b> خمسة: إزار، وخمار، وقميص، ولفافتان.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>لها لفافتانِ والإزارُ ثُمْ</span><span>القميصُ البيضُ والخمارُ</span></div><div class="who">الزبد</div></div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«البسوا من ثيابكم البياض؛ فإنها من خير ثيابكم، وكفِّنوا فيها موتاكم»</span> <span class="src">[أبو داود والترمذي]</span>. وكُفِّن ﷺ في ثلاثة أثوابٍ بيضٍ سَحولية، ليس فيها قميصٌ ولا عمامة <span class="src">[متفق عليه]</span>.
+</div>
+<div class="box faida"><span class="bl">فائدة</span>
+<p>الكفن <b>الجديد</b> أفضل من المغسول، ويُسن تطييبه وتبخيره بالعود — إلا <b>المُحرِم</b>: فلا يُطيَّب كفنه، ولا يُغطى رأس الذكر ولا وجه المُحرِمة.</p>
+</div>
+<h4 id="h56">آداب حمل الجنازة واتباعها</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>الحمل</b>الأفضل ثلاثة: واحدٌ من الأمام بين العمودين، واثنان من الخلف. ويحرم حمله على هيئةٍ مُزرية.</div>
+<div class="cell g"><b><span class="n">٢</span>المشي</b>أمامها وقريبًا منها، ويُكره الركوب ذهابًا بلا عذر، لا رجوعًا.</div>
+<div class="cell g"><b><span class="n">٣</span>الإسراع</b>فوق المشي المعتاد ودون الخَبَب، ما لم يتضرر الميت.</div>
+<div class="cell r"><b><span class="n">✗</span>يُكره</b>الحديث في أمور الدنيا، ورفع الصوت ولو بذكرٍ أو قراءة، واتباعها بنارٍ بلا حاجة، واتباع النساء لها.</div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<p>قالت أم عطية: <span class="hadith">«نُهينا عن اتباع الجنائز، ولم يُعزم علينا»</span> <span class="src">[متفق عليه]</span>.</p>
+</div>
+</section>
+<section class="card" id="s34"><h3><span class="secnum">٣٤</span>فصلٌ: الصلاةُ على الميت</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويُكبَّر عليه أربع تكبيرات: يقرأ الفاتحة بعد الأولى، ويصلي على النبي ﷺ بعد الثانية، ويدعو للميت بعد الثالثة فيقول: اللهم هذا عبدك وابن عبديك، خرج من رَوْح الدنيا وسَعتها، ومحبوبُه وأحباؤه فيها، إلى ظلمة القبر وما هو لاقيه… ويقول في الرابعة: اللهم لا تحرمنا أجره، ولا تفتنا بعده، واغفر لنا وله. ويُسلِّم بعد الرابعة».</p>
+</div>
+<h4 id="h57">أركانها السبعة</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">١</span>النية</b>مع التحرم، ويتعرض للفرضية دون الكفائية، ولا يجب تعيين الميت؛ فيكفي «على من يصلي عليه الإمام».</div>
+<div class="cell g"><b><span class="n">٢</span>القيام للقادر</b>فإن عجز فعلى مراتب صلاة العاجز.</div>
+<div class="cell g"><b><span class="n">٣</span>أربع تكبيرات</b>بتكبيرة الإحرام؛ لا يجوز النقص، ولا تضر الزيادة ولو عمدًا.</div>
+<div class="cell g"><b><span class="n">٤</span>الفاتحة</b>بعد الأولى أفضل، وتجزئ بعد غيرها على المعتمد، بلا استفتاحٍ ولا سورة، ويُسن التعوذ.</div>
+<div class="cell g"><b><span class="n">٥</span>الصلاة على النبي ﷺ</b>بعد الثانية <b>حتمًا</b>، وأقلها «اللهم صلِّ على محمد»، والأكمل الإبراهيمية، ويُسن ضمُّ السلام إليها.</div>
+<div class="cell g"><b><span class="n">٦</span>الدعاء للميت بخصوصه</b>بعد الثالثة <b>حتمًا</b>، بأمرٍ أخروي؛ فلا يكفي الدعاء العام للمؤمنين.</div>
+<div class="cell g"><b><span class="n">٧</span>السلام</b>بعد الرابعة — تسليمتان.</div>
+</div>
+<div class="box tanbih"><span class="bl">ترتيبٌ لازم</span>
+<p>لو كبَّر الثالثة <b>عامدًا</b> قبل أن يصلي على النبي ﷺ <b>بطلت صلاته</b>، كمن ركع عامدًا قبل الفاتحة. وكذا الدعاء للميت لا يُجزئ إلا بعد الثالثة.</p>
+</div>
+<div class="box dalil"><span class="bl">أصح دعاءٍ للميت</span>
+<span class="hadith">«اللهم اغفر له وارحمه، وعافه واعفُ عنه، وأكرم نُزُله، ووسِّع مُدخله، واغسله بالماء والثلج والبرد، ونقِّه من الخطايا كما نقَّيت الثوب الأبيض من الدنس، وأبدله دارًا خيرًا من داره، وأهلًا خيرًا من أهله، وزوجًا خيرًا من زوجه، وأدخله الجنة، وأعذه من عذاب القبر ومن عذاب النار»</span> <span class="src">[مسلم، عن عوف بن مالك]</span>.
+</div>
+<div class="box faida"><span class="bl">خلافٌ بين المعتمدَين</span>
+<b>زيادة «سيدنا»:</b> مستحبة عند الرملي، وعبَّر ابن حجر بأنه «لا بأس» بها.<br>
+<b>زيادة «وبركاته» في السلام:</b> يستحبها ابن حجر، ولا يستحبها الرملي.
+</div>
+<h4 id="h58">شروطها وسننها</h4>
+<div class="vs">
+<div class="side"><b>شروطها</b>شروط سائر الصلوات — الطهارة، والستر، والاستقبال — ويُزاد:<br>١. تقدُّم <b>غسل الميت أو تيمُّمه</b><br>٢. <b>ألا يتقدم على الميت الحاضر</b></div>
+<div class="mid">+</div>
+<div class="side"><b>من سننها</b>• رفع اليدين مع كل تكبيرة<br>• الإسرار بالقراءة ولو ليلًا<br>• يقف الإمام عند <b>رأس الرجل</b> و<b>عجيزة المرأة</b><br>• ثلاثة صفوف فأكثر، وأقل الصف اثنان<br>• فعلها في المسجد إن أُمن تلويثه<br>• أولى الناس بإمامتها: العصبة الأقرب فالأقرب</div>
+</div>
+<h4 id="h59">مسائل</h4>
+<div class="grid">
+<div class="cell b"><b><span class="n">١</span>المسبوق</b>إذا سلَّم الإمام تدارك ما بقي من التكبيرات <b>بأذكارها</b>، ولا يضر رفع الجنازة قبل إتمامه ولو حُوِّلت عن القبلة.</div>
+<div class="cell b"><b><span class="n">٢</span>الغائب عن البلد والمدفون</b>تصح الصلاة عليهما ممن كان <b>من أهل فرضها يوم الموت</b>: مسلمًا مكلفًا طاهرًا من الحيض والنفاس.</div>
+<div class="cell b"><b><span class="n">٣</span>الجنائز المتعددة</b>تجوز صلاةٌ واحدة عليها، والأفضل إفراد كلٍّ بصلاة.</div>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>قرأ الفاتحة بعد التكبيرة الثانية بدل الأولى، ثم صلى على النبي ﷺ:</div><button type="button" class="tq-o" data-ok="1">تصح؛ الفاتحة لا تتعين بعد الأولى، والصلاة على النبي ﷺ وقعت بعد الثانية<span class="why">صحيح على المعتمد.</span></button><button type="button" class="tq-o" data-ok="0">تبطل؛ لأنه أخَّر الفاتحة<span class="why">يجوز تأخيرها على المعتمد.</span></button><button type="button" class="tq-o" data-ok="0">تصح مع سجود السهو<span class="why">لا سجود سهوٍ في صلاة الجنازة.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>دعا بعد التكبيرة الثالثة: «اللهم اغفر للمسلمين والمسلمات» فقط:</div><button type="button" class="tq-o" data-ok="0">يكفيه<span class="why">الدعاء العام لا يكفي.</span></button><button type="button" class="tq-o" data-ok="1">لا يكفي؛ لا بد من دعاءٍ يخصُّ الميت<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يكفي إن نوى الميت بقلبه<span class="why">لا بد من التلفظ بما يخصه.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>كبَّر الإمام خمسًا عامدًا:</div><button type="button" class="tq-o" data-ok="0">تبطل صلاته<span class="why">الزيادة لا تضر.</span></button><button type="button" class="tq-o" data-ok="1">لا تبطل<span class="why">صحيح؛ الممنوع هو النقص.</span></button><button type="button" class="tq-o" data-ok="0">يجب على المأموم متابعته<span class="why">لا يتابعه في الزيادة، بل يسلم أو ينتظره.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>صلى رجلٌ على ميتٍ غائب، وكان يوم موته صبيًّا، ثم بلغ:</div><button type="button" class="tq-o" data-ok="0">تصح<span class="why">يشترط أن يكون من أهل فرضها يوم الموت.</span></button><button type="button" class="tq-o" data-ok="1">لا تصح<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">تصح إن كان مميزًا<span class="why">العبرة بالتكليف يوم الموت.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s35"><h3><span class="secnum">٣٥</span>فصلٌ: الدفنُ وأحكامُ القبر</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ويُدفن في لحدٍ مستقبلَ القبلة، ويُسَلُّ من قِبَل رأسه برفق، ويقول الذي يُلحده: بسم الله، وعلى ملة رسول الله ﷺ، ويُضجع في القبر بعد أن يُعمَّق قامةً وبسطة».</p>
+</div>
+<div class="vs">
+<div class="side"><b>أقلُّ الدفن (الواجب)</b>حفرةٌ <b>تكتم رائحته</b> و<b>تحرسه من السباع</b>.</div>
+<div class="mid">⟵</div>
+<div class="side"><b>أكمله</b>أن يُعمَّق <b>قامةً وبسطة</b> (≈ أربعة أذرع ونصف)، ويُدفن في <b>لحد</b>.</div>
+</div>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>اللحد:</b> شقٌّ في أسفل جانب القبر من جهة القبلة يُوضع فيه الميت.<br><b>الشق:</b> حفرةٌ في وسط أرض القبر يُبنى جانباها.
+</div>
+<div class="box dabit"><span class="bl">ضابط</span>
+<p>اللحد <b>أفضل في الأرض الصلبة</b>، والشق <b>أفضل في الرخوة</b>. و<b>توجيهه إلى القبلة واجب</b>، وعلى جنبه الأيمن سنة؛ فلو دُفن مستلقيًا أو مستدبرًا حرم، ووجب نبشه وتوجيهه ما لم يتغير.</p>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«اللحد لنا، والشق لغيرنا»</span> <span class="src">[أبو داود والترمذي]</span>.
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>ودفنُه لقبلةٍ قد أُوجبا</span><span>وسُنَّ في لحدٍ بأرضٍ تصلُبُ</span></div><div class="who">الزبد</div></div>
+<h4 id="h60">كيفية الإدخال</h4>
+<div class="steps">
+<div class="step"><b>١</b>توضع الجنازة عند <b>رجل القبر</b></div><span class="step-arrow">⟵</span>
+<div class="step"><b>٢</b>يُسَلُّ من قِبَل <b>رأسه</b> برفق</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٣</b>يقول الملحِد: «بسم الله، وعلى ملة رسول الله ﷺ»</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٤</b>يُضجع على جنبه الأيمن مستقبل القبلة</div><span class="step-arrow">⟵</span>
+<div class="step"><b>٥</b><b>يُسَدُّ</b> اللحد وجوبًا باللَّبِن؛ لئلا يُهال التراب عليه</div>
+</div>
+<p class="muted">ويُسن أن يكون الدافنون وترًا: واحدًا أو ثلاثة بحسب الحاجة.</p>
+<h4 id="h61">أحكام القبر</h4>
+<div class="grid">
+<div class="cell g"><b><span class="n">✓</span>يُسن</b>رفعه قدر <b>شبر</b>، و<b>تسطيحه</b> على المنصوص، ورشُّه بالماء.</div>
+<div class="cell r"><b><span class="n">✗</span>البناء عليه</b>في المقبرة <b>المسبَّلة</b> — التي اعتاد أهل البلد الدفن فيها — <b>حرامٌ ويُهدم</b>؛ لتضييقه على الناس. وفي المملوكة <b>مكروه</b>.</div>
+<div class="cell r"><b><span class="n">✗</span>يُكره</b>تجصيص القبر، والجلوس على قبر المسلم والاتكاء عليه.</div>
+</div>
+<div class="box shir"><span class="bl">شاهدٌ من المنظومات</span><div class="bayt"><span>وسُنَّ تسطيحٌ على المنصوصِ</span><span>بلا بناءٍ وبلا تجصيصِ</span></div><div class="who">الزبد</div></div>
+<div class="box tanbih"><span class="bl">دفن اثنين في قبر</span>
+<p>قوله «<b>ولا يُدفن اثنان في قبرٍ إلا لحاجة</b>» تفصيله:<br></p>
+<p>• <b>يحرم</b> إن اختلف الجنس ولا محرمية بينهما، بلا حاجة.<br></p>
+<p>• <b>يُكره</b> إن اتحد الجنس، أو اختلف مع المحرمية كالأم وطفلها.<br></p>
+<p>• <b>لا كراهة</b> عند الحاجة، ككثرة الموتى وقلة القبور، كما فُعل بشهداء أحد.</p>
+</div>
+</section>
+<section class="card" id="s36"><h3><span class="secnum">٣٦</span>البكاءُ والتعزية</h3>
+<div class="box matn"><span class="bl">نصُّ المتن</span>
+<p>«ولا بأس بالبكاء على الميت من غير نَوْحٍ ولا شقِّ جيب، ويُعزَّى أهله إلى ثلاثة أيامٍ من دفنه، ولا يُدفن اثنان في قبرٍ إلا لحاجة».</p>
+</div>
+<div class="vs">
+<div class="side"><b>البكاء</b><b>مباح</b> قبل الموت وبعده، حتى على المحتضر.<br><span class="hadith">«إن العين تدمع، والقلب يحزن، ولا نقول إلا ما يُرضي ربنا، وإنا بفراقك يا إبراهيم لمحزونون»</span> <span class="src">[البخاري]</span></div>
+<div class="mid">≠</div>
+<div class="side"><b>النوح وشق الجيب</b><b>حرام</b>. والنَّوح: رفع الصوت بالندب.<br><span class="hadith">«ليس منا من لطم الخدود، وشقَّ الجيوب، ودعا بدعوى الجاهلية»</span> <span class="src">[متفق عليه]</span></div>
+</div>
+<div class="box dalil"><span class="bl">الدليل</span>
+<span class="hadith">«النائحة إذا لم تتب قبل موتها تُقام يوم القيامة وعليها سربالٌ من قطران، ودرعٌ من جرب»</span> <span class="src">[مسلم]</span>.
+</div>
+<h4 id="h62">التعزية</h4>
+<div class="box taarif"><span class="bl">تعريف</span>
+<b>التعزية:</b> التسلية والحمل على الصبر، وهي <b>سنة</b> لجميع أهل الميت.
+</div>
+<div class="box tanbih"><span class="bl">خلاف المعتمد</span>
+<p>قوله «إلى ثلاثة أيامٍ <b>من دفنه</b>» — قرر الشارح أن المعتمد ابتداؤها <b>من الموت</b>، إلا الغائب فمن حين قدومه ثلاثة أيام، ويُكره بعدها.</p>
+</div>
+<div class="box faida"><span class="bl">صيغتها</span>
+<p>الوارد: <span class="hadith">«إن لله ما أخذ، وله ما أعطى، وكلُّ شيءٍ عنده بأجلٍ مسمى، فلتصبر ولتحتسب»</span> <span class="src">[متفق عليه]</span>. واستحب الأصحاب: «أعظم الله أجرك، وأحسن عزاءك، وغفر لميتك». ويُسن لجيران أهل الميت صنع طعامٍ يكفيهم يومًا وليلة.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">اختبر فهمك<small>٤ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>دُفن الميت مستلقيًا على ظهره ولم يُوجَّه إلى القبلة، ولم يتغير بعد:</div><button type="button" class="tq-o" data-ok="0">يُترك؛ لأن التوجيه سنة<span class="why">التوجيه واجب.</span></button><button type="button" class="tq-o" data-ok="1">يجب نبشه وتوجيهه<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">يُكره نبشه<span class="why">بل يجب ما لم يتغير.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>أيهما أفضل في الأرض الرخوة؟</div><button type="button" class="tq-o" data-ok="0">اللحد<span class="why">اللحد أفضل في الصلبة.</span></button><button type="button" class="tq-o" data-ok="1">الشق<span class="why">صحيح؛ خشية انهيار اللحد.</span></button><button type="button" class="tq-o" data-ok="0">سواء<span class="why">يختلف باختلاف الأرض.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>بنى أهل الميت قبةً على قبره في مقبرةٍ مسبَّلة:</div><button type="button" class="tq-o" data-ok="0">مكروه فقط<span class="why">الكراهة في المملوكة.</span></button><button type="button" class="tq-o" data-ok="1">حرام ويُهدم<span class="why">صحيح على المعتمد.</span></button><button type="button" class="tq-o" data-ok="0">جائز إن كان الميت صالحًا<span class="why">لا فرق.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>دفن امرأة أجنبية مع رجلٍ في قبرٍ واحد بلا حاجة:</div><button type="button" class="tq-o" data-ok="1">حرام<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">مكروه<span class="why">الكراهة عند اتحاد الجنس أو المحرمية.</span></button><button type="button" class="tq-o" data-ok="0">جائز<span class="why">لا يجوز بلا حاجة.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<section class="card" id="s37"><h3><span class="secnum">٣٧</span>مراجعةٌ ختامية لكتاب الصلاة</h3>
+<div class="tw"><table><tr><th>الباب</th><th>أهم الأعداد والضوابط</th></tr>
+<tr><td>المواقيت</td><td>٥ صلوات · للمغرب وقتٌ واحد، ولغيرها وقتا اختيارٍ وجواز · شروط الوجوب ٣: الإسلام، والبلوغ، والعقل</td></tr>
+<tr><td>شروط الصحة</td><td>٥ في المتن: الطهارتان، وستر العورة، والوقوف على مكانٍ طاهر، والعلم بدخول الوقت، والاستقبال</td></tr>
+<tr><td>الأركان</td><td>١٨ في المتن (والمعتمد أن «نية الخروج» ليست ركنًا)</td></tr>
+<tr><td>السنن</td><td>الأبعاض تُجبر بسجود السهو · الهيئات ١٥ لا تُجبر</td></tr>
+<tr><td>المبطلات</td><td>١١ في المتن</td></tr>
+<tr><td>أوقات النهي</td><td>٥: ثلاثةٌ متعلقة بالزمن، واثنان بالفعل · يجوز فيها ذو السبب المتقدم أو المقارن، لا المتأخر ولا المطلق</td></tr>
+<tr><td>الجماعة</td><td>فرض كفاية على المعتمد · ≤ ٣٠٠ ذراع خارج المسجد بلا حائل</td></tr>
+<tr><td>القصر</td><td>٥ شروط · ١٦ فرسخًا · ٤ أيام · ١٨ يومًا لمن يتوقع حاجته</td></tr>
+<tr><td>الجمع</td><td>التقديم ٤ شروط · التأخير شرطان · المطر تقديمًا فقط</td></tr>
+<tr><td>الجمعة</td><td>وجوب ٧ · صحة ٣ + الخطبتان والجماعة · ٤٠ مستوطنًا · أركان الخطبة ٥</td></tr>
+<tr><td>العيدان</td><td>٧ + ٥ تكبيرات · ٩ + ٧ في الخطبتين · المقيد: من صبح عرفة إلى عصر آخر أيام التشريق</td></tr>
+<tr><td>الكسوف</td><td>ركعتان، في كلٍّ قيامان وركوعان · لا تُقضى</td></tr>
+<tr><td>الخوف</td><td>٣ أضرب: ذات الرقاع، وعسفان، وشدة الخوف</td></tr>
+<tr><td>الجنائز</td><td>٤ فروض كفاية · ٧ أركان للصلاة · ٤ تكبيرات · ٣ أثواب للرجل و٥ للمرأة</td></tr>
+</table></div>
+<div class="box dabit"><span class="bl">قواعد جامعة</span>
+<p>١. <b>الرخص لا تُناط بالمعاصي ولا بالشك.</b><br>٢. <b>ذو السبب لا يُقضى، والمؤقَّت يُقضى.</b><br>٣. <b>ما لا يبطل عمدُه لا سجود لسهوه.</b><br>٤. <b>الميسور لا يسقط بالمعسور</b> — فلا تسقط الصلاة ما دام العقل ثابتًا.</p>
+</div>
+<div class="tq"><div class="tq-h"><span class="ic">✎</span><span class="tt">مراجعة شاملة لكتاب الصلاة<small>٥ أسئلة — اضغط للفتح، واختر الإجابة لترى التعليل</small></span><span class="ar">▾</span></div><div class="tq-b"><div class="tq-q"><div class="tq-qt"><span class="qn">١</span>مسافرٌ نوى الإقامة في بلدٍ أسبوعًا، فأدرك الجمعة فيه:</div><button type="button" class="tq-o" data-ok="0">لا تجب عليه؛ لأنه مسافر<span class="why">انقطع سفره بنية الإقامة.</span></button><button type="button" class="tq-o" data-ok="1">تجب عليه ولا تنعقد به<span class="why">صحيح؛ صار مقيمًا غير مستوطن.</span></button><button type="button" class="tq-o" data-ok="0">تجب وتنعقد به<span class="why">الانعقاد للمستوطن.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٢</span>أيُّ هذه الصلوات تُقضى إذا فاتت؟</div><button type="button" class="tq-o" data-ok="1">صلاة العيد<span class="why">صحيح؛ نفلٌ مؤقت.</span></button><button type="button" class="tq-o" data-ok="0">صلاة الكسوف<span class="why">ذات سبب.</span></button><button type="button" class="tq-o" data-ok="0">تحية المسجد<span class="why">ذات سبب.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٣</span>أيُّ الآتي ليس من أسباب الجمع على المعتمد؟</div><button type="button" class="tq-o" data-ok="0">السفر<span class="why">سببٌ للجمع.</span></button><button type="button" class="tq-o" data-ok="0">المطر<span class="why">سببٌ لجمع التقديم.</span></button><button type="button" class="tq-o" data-ok="1">المرض<span class="why">صحيح؛ وإن اختاره النووي.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٤</span>كم عدد التكبيرات الزوائد في صلاة الاستسقاء؟</div><button type="button" class="tq-o" data-ok="0">لا تكبيرات زائدة فيها<span class="why">بل هي كصلاة العيد.</span></button><button type="button" class="tq-o" data-ok="1">سبعٌ في الأولى وخمسٌ في الثانية<span class="why">صحيح.</span></button><button type="button" class="tq-o" data-ok="0">تسعٌ وسبع<span class="why">هذا في افتتاح خطبتي العيد.</span></button></div><div class="tq-q"><div class="tq-qt"><span class="qn">٥</span>ما الذي تُشترط له الطهارة من الحدث: خطبة الجمعة أم خطبة العيد؟</div><button type="button" class="tq-o" data-ok="1">خطبة الجمعة<span class="why">صحيح؛ وخطبة العيد كالجمعة في الأركان لا الشروط.</span></button><button type="button" class="tq-o" data-ok="0">خطبة العيد<span class="why">بل تصح من المحدث.</span></button><button type="button" class="tq-o" data-ok="0">كلتاهما<span class="why">العيد لا يُشترط فيها.</span></button></div><div class="tq-f"><span class="tq-score"></span><button type="button" class="tq-reset">إعادة</button></div></div></div>
+</section>
+<p class="fin">والحمدُ للهِ الذي بنعمتِه تتمُّ الصالحات</p>
+</main>
+</div>
+<button class="nav-toggle" id="navt">☰ الموضوعات</button>
+<button class="totop" id="totop" aria-label="إلى الأعلى">↑</button>
+<script>
+(function(){
+  const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+  // quizzes
+  document.querySelectorAll('.tq').forEach(tq=>{
+    const qs=tq.querySelectorAll('.tq-q'), sc=tq.querySelector('.tq-score');
+    const upd=()=>{let a=0,c=0;qs.forEach(q=>{if(q.classList.contains('done')){a++;if(q.dataset.right==='1')c++;}});
+      sc.textContent=a?('النتيجة: '+ar(c)+' من '+ar(qs.length)):('عدد الأسئلة: '+ar(qs.length));};
+    tq.querySelector('.tq-h').addEventListener('click',()=>tq.classList.toggle('open'));
+    qs.forEach(q=>q.querySelectorAll('.tq-o').forEach(o=>o.addEventListener('click',()=>{
+      if(q.classList.contains('done'))return;
+      q.classList.add('done');const ok=o.dataset.ok==='1';q.dataset.right=ok?'1':'0';
+      o.classList.add(ok?'ok':'bad');if(!ok)q.querySelector('.tq-o[data-ok="1"]').classList.add('ok');upd();})));
+    tq.querySelector('.tq-reset').addEventListener('click',()=>{qs.forEach(q=>{q.classList.remove('done');delete q.dataset.right;
+      q.querySelectorAll('.tq-o').forEach(o=>o.classList.remove('ok','bad'));});upd();});
+    upd();
+  });
+  // nav search
+  const links=[...document.querySelectorAll('#navb a')];
+  document.getElementById('navq').addEventListener('input',e=>{const v=e.target.value.trim().replace(/[ً-ْ]/g,'');
+    links.forEach(a=>a.classList.toggle('hide',!!v&&!a.textContent.replace(/[ً-ْ]/g,'').includes(v)));});
+  // scroll spy + progress
+  const tgts=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+  const bar=document.querySelector('#prog i'), top=document.getElementById('totop');
+  let cur=null;
+  function onScroll(){
+    const h=document.documentElement; bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+    top.classList.toggle('show',h.scrollTop>600);
+    let best=null; for(const t of tgts){ if(t.getBoundingClientRect().top<120) best=t; else break; }
+    if(best!==cur){cur=best;links.forEach(a=>a.classList.toggle('on',best&&a.getAttribute('href')==='#'+best.id));
+      const on=document.querySelector('#navb a.on'); if(on) on.scrollIntoView({block:'nearest'});}
+  }
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  top.addEventListener('click',()=>scrollTo({top:0}));
+  const nav=document.getElementById('nav');
+  document.getElementById('navt').addEventListener('click',()=>nav.classList.toggle('open'));
+  links.forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+})();
+</script>
+</body>
+</html>
